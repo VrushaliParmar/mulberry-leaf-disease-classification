@@ -41,3 +41,11 @@ logs/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Generated experiment data; audit and split reports remain trackable
+*.npy
+outputs/**/cache/
+outputs/**/checkpoints/
+outputs/**/models/
+outputs/**/preds/
+outputs/**/run_state/

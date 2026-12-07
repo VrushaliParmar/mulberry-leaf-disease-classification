@@ -1,0 +1,44 @@
+{
+  "git_commit": "f1148f1ebd5ea20c9c259513c096e82c72e4deaf",
+  "audit_seed": 42,
+  "split_seeds": [
+    0,
+    1,
+    2
+  ],
+  "config": {
+    "data": {
+      "root": "dataset/Mulberry_Leaf",
+      "classes": [
+        "Disease Free leaves",
+        "Leaf Rust",
+        "Leaf spot"
+      ],
+      "image_size": 224
+    },
+    "audit": {
+      "exact_hash": "sha256",
+      "perceptual_hash_size": 8,
+      "perceptual_hamming_threshold": 4,
+      "embedding_model": "MobileNetV2",
+      "embedding_weights": "imagenet",
+      "embedding_batch_size": 32,
+      "embedding_cpu_threads": 4,
+      "similarity_histogram_bins": 256,
+      "similarity_threshold_method": "two_component_gmm_intersection",
+      "minimum_bic_improvement": 10.0,
+      "minimum_component_separation_sd": 3.0,
+      "maximum_high_similarity_component_fraction": 0.1,
+      "seed": 42
+    },
+    "splits": {
+      "folds": 5,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "validation_fraction": 0.15
+    }
+  }
+}

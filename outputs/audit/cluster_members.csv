@@ -1,0 +1,1092 @@
+image_path,label,class_name,cluster_id,cluster_size,spans_classes
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (1).JPG,0,Disease Free leaves,0,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (10).JPG,0,Disease Free leaves,1,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (11).JPG,0,Disease Free leaves,2,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (12).JPG,0,Disease Free leaves,3,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (13).JPG,0,Disease Free leaves,4,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (14).JPG,0,Disease Free leaves,5,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (15).JPG,0,Disease Free leaves,6,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (16).JPG,0,Disease Free leaves,7,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (2).JPG,0,Disease Free leaves,8,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (3).JPG,0,Disease Free leaves,9,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (4).JPG,0,Disease Free leaves,10,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (5).JPG,0,Disease Free leaves,11,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (6).JPG,0,Disease Free leaves,12,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (7).JPG,0,Disease Free leaves,13,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h (9).JPG,0,Disease Free leaves,14,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\h.JPG,0,Disease Free leaves,15,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_1.jpg,0,Disease Free leaves,15,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_10.jpg,0,Disease Free leaves,3,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_11.jpg,0,Disease Free leaves,4,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_12.jpg,0,Disease Free leaves,6,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_13.jpg,0,Disease Free leaves,5,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_14.jpg,0,Disease Free leaves,7,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_15.jpg,0,Disease Free leaves,8,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_17.jpg,0,Disease Free leaves,9,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_18.jpg,0,Disease Free leaves,16,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_19.jpg,0,Disease Free leaves,17,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_2.jpg,0,Disease Free leaves,11,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_20.jpg,0,Disease Free leaves,10,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_3.jpg,0,Disease Free leaves,12,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_4.jpg,0,Disease Free leaves,0,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_5.jpg,0,Disease Free leaves,13,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_7.jpg,0,Disease Free leaves,14,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_8.jpg,0,Disease Free leaves,1,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\Healthy_9.jpg,0,Disease Free leaves,2,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_0776.JPG,0,Disease Free leaves,18,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_0804.JPG,0,Disease Free leaves,16,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1646.JPG,0,Disease Free leaves,19,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1647.JPG,0,Disease Free leaves,20,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1648.JPG,0,Disease Free leaves,21,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1649.JPG,0,Disease Free leaves,22,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1650.JPG,0,Disease Free leaves,23,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1651.JPG,0,Disease Free leaves,24,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1652.JPG,0,Disease Free leaves,25,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1653.JPG,0,Disease Free leaves,26,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1654.JPG,0,Disease Free leaves,27,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1655.JPG,0,Disease Free leaves,28,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1656.JPG,0,Disease Free leaves,29,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1657.JPG,0,Disease Free leaves,30,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1658.JPG,0,Disease Free leaves,31,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1659.JPG,0,Disease Free leaves,32,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1660.JPG,0,Disease Free leaves,33,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1661.JPG,0,Disease Free leaves,34,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1662.JPG,0,Disease Free leaves,35,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1663.JPG,0,Disease Free leaves,36,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1664.JPG,0,Disease Free leaves,37,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1665.JPG,0,Disease Free leaves,38,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1666.JPG,0,Disease Free leaves,39,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1667.JPG,0,Disease Free leaves,40,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1668.JPG,0,Disease Free leaves,41,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1669.JPG,0,Disease Free leaves,42,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1670.JPG,0,Disease Free leaves,43,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1671.JPG,0,Disease Free leaves,44,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1672.JPG,0,Disease Free leaves,45,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1673.JPG,0,Disease Free leaves,46,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1674.JPG,0,Disease Free leaves,47,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1675.JPG,0,Disease Free leaves,48,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1676.JPG,0,Disease Free leaves,49,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1677.JPG,0,Disease Free leaves,50,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1678.JPG,0,Disease Free leaves,51,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1679.JPG,0,Disease Free leaves,52,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1680.JPG,0,Disease Free leaves,53,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1681.JPG,0,Disease Free leaves,54,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1682.JPG,0,Disease Free leaves,55,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1683.JPG,0,Disease Free leaves,56,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1684.JPG,0,Disease Free leaves,57,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1685.JPG,0,Disease Free leaves,58,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1686.JPG,0,Disease Free leaves,59,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1687.JPG,0,Disease Free leaves,60,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1688.JPG,0,Disease Free leaves,61,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1689.JPG,0,Disease Free leaves,62,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1690.JPG,0,Disease Free leaves,63,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1691.JPG,0,Disease Free leaves,64,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1692.JPG,0,Disease Free leaves,65,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1693.JPG,0,Disease Free leaves,66,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1694.JPG,0,Disease Free leaves,67,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1695.JPG,0,Disease Free leaves,68,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1696.JPG,0,Disease Free leaves,69,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1697.JPG,0,Disease Free leaves,70,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1698.JPG,0,Disease Free leaves,71,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1699.JPG,0,Disease Free leaves,72,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1700.JPG,0,Disease Free leaves,73,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1701.JPG,0,Disease Free leaves,74,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1702.JPG,0,Disease Free leaves,75,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1703.JPG,0,Disease Free leaves,76,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1704.JPG,0,Disease Free leaves,77,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1705.JPG,0,Disease Free leaves,78,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1706.JPG,0,Disease Free leaves,79,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1707.JPG,0,Disease Free leaves,80,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1708.JPG,0,Disease Free leaves,81,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1709.JPG,0,Disease Free leaves,82,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1710.JPG,0,Disease Free leaves,83,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1711.JPG,0,Disease Free leaves,84,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1712.JPG,0,Disease Free leaves,85,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1714.JPG,0,Disease Free leaves,86,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1715.JPG,0,Disease Free leaves,87,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1718.JPG,0,Disease Free leaves,88,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1719.JPG,0,Disease Free leaves,89,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1721.JPG,0,Disease Free leaves,90,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1723.JPG,0,Disease Free leaves,91,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1724.JPG,0,Disease Free leaves,92,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1726.JPG,0,Disease Free leaves,93,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1727.JPG,0,Disease Free leaves,94,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1728.JPG,0,Disease Free leaves,95,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1729.JPG,0,Disease Free leaves,96,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1730.JPG,0,Disease Free leaves,97,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1731.JPG,0,Disease Free leaves,98,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1732.JPG,0,Disease Free leaves,99,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1733.JPG,0,Disease Free leaves,100,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1734.JPG,0,Disease Free leaves,101,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1735.JPG,0,Disease Free leaves,102,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1736.JPG,0,Disease Free leaves,103,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1737.JPG,0,Disease Free leaves,104,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1738.JPG,0,Disease Free leaves,105,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1739.JPG,0,Disease Free leaves,106,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1740.JPG,0,Disease Free leaves,107,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1741.JPG,0,Disease Free leaves,108,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1742.JPG,0,Disease Free leaves,109,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1743.JPG,0,Disease Free leaves,110,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1744.JPG,0,Disease Free leaves,111,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1745.JPG,0,Disease Free leaves,112,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1746.JPG,0,Disease Free leaves,113,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1747.JPG,0,Disease Free leaves,114,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1748.JPG,0,Disease Free leaves,115,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1749.JPG,0,Disease Free leaves,116,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1750.JPG,0,Disease Free leaves,117,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1751.JPG,0,Disease Free leaves,118,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1752.JPG,0,Disease Free leaves,119,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1753.JPG,0,Disease Free leaves,120,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1754.JPG,0,Disease Free leaves,121,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1755.JPG,0,Disease Free leaves,122,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1756.JPG,0,Disease Free leaves,123,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1757.JPG,0,Disease Free leaves,124,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1758.JPG,0,Disease Free leaves,125,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1759.JPG,0,Disease Free leaves,126,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1760.JPG,0,Disease Free leaves,127,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1761.JPG,0,Disease Free leaves,128,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1762.JPG,0,Disease Free leaves,129,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1763.JPG,0,Disease Free leaves,130,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1764.JPG,0,Disease Free leaves,131,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1765.JPG,0,Disease Free leaves,132,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1766.JPG,0,Disease Free leaves,133,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1767.JPG,0,Disease Free leaves,134,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1768.JPG,0,Disease Free leaves,135,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1769.JPG,0,Disease Free leaves,136,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1770.JPG,0,Disease Free leaves,137,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1771.JPG,0,Disease Free leaves,138,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1772.JPG,0,Disease Free leaves,139,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1773.JPG,0,Disease Free leaves,140,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1774.JPG,0,Disease Free leaves,141,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1775.JPG,0,Disease Free leaves,142,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1776.JPG,0,Disease Free leaves,143,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1777.JPG,0,Disease Free leaves,144,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1778.JPG,0,Disease Free leaves,145,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1779.JPG,0,Disease Free leaves,146,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1780.JPG,0,Disease Free leaves,147,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1781.JPG,0,Disease Free leaves,148,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1782.JPG,0,Disease Free leaves,149,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1783.JPG,0,Disease Free leaves,150,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1784.JPG,0,Disease Free leaves,151,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1785.JPG,0,Disease Free leaves,152,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1786.JPG,0,Disease Free leaves,153,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1787.JPG,0,Disease Free leaves,154,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1788.JPG,0,Disease Free leaves,155,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1789.JPG,0,Disease Free leaves,156,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1790.JPG,0,Disease Free leaves,157,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1791.JPG,0,Disease Free leaves,158,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1792.JPG,0,Disease Free leaves,159,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1793.JPG,0,Disease Free leaves,160,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1794.JPG,0,Disease Free leaves,160,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1795.JPG,0,Disease Free leaves,161,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1796.JPG,0,Disease Free leaves,162,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1797.JPG,0,Disease Free leaves,163,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1798.JPG,0,Disease Free leaves,164,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1799.JPG,0,Disease Free leaves,165,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1800.JPG,0,Disease Free leaves,166,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1801.JPG,0,Disease Free leaves,167,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1802.JPG,0,Disease Free leaves,168,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1803.JPG,0,Disease Free leaves,169,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1804.JPG,0,Disease Free leaves,170,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1805.JPG,0,Disease Free leaves,171,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1806.JPG,0,Disease Free leaves,172,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1807.JPG,0,Disease Free leaves,173,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1808.JPG,0,Disease Free leaves,174,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1809.JPG,0,Disease Free leaves,175,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1810.JPG,0,Disease Free leaves,176,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1811.JPG,0,Disease Free leaves,177,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1812.JPG,0,Disease Free leaves,178,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1813.JPG,0,Disease Free leaves,179,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1814.JPG,0,Disease Free leaves,180,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1815.JPG,0,Disease Free leaves,181,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1816.JPG,0,Disease Free leaves,182,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1817.JPG,0,Disease Free leaves,183,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1818.JPG,0,Disease Free leaves,184,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1819.JPG,0,Disease Free leaves,185,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1820.JPG,0,Disease Free leaves,186,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1822.JPG,0,Disease Free leaves,187,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1823.JPG,0,Disease Free leaves,188,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1824.JPG,0,Disease Free leaves,189,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1825.JPG,0,Disease Free leaves,190,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1826.JPG,0,Disease Free leaves,191,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1827.JPG,0,Disease Free leaves,192,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1828.JPG,0,Disease Free leaves,193,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1829.JPG,0,Disease Free leaves,194,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1830.JPG,0,Disease Free leaves,195,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1831.JPG,0,Disease Free leaves,196,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1832.JPG,0,Disease Free leaves,197,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1833.JPG,0,Disease Free leaves,198,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1834.JPG,0,Disease Free leaves,199,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1835.JPG,0,Disease Free leaves,200,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1836.JPG,0,Disease Free leaves,201,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1837.JPG,0,Disease Free leaves,202,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1838.JPG,0,Disease Free leaves,203,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1839.JPG,0,Disease Free leaves,204,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1840.JPG,0,Disease Free leaves,205,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1841.JPG,0,Disease Free leaves,206,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1842.JPG,0,Disease Free leaves,207,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1843.JPG,0,Disease Free leaves,208,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1844.JPG,0,Disease Free leaves,209,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1845.JPG,0,Disease Free leaves,210,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1846.JPG,0,Disease Free leaves,211,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1847.JPG,0,Disease Free leaves,212,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1848.JPG,0,Disease Free leaves,213,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1849.JPG,0,Disease Free leaves,214,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1850.JPG,0,Disease Free leaves,215,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1851.JPG,0,Disease Free leaves,216,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1852.JPG,0,Disease Free leaves,217,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1853.JPG,0,Disease Free leaves,218,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1854.JPG,0,Disease Free leaves,219,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1855.JPG,0,Disease Free leaves,220,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1856.JPG,0,Disease Free leaves,221,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1857.JPG,0,Disease Free leaves,222,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1858.JPG,0,Disease Free leaves,223,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1859.JPG,0,Disease Free leaves,224,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1920.JPG,0,Disease Free leaves,225,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1921.JPG,0,Disease Free leaves,226,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1922.JPG,0,Disease Free leaves,227,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1923.JPG,0,Disease Free leaves,228,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1924.JPG,0,Disease Free leaves,229,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1925.JPG,0,Disease Free leaves,230,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1926.JPG,0,Disease Free leaves,231,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1927.JPG,0,Disease Free leaves,232,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1928.JPG,0,Disease Free leaves,233,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1929.JPG,0,Disease Free leaves,234,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1930.JPG,0,Disease Free leaves,235,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1931.JPG,0,Disease Free leaves,236,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1932.JPG,0,Disease Free leaves,237,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1934.JPG,0,Disease Free leaves,238,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1935.JPG,0,Disease Free leaves,239,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1936.JPG,0,Disease Free leaves,240,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1937.JPG,0,Disease Free leaves,241,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1938.JPG,0,Disease Free leaves,242,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1939.JPG,0,Disease Free leaves,243,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1940.JPG,0,Disease Free leaves,244,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1941.JPG,0,Disease Free leaves,245,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1942.JPG,0,Disease Free leaves,246,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1943.JPG,0,Disease Free leaves,247,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1944.JPG,0,Disease Free leaves,248,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1945.JPG,0,Disease Free leaves,249,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1946.JPG,0,Disease Free leaves,250,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1947.JPG,0,Disease Free leaves,250,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1948.JPG,0,Disease Free leaves,251,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1949.JPG,0,Disease Free leaves,252,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1950.JPG,0,Disease Free leaves,253,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1951.JPG,0,Disease Free leaves,254,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1952.JPG,0,Disease Free leaves,255,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1953.JPG,0,Disease Free leaves,256,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1954.JPG,0,Disease Free leaves,257,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1955.JPG,0,Disease Free leaves,258,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1956.JPG,0,Disease Free leaves,259,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1957.JPG,0,Disease Free leaves,260,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1958.JPG,0,Disease Free leaves,261,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1959.JPG,0,Disease Free leaves,262,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1960.JPG,0,Disease Free leaves,263,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1961.JPG,0,Disease Free leaves,264,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1962.JPG,0,Disease Free leaves,265,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1963.JPG,0,Disease Free leaves,266,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1964.JPG,0,Disease Free leaves,267,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1965.JPG,0,Disease Free leaves,268,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1966.JPG,0,Disease Free leaves,269,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1967.JPG,0,Disease Free leaves,270,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1968.JPG,0,Disease Free leaves,271,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1969.JPG,0,Disease Free leaves,272,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1970.JPG,0,Disease Free leaves,273,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1971.JPG,0,Disease Free leaves,274,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1972.JPG,0,Disease Free leaves,275,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1973.JPG,0,Disease Free leaves,276,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1974.JPG,0,Disease Free leaves,277,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1975.JPG,0,Disease Free leaves,278,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1976.JPG,0,Disease Free leaves,279,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1977.JPG,0,Disease Free leaves,280,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1978.JPG,0,Disease Free leaves,281,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1979.JPG,0,Disease Free leaves,282,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1980.JPG,0,Disease Free leaves,283,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1981.JPG,0,Disease Free leaves,284,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1982.JPG,0,Disease Free leaves,285,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1983.JPG,0,Disease Free leaves,286,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1984.JPG,0,Disease Free leaves,287,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1985.JPG,0,Disease Free leaves,288,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1986.JPG,0,Disease Free leaves,289,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1987.JPG,0,Disease Free leaves,290,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1988.JPG,0,Disease Free leaves,291,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1989.JPG,0,Disease Free leaves,292,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1990.JPG,0,Disease Free leaves,293,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1991.JPG,0,Disease Free leaves,294,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1992.JPG,0,Disease Free leaves,295,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1993.JPG,0,Disease Free leaves,296,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1994.JPG,0,Disease Free leaves,297,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1995.JPG,0,Disease Free leaves,298,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1996.JPG,0,Disease Free leaves,299,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1997.JPG,0,Disease Free leaves,300,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1998.JPG,0,Disease Free leaves,301,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_1999.JPG,0,Disease Free leaves,302,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2000.JPG,0,Disease Free leaves,303,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2001.JPG,0,Disease Free leaves,304,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2002.JPG,0,Disease Free leaves,305,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2003.JPG,0,Disease Free leaves,306,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2004.JPG,0,Disease Free leaves,307,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2005.JPG,0,Disease Free leaves,308,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2006.JPG,0,Disease Free leaves,309,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2007.JPG,0,Disease Free leaves,310,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2008.JPG,0,Disease Free leaves,311,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2009.JPG,0,Disease Free leaves,312,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2010.JPG,0,Disease Free leaves,313,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2011.JPG,0,Disease Free leaves,314,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2012.JPG,0,Disease Free leaves,315,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2013.JPG,0,Disease Free leaves,316,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2014.JPG,0,Disease Free leaves,317,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2015.JPG,0,Disease Free leaves,318,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2016.JPG,0,Disease Free leaves,319,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2018.JPG,0,Disease Free leaves,320,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2019.JPG,0,Disease Free leaves,321,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2020.JPG,0,Disease Free leaves,322,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2021.JPG,0,Disease Free leaves,323,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2022.JPG,0,Disease Free leaves,324,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2023.JPG,0,Disease Free leaves,325,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2024.JPG,0,Disease Free leaves,326,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2025.JPG,0,Disease Free leaves,327,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2026.JPG,0,Disease Free leaves,328,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2027.JPG,0,Disease Free leaves,329,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2028.JPG,0,Disease Free leaves,330,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2029.JPG,0,Disease Free leaves,331,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2030.JPG,0,Disease Free leaves,332,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2031.JPG,0,Disease Free leaves,333,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2032.JPG,0,Disease Free leaves,334,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2033.JPG,0,Disease Free leaves,335,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2034.JPG,0,Disease Free leaves,336,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2035.JPG,0,Disease Free leaves,337,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2036.JPG,0,Disease Free leaves,338,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2037.JPG,0,Disease Free leaves,339,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2038.JPG,0,Disease Free leaves,340,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2039.JPG,0,Disease Free leaves,341,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2040.JPG,0,Disease Free leaves,342,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2041.JPG,0,Disease Free leaves,343,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2042.JPG,0,Disease Free leaves,344,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2043.JPG,0,Disease Free leaves,345,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2044.JPG,0,Disease Free leaves,346,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2045.JPG,0,Disease Free leaves,347,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2046.JPG,0,Disease Free leaves,348,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2047.JPG,0,Disease Free leaves,349,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2048.JPG,0,Disease Free leaves,350,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2049.JPG,0,Disease Free leaves,351,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2050.JPG,0,Disease Free leaves,352,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2051.JPG,0,Disease Free leaves,353,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2052.JPG,0,Disease Free leaves,354,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2053.JPG,0,Disease Free leaves,355,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2054.JPG,0,Disease Free leaves,356,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2055.JPG,0,Disease Free leaves,357,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2056.JPG,0,Disease Free leaves,358,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2057.JPG,0,Disease Free leaves,359,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2058.JPG,0,Disease Free leaves,360,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2059.JPG,0,Disease Free leaves,361,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2060.JPG,0,Disease Free leaves,362,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2061.JPG,0,Disease Free leaves,363,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2062.JPG,0,Disease Free leaves,364,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2063.JPG,0,Disease Free leaves,365,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2064.JPG,0,Disease Free leaves,366,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2065.JPG,0,Disease Free leaves,367,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2066.JPG,0,Disease Free leaves,368,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2067.JPG,0,Disease Free leaves,369,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2068.JPG,0,Disease Free leaves,370,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2069.JPG,0,Disease Free leaves,371,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2070.JPG,0,Disease Free leaves,372,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2071.JPG,0,Disease Free leaves,373,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2073.JPG,0,Disease Free leaves,374,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2074.JPG,0,Disease Free leaves,375,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2076.JPG,0,Disease Free leaves,376,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2077.JPG,0,Disease Free leaves,377,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2078.JPG,0,Disease Free leaves,378,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2079.JPG,0,Disease Free leaves,379,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2080.JPG,0,Disease Free leaves,380,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2081.JPG,0,Disease Free leaves,381,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2082.JPG,0,Disease Free leaves,382,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2083.JPG,0,Disease Free leaves,383,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2084.JPG,0,Disease Free leaves,384,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2085.JPG,0,Disease Free leaves,385,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2086.JPG,0,Disease Free leaves,386,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2087.JPG,0,Disease Free leaves,387,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2088.JPG,0,Disease Free leaves,388,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2089.JPG,0,Disease Free leaves,389,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2090.JPG,0,Disease Free leaves,390,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2091.JPG,0,Disease Free leaves,391,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2092.JPG,0,Disease Free leaves,392,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2093.JPG,0,Disease Free leaves,393,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2094.JPG,0,Disease Free leaves,394,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2095.JPG,0,Disease Free leaves,395,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2096.JPG,0,Disease Free leaves,396,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2097.JPG,0,Disease Free leaves,397,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2098.JPG,0,Disease Free leaves,398,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2099.JPG,0,Disease Free leaves,399,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2113.JPG,0,Disease Free leaves,400,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2114.JPG,0,Disease Free leaves,401,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2115.JPG,0,Disease Free leaves,402,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2116.JPG,0,Disease Free leaves,403,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2117.JPG,0,Disease Free leaves,404,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2118.JPG,0,Disease Free leaves,405,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2119.JPG,0,Disease Free leaves,406,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2120.JPG,0,Disease Free leaves,407,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2121.JPG,0,Disease Free leaves,408,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2122.JPG,0,Disease Free leaves,409,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2123.JPG,0,Disease Free leaves,410,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2124.JPG,0,Disease Free leaves,411,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2125.JPG,0,Disease Free leaves,412,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2126.JPG,0,Disease Free leaves,413,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2127.JPG,0,Disease Free leaves,414,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2128.JPG,0,Disease Free leaves,415,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2129.JPG,0,Disease Free leaves,416,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2130.JPG,0,Disease Free leaves,417,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2131.JPG,0,Disease Free leaves,418,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2132.JPG,0,Disease Free leaves,419,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Disease Free leaves\IMG_2133.JPG,0,Disease Free leaves,420,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1228.JPG,1,Leaf Rust,421,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1229.JPG,1,Leaf Rust,422,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1230.JPG,1,Leaf Rust,423,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1231.JPG,1,Leaf Rust,424,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1232.JPG,1,Leaf Rust,425,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1233.JPG,1,Leaf Rust,426,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1234.JPG,1,Leaf Rust,427,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1235.JPG,1,Leaf Rust,428,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1236.JPG,1,Leaf Rust,429,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1237.JPG,1,Leaf Rust,430,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1238.JPG,1,Leaf Rust,431,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1239.JPG,1,Leaf Rust,432,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1240.JPG,1,Leaf Rust,433,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1242.JPG,1,Leaf Rust,434,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1244.JPG,1,Leaf Rust,435,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1248.JPG,1,Leaf Rust,436,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1249.JPG,1,Leaf Rust,437,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1250.JPG,1,Leaf Rust,438,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1260.JPG,1,Leaf Rust,439,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1266.JPG,1,Leaf Rust,440,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1267.JPG,1,Leaf Rust,441,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1281.JPG,1,Leaf Rust,442,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1284.JPG,1,Leaf Rust,443,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1285.JPG,1,Leaf Rust,444,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1286.JPG,1,Leaf Rust,445,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1287.JPG,1,Leaf Rust,446,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1288.JPG,1,Leaf Rust,447,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1289.JPG,1,Leaf Rust,448,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1290.JPG,1,Leaf Rust,449,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1291.JPG,1,Leaf Rust,450,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1292.JPG,1,Leaf Rust,451,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1293.JPG,1,Leaf Rust,452,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1294.JPG,1,Leaf Rust,453,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1295.JPG,1,Leaf Rust,454,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1296.JPG,1,Leaf Rust,455,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1298.JPG,1,Leaf Rust,456,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1300.JPG,1,Leaf Rust,457,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1301.JPG,1,Leaf Rust,458,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1302.JPG,1,Leaf Rust,459,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1303.JPG,1,Leaf Rust,460,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1304.JPG,1,Leaf Rust,461,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1305.JPG,1,Leaf Rust,462,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1306.JPG,1,Leaf Rust,463,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1311.JPG,1,Leaf Rust,464,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1312.JPG,1,Leaf Rust,465,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1313.JPG,1,Leaf Rust,466,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1315.JPG,1,Leaf Rust,467,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1316.JPG,1,Leaf Rust,468,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1317.JPG,1,Leaf Rust,469,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1318.JPG,1,Leaf Rust,470,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1319.JPG,1,Leaf Rust,471,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1320.JPG,1,Leaf Rust,472,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1321.JPG,1,Leaf Rust,473,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1322.JPG,1,Leaf Rust,474,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1323.JPG,1,Leaf Rust,475,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1324.JPG,1,Leaf Rust,476,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1325.JPG,1,Leaf Rust,477,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1326.JPG,1,Leaf Rust,478,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1327.JPG,1,Leaf Rust,479,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1328.JPG,1,Leaf Rust,480,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1329.JPG,1,Leaf Rust,481,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1330.JPG,1,Leaf Rust,482,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1331.JPG,1,Leaf Rust,483,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1332.JPG,1,Leaf Rust,484,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1333.JPG,1,Leaf Rust,485,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1334.JPG,1,Leaf Rust,486,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1336.JPG,1,Leaf Rust,487,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1337.JPG,1,Leaf Rust,488,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1338.JPG,1,Leaf Rust,489,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1339.JPG,1,Leaf Rust,490,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1340.JPG,1,Leaf Rust,491,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1341.JPG,1,Leaf Rust,492,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1342.JPG,1,Leaf Rust,493,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1343.JPG,1,Leaf Rust,494,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1346.JPG,1,Leaf Rust,495,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1349.JPG,1,Leaf Rust,496,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1350.JPG,1,Leaf Rust,497,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1352.JPG,1,Leaf Rust,498,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1353.JPG,1,Leaf Rust,499,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1355.JPG,1,Leaf Rust,500,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1356.JPG,1,Leaf Rust,501,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1357.JPG,1,Leaf Rust,502,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1358.JPG,1,Leaf Rust,503,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1360.JPG,1,Leaf Rust,504,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1362.JPG,1,Leaf Rust,505,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1363.JPG,1,Leaf Rust,506,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1364.JPG,1,Leaf Rust,507,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1365.JPG,1,Leaf Rust,508,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1366.JPG,1,Leaf Rust,509,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1367.JPG,1,Leaf Rust,510,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1368.JPG,1,Leaf Rust,511,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1369.JPG,1,Leaf Rust,512,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1370.JPG,1,Leaf Rust,513,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1371.JPG,1,Leaf Rust,514,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1372.JPG,1,Leaf Rust,515,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1373.JPG,1,Leaf Rust,516,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1374.JPG,1,Leaf Rust,517,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1375.JPG,1,Leaf Rust,518,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1377.JPG,1,Leaf Rust,519,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1379.JPG,1,Leaf Rust,520,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1380.JPG,1,Leaf Rust,521,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1383.JPG,1,Leaf Rust,522,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1384.JPG,1,Leaf Rust,523,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1385.JPG,1,Leaf Rust,524,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1386.JPG,1,Leaf Rust,525,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1387.JPG,1,Leaf Rust,526,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1388.JPG,1,Leaf Rust,527,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1389.JPG,1,Leaf Rust,528,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1390.JPG,1,Leaf Rust,529,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1393.JPG,1,Leaf Rust,530,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1394.JPG,1,Leaf Rust,531,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1395.JPG,1,Leaf Rust,532,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1396.JPG,1,Leaf Rust,533,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1397.JPG,1,Leaf Rust,534,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1398.JPG,1,Leaf Rust,535,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1399.JPG,1,Leaf Rust,536,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1400.JPG,1,Leaf Rust,537,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1401.JPG,1,Leaf Rust,538,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1402.JPG,1,Leaf Rust,539,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1403.JPG,1,Leaf Rust,540,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1404.JPG,1,Leaf Rust,541,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1407.JPG,1,Leaf Rust,542,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1408.JPG,1,Leaf Rust,543,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1409.JPG,1,Leaf Rust,544,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1410.JPG,1,Leaf Rust,545,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1412.JPG,1,Leaf Rust,546,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1413.JPG,1,Leaf Rust,547,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1414.JPG,1,Leaf Rust,548,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1415.JPG,1,Leaf Rust,549,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1416.JPG,1,Leaf Rust,550,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1420.JPG,1,Leaf Rust,551,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1421.JPG,1,Leaf Rust,552,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1422.JPG,1,Leaf Rust,553,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1424.JPG,1,Leaf Rust,554,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1425.JPG,1,Leaf Rust,555,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1429.JPG,1,Leaf Rust,556,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1430.JPG,1,Leaf Rust,557,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1431.JPG,1,Leaf Rust,558,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1432.JPG,1,Leaf Rust,559,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1434.JPG,1,Leaf Rust,560,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1435.JPG,1,Leaf Rust,561,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1436.JPG,1,Leaf Rust,562,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1437.JPG,1,Leaf Rust,563,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1440.JPG,1,Leaf Rust,564,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1441.JPG,1,Leaf Rust,565,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1442.JPG,1,Leaf Rust,566,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1443.JPG,1,Leaf Rust,567,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1444.JPG,1,Leaf Rust,568,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1445.JPG,1,Leaf Rust,569,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1446.JPG,1,Leaf Rust,570,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1447.JPG,1,Leaf Rust,571,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1448.JPG,1,Leaf Rust,572,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1449.JPG,1,Leaf Rust,573,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1450.JPG,1,Leaf Rust,574,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1451.JPG,1,Leaf Rust,575,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1452.JPG,1,Leaf Rust,576,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1453.JPG,1,Leaf Rust,577,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1454.JPG,1,Leaf Rust,578,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1455.JPG,1,Leaf Rust,579,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1456.JPG,1,Leaf Rust,580,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1457.JPG,1,Leaf Rust,580,2,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1458.JPG,1,Leaf Rust,581,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1459.JPG,1,Leaf Rust,582,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1460.JPG,1,Leaf Rust,583,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1461.JPG,1,Leaf Rust,584,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1462.JPG,1,Leaf Rust,585,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1463.JPG,1,Leaf Rust,586,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1464.JPG,1,Leaf Rust,587,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1466.JPG,1,Leaf Rust,588,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1467.JPG,1,Leaf Rust,589,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1468.JPG,1,Leaf Rust,590,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1469.JPG,1,Leaf Rust,591,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1470.JPG,1,Leaf Rust,592,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1471.JPG,1,Leaf Rust,593,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1472.JPG,1,Leaf Rust,594,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1473.JPG,1,Leaf Rust,595,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1474.JPG,1,Leaf Rust,596,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1475.JPG,1,Leaf Rust,597,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1476.JPG,1,Leaf Rust,598,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1477.JPG,1,Leaf Rust,599,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1478.JPG,1,Leaf Rust,600,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1479.JPG,1,Leaf Rust,601,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1480.JPG,1,Leaf Rust,602,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1481.JPG,1,Leaf Rust,603,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1482.JPG,1,Leaf Rust,604,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1483.JPG,1,Leaf Rust,605,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1484.JPG,1,Leaf Rust,606,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1485.JPG,1,Leaf Rust,607,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1488.JPG,1,Leaf Rust,608,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1489.JPG,1,Leaf Rust,609,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1490.JPG,1,Leaf Rust,610,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1491.JPG,1,Leaf Rust,611,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1492.JPG,1,Leaf Rust,612,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1493.JPG,1,Leaf Rust,613,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1494.JPG,1,Leaf Rust,614,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1495.JPG,1,Leaf Rust,615,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1496.JPG,1,Leaf Rust,616,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1497.JPG,1,Leaf Rust,617,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1498.JPG,1,Leaf Rust,618,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1499.JPG,1,Leaf Rust,619,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1500.JPG,1,Leaf Rust,620,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1501.JPG,1,Leaf Rust,621,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1502.JPG,1,Leaf Rust,622,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1503.JPG,1,Leaf Rust,623,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1504.JPG,1,Leaf Rust,624,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1505.JPG,1,Leaf Rust,625,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1506.JPG,1,Leaf Rust,626,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1507.JPG,1,Leaf Rust,627,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1508.JPG,1,Leaf Rust,628,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1513.JPG,1,Leaf Rust,629,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1514.JPG,1,Leaf Rust,630,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1515.JPG,1,Leaf Rust,631,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1516.JPG,1,Leaf Rust,632,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1517.JPG,1,Leaf Rust,633,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1520.JPG,1,Leaf Rust,634,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1521.JPG,1,Leaf Rust,635,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1522.JPG,1,Leaf Rust,636,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1523.JPG,1,Leaf Rust,637,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1524.JPG,1,Leaf Rust,638,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1525.JPG,1,Leaf Rust,639,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1528.JPG,1,Leaf Rust,640,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1529.JPG,1,Leaf Rust,641,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1534.JPG,1,Leaf Rust,642,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1535.JPG,1,Leaf Rust,643,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1536.JPG,1,Leaf Rust,644,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1537.JPG,1,Leaf Rust,645,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1538.JPG,1,Leaf Rust,646,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1539.JPG,1,Leaf Rust,647,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1540.JPG,1,Leaf Rust,648,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1543.JPG,1,Leaf Rust,649,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1544.JPG,1,Leaf Rust,650,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1545.JPG,1,Leaf Rust,651,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1546.JPG,1,Leaf Rust,652,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1548.JPG,1,Leaf Rust,653,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1549.JPG,1,Leaf Rust,654,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1554.JPG,1,Leaf Rust,655,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1555.JPG,1,Leaf Rust,656,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1556.JPG,1,Leaf Rust,657,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1558.JPG,1,Leaf Rust,658,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1559.JPG,1,Leaf Rust,659,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1560.JPG,1,Leaf Rust,660,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1561.JPG,1,Leaf Rust,661,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1562.JPG,1,Leaf Rust,662,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1564.JPG,1,Leaf Rust,663,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1566.JPG,1,Leaf Rust,664,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1570.JPG,1,Leaf Rust,665,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1571.JPG,1,Leaf Rust,666,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1572.JPG,1,Leaf Rust,667,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1573.JPG,1,Leaf Rust,668,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1574.JPG,1,Leaf Rust,669,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1576.JPG,1,Leaf Rust,670,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1577.JPG,1,Leaf Rust,671,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1580.JPG,1,Leaf Rust,672,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1581.JPG,1,Leaf Rust,673,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1583.JPG,1,Leaf Rust,674,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1584.JPG,1,Leaf Rust,675,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1586.JPG,1,Leaf Rust,676,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1588.JPG,1,Leaf Rust,677,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1590.JPG,1,Leaf Rust,678,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1594.JPG,1,Leaf Rust,679,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1595.JPG,1,Leaf Rust,680,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1596.JPG,1,Leaf Rust,681,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1597.JPG,1,Leaf Rust,682,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1598.JPG,1,Leaf Rust,683,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1599.JPG,1,Leaf Rust,684,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1600.JPG,1,Leaf Rust,685,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1602.JPG,1,Leaf Rust,686,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1603.JPG,1,Leaf Rust,687,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1604.JPG,1,Leaf Rust,688,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1605.JPG,1,Leaf Rust,689,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1606.JPG,1,Leaf Rust,690,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1607.JPG,1,Leaf Rust,691,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1608.JPG,1,Leaf Rust,692,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1610.JPG,1,Leaf Rust,693,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1611.JPG,1,Leaf Rust,694,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1612.JPG,1,Leaf Rust,695,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1613.JPG,1,Leaf Rust,696,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1614.JPG,1,Leaf Rust,697,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1615.JPG,1,Leaf Rust,698,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1616.JPG,1,Leaf Rust,699,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1617.JPG,1,Leaf Rust,700,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1618.JPG,1,Leaf Rust,701,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1619.JPG,1,Leaf Rust,702,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1620.JPG,1,Leaf Rust,703,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1626.JPG,1,Leaf Rust,704,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1627.JPG,1,Leaf Rust,705,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1628.JPG,1,Leaf Rust,706,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1629.JPG,1,Leaf Rust,707,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1630.JPG,1,Leaf Rust,708,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1631.JPG,1,Leaf Rust,709,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1632.JPG,1,Leaf Rust,710,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1633.JPG,1,Leaf Rust,711,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1634.JPG,1,Leaf Rust,712,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1635.JPG,1,Leaf Rust,713,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_1636.JPG,1,Leaf Rust,714,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_120608.jpg,1,Leaf Rust,715,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_120618.jpg,1,Leaf Rust,716,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_120654.jpg,1,Leaf Rust,717,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_122720.jpg,1,Leaf Rust,718,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_122742.jpg,1,Leaf Rust,719,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_122744.jpg,1,Leaf Rust,720,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_122755.jpg,1,Leaf Rust,721,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131420.jpg,1,Leaf Rust,722,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131453.jpg,1,Leaf Rust,723,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131500.jpg,1,Leaf Rust,724,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131515.jpg,1,Leaf Rust,725,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131529.jpg,1,Leaf Rust,726,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131536.jpg,1,Leaf Rust,727,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131547.jpg,1,Leaf Rust,728,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131555.jpg,1,Leaf Rust,729,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131616.jpg,1,Leaf Rust,730,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131647.jpg,1,Leaf Rust,731,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131734.jpg,1,Leaf Rust,732,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131743.jpg,1,Leaf Rust,733,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131802.jpg,1,Leaf Rust,734,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131806.jpg,1,Leaf Rust,735,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131911.jpg,1,Leaf Rust,736,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_131936.jpg,1,Leaf Rust,737,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132001.jpg,1,Leaf Rust,738,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132014.jpg,1,Leaf Rust,739,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132048.jpg,1,Leaf Rust,740,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132101.jpg,1,Leaf Rust,741,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132116.jpg,1,Leaf Rust,742,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132126.jpg,1,Leaf Rust,743,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132156.jpg,1,Leaf Rust,744,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132217.jpg,1,Leaf Rust,745,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132231.jpg,1,Leaf Rust,746,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132502.jpg,1,Leaf Rust,747,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132510.jpg,1,Leaf Rust,748,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132542.jpg,1,Leaf Rust,749,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132614.jpg,1,Leaf Rust,750,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132629.jpg,1,Leaf Rust,751,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_132641.jpg,1,Leaf Rust,752,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_135717.jpg,1,Leaf Rust,753,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140200.jpg,1,Leaf Rust,754,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140225.jpg,1,Leaf Rust,755,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140233.jpg,1,Leaf Rust,756,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140301.jpg,1,Leaf Rust,757,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140316.jpg,1,Leaf Rust,758,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140335.jpg,1,Leaf Rust,759,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140403.jpg,1,Leaf Rust,760,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140437.jpg,1,Leaf Rust,761,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140445.jpg,1,Leaf Rust,762,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140500.jpg,1,Leaf Rust,763,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140510.jpg,1,Leaf Rust,764,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140538.jpg,1,Leaf Rust,765,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140621.jpg,1,Leaf Rust,766,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140630.jpg,1,Leaf Rust,767,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140649.jpg,1,Leaf Rust,768,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140704.jpg,1,Leaf Rust,769,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140723.jpg,1,Leaf Rust,770,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140740.jpg,1,Leaf Rust,771,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140759.jpg,1,Leaf Rust,772,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140810.jpg,1,Leaf Rust,773,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140847.jpg,1,Leaf Rust,774,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140902.jpg,1,Leaf Rust,775,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_140910.jpg,1,Leaf Rust,776,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141216.jpg,1,Leaf Rust,777,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141236.jpg,1,Leaf Rust,778,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141246.jpg,1,Leaf Rust,779,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141346.jpg,1,Leaf Rust,780,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141359.jpg,1,Leaf Rust,781,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141408.jpg,1,Leaf Rust,782,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141420.jpg,1,Leaf Rust,783,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141444.jpg,1,Leaf Rust,784,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141557.jpg,1,Leaf Rust,785,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141722.jpg,1,Leaf Rust,786,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141730.jpg,1,Leaf Rust,787,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141738.jpg,1,Leaf Rust,788,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141905.jpg,1,Leaf Rust,789,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_141919.jpg,1,Leaf Rust,790,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_142007.jpg,1,Leaf Rust,791,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_142043.jpg,1,Leaf Rust,792,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_142059.jpg,1,Leaf Rust,793,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_142121.jpg,1,Leaf Rust,794,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_142250.jpg,1,Leaf Rust,795,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_142300.jpg,1,Leaf Rust,796,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_144902.jpg,1,Leaf Rust,797,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_144916.jpg,1,Leaf Rust,798,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145034.jpg,1,Leaf Rust,799,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145302.jpg,1,Leaf Rust,800,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145323.jpg,1,Leaf Rust,801,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145340.jpg,1,Leaf Rust,802,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145344.jpg,1,Leaf Rust,803,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145413.jpg,1,Leaf Rust,804,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145422.jpg,1,Leaf Rust,805,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145428.jpg,1,Leaf Rust,806,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145437.jpg,1,Leaf Rust,807,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145459.jpg,1,Leaf Rust,808,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145512.jpg,1,Leaf Rust,809,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145521.jpg,1,Leaf Rust,810,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145532.jpg,1,Leaf Rust,811,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145559.jpg,1,Leaf Rust,812,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145610.jpg,1,Leaf Rust,813,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145629.jpg,1,Leaf Rust,814,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145753.jpg,1,Leaf Rust,815,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145806.jpg,1,Leaf Rust,816,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145828.jpg,1,Leaf Rust,817,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145853.jpg,1,Leaf Rust,818,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145905.jpg,1,Leaf Rust,819,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145919.jpg,1,Leaf Rust,820,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_145945.jpg,1,Leaf Rust,821,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150054.jpg,1,Leaf Rust,822,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150104.jpg,1,Leaf Rust,823,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150114.jpg,1,Leaf Rust,824,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150127.jpg,1,Leaf Rust,825,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150136.jpg,1,Leaf Rust,826,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150158.jpg,1,Leaf Rust,827,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150208.jpg,1,Leaf Rust,828,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150217.jpg,1,Leaf Rust,829,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150241.jpg,1,Leaf Rust,830,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150246.jpg,1,Leaf Rust,831,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150301.jpg,1,Leaf Rust,832,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150316.jpg,1,Leaf Rust,833,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150326.jpg,1,Leaf Rust,834,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150351.jpg,1,Leaf Rust,835,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150404.jpg,1,Leaf Rust,836,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150419.jpg,1,Leaf Rust,837,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150450.jpg,1,Leaf Rust,838,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150514.jpg,1,Leaf Rust,839,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150528.jpg,1,Leaf Rust,840,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150537.jpg,1,Leaf Rust,841,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150549.jpg,1,Leaf Rust,842,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150602.jpg,1,Leaf Rust,843,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150623.jpg,1,Leaf Rust,844,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150632.jpg,1,Leaf Rust,845,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150717.jpg,1,Leaf Rust,846,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150827.jpg,1,Leaf Rust,847,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150841.jpg,1,Leaf Rust,848,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150852.jpg,1,Leaf Rust,849,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150928.jpg,1,Leaf Rust,850,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_150933.jpg,1,Leaf Rust,851,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_151841.jpg,1,Leaf Rust,852,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_151902.jpg,1,Leaf Rust,853,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_151936.jpg,1,Leaf Rust,854,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152003.jpg,1,Leaf Rust,855,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152010.jpg,1,Leaf Rust,856,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152024.jpg,1,Leaf Rust,857,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152028.jpg,1,Leaf Rust,858,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152115.jpg,1,Leaf Rust,859,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152138.jpg,1,Leaf Rust,860,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152146.jpg,1,Leaf Rust,861,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152210.jpg,1,Leaf Rust,862,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152340.jpg,1,Leaf Rust,863,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152425.jpg,1,Leaf Rust,864,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152444.jpg,1,Leaf Rust,865,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152459.jpg,1,Leaf Rust,866,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_152553.jpg,1,Leaf Rust,867,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153047.jpg,1,Leaf Rust,868,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153100.jpg,1,Leaf Rust,869,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153109.jpg,1,Leaf Rust,870,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153118.jpg,1,Leaf Rust,871,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153121.jpg,1,Leaf Rust,872,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153142.jpg,1,Leaf Rust,873,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153158.jpg,1,Leaf Rust,874,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153207.jpg,1,Leaf Rust,875,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153215.jpg,1,Leaf Rust,876,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153311.jpg,1,Leaf Rust,877,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153320.jpg,1,Leaf Rust,878,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153324.jpg,1,Leaf Rust,879,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153348.jpg,1,Leaf Rust,880,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153358.jpg,1,Leaf Rust,881,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153411.jpg,1,Leaf Rust,882,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153424.jpg,1,Leaf Rust,883,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153438.jpg,1,Leaf Rust,884,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153457.jpg,1,Leaf Rust,885,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153512.jpg,1,Leaf Rust,886,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153517.jpg,1,Leaf Rust,887,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153547.jpg,1,Leaf Rust,888,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153639.jpg,1,Leaf Rust,889,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153646.jpg,1,Leaf Rust,890,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153706.jpg,1,Leaf Rust,891,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153716.jpg,1,Leaf Rust,892,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153735.jpg,1,Leaf Rust,893,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153809.jpg,1,Leaf Rust,894,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153815.jpg,1,Leaf Rust,895,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153822.jpg,1,Leaf Rust,896,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153829.jpg,1,Leaf Rust,897,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153836.jpg,1,Leaf Rust,898,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153848.jpg,1,Leaf Rust,899,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153857.jpg,1,Leaf Rust,900,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153914.jpg,1,Leaf Rust,901,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\IMG_20221216_153924.jpg,1,Leaf Rust,902,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\s (2).JPG,1,Leaf Rust,903,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\s (3).JPG,1,Leaf Rust,904,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\s (5).JPG,1,Leaf Rust,905,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\s (6).JPG,1,Leaf Rust,906,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\s (7).JPG,1,Leaf Rust,907,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf Rust\s.JPG,1,Leaf Rust,908,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0748.JPG,2,Leaf spot,909,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0749.JPG,2,Leaf spot,910,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0750.JPG,2,Leaf spot,911,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0751.JPG,2,Leaf spot,912,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0752.JPG,2,Leaf spot,913,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0753.JPG,2,Leaf spot,914,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0754.JPG,2,Leaf spot,915,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0758.JPG,2,Leaf spot,916,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0759.JPG,2,Leaf spot,917,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0760.JPG,2,Leaf spot,918,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0761.JPG,2,Leaf spot,919,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0762.JPG,2,Leaf spot,920,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0763.JPG,2,Leaf spot,921,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0764.JPG,2,Leaf spot,922,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0765.JPG,2,Leaf spot,923,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0766.JPG,2,Leaf spot,924,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0768.JPG,2,Leaf spot,925,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0770.JPG,2,Leaf spot,926,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0771.JPG,2,Leaf spot,927,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0774.JPG,2,Leaf spot,928,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0777.JPG,2,Leaf spot,929,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0778.JPG,2,Leaf spot,930,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0779.JPG,2,Leaf spot,931,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0780.JPG,2,Leaf spot,932,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0781.JPG,2,Leaf spot,933,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0782.JPG,2,Leaf spot,934,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0783.JPG,2,Leaf spot,935,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0784.JPG,2,Leaf spot,936,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0785.JPG,2,Leaf spot,937,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0786.JPG,2,Leaf spot,938,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0787.JPG,2,Leaf spot,939,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0788.JPG,2,Leaf spot,940,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0790.JPG,2,Leaf spot,941,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0791.JPG,2,Leaf spot,942,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0792.JPG,2,Leaf spot,943,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0798.JPG,2,Leaf spot,944,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0799.JPG,2,Leaf spot,945,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0803.JPG,2,Leaf spot,946,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0828.JPG,2,Leaf spot,947,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_0833.JPG,2,Leaf spot,948,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_1241.JPG,2,Leaf spot,949,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_1255.JPG,2,Leaf spot,950,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_1256.JPG,2,Leaf spot,951,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_1307.JPG,2,Leaf spot,952,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_1411.JPG,2,Leaf spot,953,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221216_141831.jpg,2,Leaf spot,954,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221216_141840.jpg,2,Leaf spot,955,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221216_144816.jpg,2,Leaf spot,956,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221216_144845.jpg,2,Leaf spot,957,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221216_145050.jpg,2,Leaf spot,958,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221216_145205.jpg,2,Leaf spot,959,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221216_152128.jpg,2,Leaf spot,960,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221216_152201.jpg,2,Leaf spot,961,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155428.jpg,2,Leaf spot,962,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155446.jpg,2,Leaf spot,963,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155454.jpg,2,Leaf spot,964,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155510.jpg,2,Leaf spot,965,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155517.jpg,2,Leaf spot,966,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155535.jpg,2,Leaf spot,967,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155542.jpg,2,Leaf spot,968,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155605.jpg,2,Leaf spot,969,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155615.jpg,2,Leaf spot,970,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155622.jpg,2,Leaf spot,971,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155632.jpg,2,Leaf spot,972,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155823.jpg,2,Leaf spot,973,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155834.jpg,2,Leaf spot,974,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_155905.jpg,2,Leaf spot,975,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160000.jpg,2,Leaf spot,976,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160008.jpg,2,Leaf spot,977,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160021.jpg,2,Leaf spot,978,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160034.jpg,2,Leaf spot,979,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160040.jpg,2,Leaf spot,980,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160053.jpg,2,Leaf spot,981,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160100.jpg,2,Leaf spot,982,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160111.jpg,2,Leaf spot,983,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160120.jpg,2,Leaf spot,984,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160138.jpg,2,Leaf spot,985,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160152.jpg,2,Leaf spot,986,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160232.jpg,2,Leaf spot,987,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160254.jpg,2,Leaf spot,988,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160303.jpg,2,Leaf spot,989,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160316.jpg,2,Leaf spot,990,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160331.jpg,2,Leaf spot,991,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160338.jpg,2,Leaf spot,992,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160346.jpg,2,Leaf spot,993,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160355.jpg,2,Leaf spot,994,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160405.jpg,2,Leaf spot,995,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160416.jpg,2,Leaf spot,996,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160425.jpg,2,Leaf spot,997,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160435.jpg,2,Leaf spot,998,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160523.jpg,2,Leaf spot,999,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160533.jpg,2,Leaf spot,1000,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160552.jpg,2,Leaf spot,1001,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160603.jpg,2,Leaf spot,1002,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160609.jpg,2,Leaf spot,1003,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160617.jpg,2,Leaf spot,1004,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160648.jpg,2,Leaf spot,1005,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160657.jpg,2,Leaf spot,1006,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_20221228_160716.jpg,2,Leaf spot,1007,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\IMG_2072.JPG,2,Leaf spot,1008,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (1).JPG,2,Leaf spot,1009,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (10).JPG,2,Leaf spot,1010,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (11).JPG,2,Leaf spot,1011,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (13).JPG,2,Leaf spot,1012,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (14).JPG,2,Leaf spot,1013,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (15).JPG,2,Leaf spot,1014,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (16).JPG,2,Leaf spot,1015,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (17).JPG,2,Leaf spot,1016,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (18).JPG,2,Leaf spot,1017,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (19).JPG,2,Leaf spot,1018,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (2).JPG,2,Leaf spot,1019,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (20).JPG,2,Leaf spot,1020,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (21).JPG,2,Leaf spot,1021,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (22).JPG,2,Leaf spot,1022,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (23).JPG,2,Leaf spot,1023,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (24).JPG,2,Leaf spot,1024,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (25).JPG,2,Leaf spot,1025,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (26).JPG,2,Leaf spot,1026,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (27).JPG,2,Leaf spot,1027,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (28).JPG,2,Leaf spot,1028,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (29).JPG,2,Leaf spot,1029,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (3).JPG,2,Leaf spot,1030,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (30).JPG,2,Leaf spot,1031,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (31).JPG,2,Leaf spot,1032,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (32).JPG,2,Leaf spot,1033,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (33).JPG,2,Leaf spot,1034,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (34).JPG,2,Leaf spot,1035,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (35).JPG,2,Leaf spot,1036,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (36).JPG,2,Leaf spot,1037,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (37).JPG,2,Leaf spot,1038,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (38).JPG,2,Leaf spot,1039,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (39).JPG,2,Leaf spot,1040,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (4).JPG,2,Leaf spot,1041,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (40).JPG,2,Leaf spot,1042,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (41).JPG,2,Leaf spot,1043,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (42).JPG,2,Leaf spot,1044,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (43).JPG,2,Leaf spot,1045,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (44).JPG,2,Leaf spot,1046,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (45).JPG,2,Leaf spot,1047,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (46).JPG,2,Leaf spot,1048,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (47).JPG,2,Leaf spot,1049,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (48).JPG,2,Leaf spot,1050,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (49).JPG,2,Leaf spot,1051,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (5).JPG,2,Leaf spot,1052,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (50).JPG,2,Leaf spot,1053,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (51).JPG,2,Leaf spot,1054,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (52).JPG,2,Leaf spot,1055,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (53).JPG,2,Leaf spot,1056,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (54).JPG,2,Leaf spot,1057,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (55).JPG,2,Leaf spot,1058,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (56).JPG,2,Leaf spot,1059,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (57).JPG,2,Leaf spot,1060,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (58).JPG,2,Leaf spot,1061,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (59).JPG,2,Leaf spot,1062,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (6).JPG,2,Leaf spot,1063,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (60).JPG,2,Leaf spot,1064,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (61).JPG,2,Leaf spot,1065,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (62).JPG,2,Leaf spot,1066,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (63).JPG,2,Leaf spot,1067,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (7).JPG,2,Leaf spot,1068,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (8).JPG,2,Leaf spot,1069,1,False
+D:\FlutterProjects\365Dfarms-ML\dataset\Mulberry_Leaf\Leaf spot\s (9).JPG,2,Leaf spot,1070,1,False
