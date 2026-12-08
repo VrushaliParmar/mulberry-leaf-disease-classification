@@ -15,6 +15,7 @@ from scipy.stats import binomtest
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PREDICTION_VARIANTS = ("group_aware", "plain_stratified")
 
 
 def load_config(path: Path) -> dict[str, Any]:
@@ -25,8 +26,28 @@ def load_config(path: Path) -> dict[str, Any]:
 
 def find_archives(preds_root: Path) -> list[Path]:
     if preds_root.is_file():
-        return [preds_root]
-    return sorted(path for path in preds_root.rglob("*.npz") if "preds" in path.parts)
+        if (
+            preds_root.suffix == ".npz"
+            and preds_root.parent.name in PREDICTION_VARIANTS
+            and preds_root.parent.parent.name == "preds"
+            and not preds_root.name.endswith(".bak")
+        ):
+            return [preds_root]
+        return []
+    if not preds_root.is_dir():
+        return []
+    variant_dirs = (
+        [preds_root]
+        if preds_root.name in PREDICTION_VARIANTS and preds_root.parent.name == "preds"
+        else [preds_root / variant for variant in PREDICTION_VARIANTS]
+    )
+    return sorted(
+        path
+        for variant_dir in variant_dirs
+        if variant_dir.is_dir()
+        for path in variant_dir.glob("*.npz")
+        if path.is_file() and not path.name.endswith(".bak")
+    )
 
 
 def load_records(preds_root: Path, class_count: int) -> dict[tuple[str, str], list[dict[str, Any]]]:
@@ -769,14 +790,19 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                "mean_paired_accuracy_difference","paired_accuracy_ci_lower","paired_accuracy_ci_upper",
                "mean_paired_macro_f1_difference","paired_macro_f1_ci_lower","paired_macro_f1_ci_upper","within_ci"])
 
-    model_spec_path = PROJECT_ROOT/"outputs"/"model_specs.csv"
     model_specs: dict[str, dict[str, str]] = {}
-    if model_spec_path.is_file():
-        with model_spec_path.open("r", newline="", encoding="utf-8") as stream:
-            for spec in csv.DictReader(stream):
-                model_specs[str(spec["model"])] = spec
+    for model_spec_path in (
+        PROJECT_ROOT/"outputs"/"model_specs.csv",
+        PROJECT_ROOT/"outputs_kaggle"/"model_specs.csv",
+    ):
+        if model_spec_path.is_file():
+            with model_spec_path.open("r", newline="", encoding="utf-8") as stream:
+                for spec in csv.DictReader(stream):
+                    model_specs[str(spec["model"])] = spec
     model_comparison_rows: list[dict[str, Any]] = []
     for model_config in config.get("models", []):
+        if model_config.get("status", "enabled") == "skipped":
+            continue
         model_name = str(model_config["id"])
         runs = records.get((model_name, "group_aware"), [])
         if not runs:
