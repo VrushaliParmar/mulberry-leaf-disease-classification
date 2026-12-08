@@ -1,0 +1,4 @@
+variant,size_bytes,latency_median_ms,accuracy,macro_f1,ece,agreement_with_fp32,agreement_with_fp32_percent,differing_images,machine,processor,note
+FP32,8875936,11.522000015247613,0.9497716894977168,0.9168846023090987,0.027090293631706085,1.0,100.0,0,LAPTOP-1N926FNM,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel","single fold, laptop CPU, differences under 0.5 points = 1-2 images, not significant"
+FP16,4466908,11.865600012242794,0.9497716894977168,0.9168846023090987,0.028497405792480213,1.0,100.0,0,LAPTOP-1N926FNM,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel","single fold, laptop CPU, differences under 0.5 points = 1-2 images, not significant"
+INT8,2709816,7.581349986139685,0.9497716894977168,0.9215953393691004,0.029459092034596818,0.9817351598173516,98.17351598173516,4,LAPTOP-1N926FNM,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel","single fold, laptop CPU, differences under 0.5 points = 1-2 images, not significant"

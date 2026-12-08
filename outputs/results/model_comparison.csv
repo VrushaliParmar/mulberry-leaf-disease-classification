@@ -1,0 +1,6 @@
+model,accuracy,macro_f1,leaf_spot_recall,ece,nll,params,model_size_mb
+mobilenet_v2,pending,pending,pending,pending,pending,pending,pending
+mobilenet_v3_small,pending,pending,pending,pending,pending,pending,pending
+mobilenet_v3_large,pending,pending,pending,pending,pending,pending,pending
+efficientnet_b0,pending,pending,pending,pending,pending,pending,pending
+resnet50,pending,pending,pending,pending,pending,pending,pending
