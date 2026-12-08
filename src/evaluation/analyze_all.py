@@ -65,13 +65,14 @@ def load_records(preds_root: Path, class_count: int) -> dict[tuple[str, str], li
                 variant = str(z["variant"].item() if z["variant"].shape == () else z["variant"][0])
                 y = np.asarray(z["test_true_label"], dtype=np.int64)
                 logits = np.asarray(z["test_logits"], dtype=np.float64)
-                softmax = np.asarray(z["test_softmax"], dtype=np.float64)
-                if logits.shape != (len(y), class_count) or softmax.shape != (len(y), class_count):
+                stored_softmax = np.asarray(z["test_softmax"])
+                if logits.shape != (len(y), class_count) or stored_softmax.shape != (len(y), class_count):
                     print(f"Skipping {path}: unexpected prediction shape")
                     continue
-                if not np.isfinite(logits).all() or not np.isfinite(softmax).all():
+                if not np.isfinite(logits).all() or not np.isfinite(stored_softmax).all():
                     print(f"Skipping {path}: non-finite logits or softmax")
                     continue
+                softmax = softmax_from_logits(logits)
                 paths = np.asarray(z["test_image_path"]).astype(str) if "test_image_path" in z else np.asarray([f"{path}:{i}" for i in range(len(y))])
                 val_logits = np.asarray(z["val_logits"], dtype=np.float64) if "val_logits" in z else None
                 val_y = np.asarray(z["val_true_label"], dtype=np.int64) if "val_true_label" in z else None
@@ -83,7 +84,9 @@ def load_records(preds_root: Path, class_count: int) -> dict[tuple[str, str], li
                     "y_true": y,
                     "y_pred": softmax.argmax(axis=1),
                     "logits": logits,
+                    "logits_source_dtype": str(z["test_logits"].dtype),
                     "softmax": softmax,
+                    "softmax_stored": stored_softmax,
                     "image_paths": paths,
                     "val_logits": val_logits,
                     "val_true": val_y,
@@ -94,6 +97,47 @@ def load_records(preds_root: Path, class_count: int) -> dict[tuple[str, str], li
     for key in records:
         records[key].sort(key=lambda r: (r["seed"], r["fold"]))
     return records
+
+
+def print_selective_diagnostic(
+    records: dict[tuple[str, str], list[dict[str, Any]]],
+) -> None:
+    runs = records.get(("mobilenet_v2", "plain_stratified"), [])[:3]
+    if not runs:
+        return
+    print("Selective-threshold diagnosis (first 3 plain MobileNetV2 runs):")
+    for run in runs:
+        probabilities = run["val_softmax"]
+        labels = run["val_true"]
+        predictions = probabilities.argmax(axis=1)
+        confidence = probabilities.max(axis=1)
+        errors = predictions != labels
+        error_confidence = sorted(float(value) for value in confidence[errors])
+        chosen = []
+        for target_risk in (0.01, 0.02, 0.05):
+            tau = float("nan")
+            selected_count = 0
+            for candidate in sorted(np.unique(confidence), reverse=True):
+                selected = confidence >= candidate
+                if selected.any() and np.mean(errors[selected]) <= target_risk:
+                    tau = float(candidate)
+                    selected_count = int(selected.sum())
+                    break
+            chosen.append(f"{target_risk:.0%}: tau={tau:.12f}, n={selected_count}")
+        stored = np.asarray(run["softmax_stored"], dtype=np.float64)
+        recomputed = run["softmax"]
+        print(
+            f"  {Path(run['path']).name}: validation errors={error_confidence}; "
+            f"old thresholds [{'; '.join(chosen)}]; "
+            f"logits_dtype={run['logits_source_dtype']}, "
+            f"stored_softmax_dtype={run['softmax_stored'].dtype}, "
+            f"max_probability_delta={np.max(np.abs(stored-recomputed)):.3g}, "
+            f"argmax_changes={int(np.sum(stored.argmax(axis=1)!=recomputed.argmax(axis=1)))}"
+        )
+    print(
+        "  The old risk rule had no minimum-coverage constraint: its highest "
+        "confidence candidate was a single correct validation example."
+    )
 
 
 def softmax_from_logits(logits: np.ndarray) -> np.ndarray:
@@ -256,29 +300,225 @@ def temperature_scale(val_logits: np.ndarray, val_y: np.ndarray) -> tuple[float,
     return temperature, bounded
 
 
-def lac_sets(cal_prob: np.ndarray, cal_y: np.ndarray, test_prob: np.ndarray, alpha: float) -> tuple[np.ndarray, float]:
-    scores = 1.0 - cal_prob[np.arange(len(cal_y)), cal_y]
-    q = np.quantile(scores, min(1.0, (len(scores)+1)*(1-alpha)/len(scores)), method="higher")
-    sets = test_prob >= (1.0-q)
-    return sets, float(q)
+def conformal_quantile(scores: np.ndarray, alpha: float) -> float:
+    if len(scores) == 0:
+        raise ValueError("Cannot calibrate conformal scores for an empty class.")
+    level = min(1.0, (len(scores)+1)*(1-alpha)/len(scores))
+    return float(np.quantile(scores, level, method="higher"))
 
 
-def aps_sets(cal_prob: np.ndarray, cal_y: np.ndarray, test_prob: np.ndarray, alpha: float) -> np.ndarray:
-    k = cal_prob.shape[1]
-    cal_scores = []
-    for p, y in zip(cal_prob, cal_y):
-        order = np.argsort(-p)
-        cumulative = np.cumsum(p[order])
-        cal_scores.append(float(cumulative[np.where(order == y)[0][0]]))
-    q = float(np.quantile(cal_scores, min(1.0, (len(cal_scores)+1)*(1-alpha)/len(cal_scores)), method="higher"))
-    sets = []
-    for p in test_prob:
-        order = np.argsort(-p)
-        cumulative = np.cumsum(p[order])
-        selected = np.zeros(k, dtype=bool)
-        selected[order[cumulative <= q]] = True
-        sets.append(selected)
-    return np.asarray(sets)
+def aps_score_matrix(
+    probabilities: np.ndarray,
+    rng: np.random.Generator | None = None,
+) -> np.ndarray:
+    order = np.argsort(-probabilities, axis=1, kind="stable")
+    sorted_probabilities = np.take_along_axis(probabilities, order, axis=1)
+    cumulative_before = np.cumsum(sorted_probabilities, axis=1)-sorted_probabilities
+    if rng is None:
+        fractions = np.ones_like(sorted_probabilities)
+    else:
+        fractions = rng.random(sorted_probabilities.shape)
+    sorted_scores = cumulative_before + fractions*sorted_probabilities
+    scores = np.empty_like(probabilities)
+    np.put_along_axis(scores, order, sorted_scores, axis=1)
+    return scores
+
+
+def conformal_prediction_sets(
+    cal_prob: np.ndarray,
+    cal_y: np.ndarray,
+    test_prob: np.ndarray,
+    alpha: float,
+    method: str,
+    rng: np.random.Generator,
+) -> np.ndarray:
+    mondrian = "Mondrian" in method
+    randomized = "Randomized" in method
+    is_lac = method.startswith("LAC")
+    if is_lac:
+        cal_scores = 1.0-cal_prob[np.arange(len(cal_y)), cal_y]
+        test_scores = 1.0-test_prob
+    else:
+        cal_score_matrix = aps_score_matrix(cal_prob, rng if randomized else None)
+        cal_scores = cal_score_matrix[np.arange(len(cal_y)), cal_y]
+        test_scores = aps_score_matrix(test_prob, rng if randomized else None)
+
+    if mondrian:
+        quantiles = np.asarray([
+            conformal_quantile(cal_scores[cal_y == class_id], alpha)
+            for class_id in range(cal_prob.shape[1])
+        ])
+        return test_scores <= quantiles[None, :]
+    quantile = conformal_quantile(cal_scores, alpha)
+    return test_scores <= quantile
+
+
+def bootstrap_mean_interval(
+    values: list[float] | np.ndarray,
+    replicates: int,
+    confidence: float,
+    rng: np.random.Generator,
+) -> tuple[float, float, float]:
+    finite_values = np.asarray(values, dtype=np.float64)
+    finite_values = finite_values[np.isfinite(finite_values)]
+    if len(finite_values) == 0:
+        return np.nan, np.nan, np.nan
+    draws = np.empty(replicates, dtype=np.float64)
+    for index in range(replicates):
+        sample = finite_values[rng.integers(0, len(finite_values), size=len(finite_values))]
+        draws[index] = float(np.mean(sample))
+    tail = (1-confidence)/2
+    lower, upper = np.quantile(draws, [tail, 1-tail])
+    return float(np.mean(finite_values)), float(lower), float(upper)
+
+
+def risk_curve_for_run(
+    probabilities: np.ndarray,
+    y_true: np.ndarray,
+    coverage_grid: np.ndarray,
+) -> tuple[np.ndarray, float]:
+    confidence = probabilities.max(axis=1)
+    predictions = probabilities.argmax(axis=1)
+    order = np.argsort(-confidence, kind="stable")
+    errors = predictions[order] != y_true[order]
+    ranks = np.arange(1, len(order)+1)
+    coverage = ranks/len(order)
+    risk = np.cumsum(errors)/ranks
+    curve = risk[np.minimum(np.searchsorted(coverage, coverage_grid, side="left"), len(risk)-1)]
+    return curve.astype(np.float64), float(np.trapezoid(risk, coverage))
+
+
+def threshold_rule_metrics(
+    y_true: np.ndarray,
+    probabilities: np.ndarray,
+    selected: np.ndarray,
+    rule: str,
+    tau: float,
+) -> dict[str, Any]:
+    predictions = probabilities.argmax(axis=1)
+    correct = predictions == y_true
+    errors = ~correct
+    selected = np.asarray(selected, dtype=bool)
+    withheld = ~selected
+    rust_to_healthy = (y_true == 1) & (predictions == 0)
+    spot_to_healthy = (y_true == 2) & (predictions == 0)
+    return {
+        "rule": rule,
+        "tau": tau,
+        "n_images": len(y_true),
+        "coverage": float(selected.mean()),
+        "selective_risk": (
+            float(errors[selected].mean()) if selected.any() else np.nan
+        ),
+        "correct_predictions_withheld_pct": (
+            float(100*np.sum(correct & withheld)/np.sum(correct))
+            if np.any(correct)
+            else np.nan
+        ),
+        "errors_withheld_count": int(np.sum(errors & withheld)),
+        "rust_to_healthy_error_count": int(rust_to_healthy.sum()),
+        "spot_to_healthy_error_count": int(spot_to_healthy.sum()),
+        "rust_to_healthy_caught": int(np.sum(rust_to_healthy & withheld)),
+        "spot_to_healthy_caught": int(np.sum(spot_to_healthy & withheld)),
+        "diseased_called_healthy_error_count": int(
+            rust_to_healthy.sum()+spot_to_healthy.sum()
+        ),
+        "diseased_called_healthy_caught": int(
+            np.sum(rust_to_healthy & withheld)+np.sum(spot_to_healthy & withheld)
+        ),
+        "aggregation": "pooled images after averaging float64 probabilities across runs",
+    }
+
+
+def conformal_summary_rows(
+    observations: dict[tuple[str, str, str, float], dict[str, list[tuple[int, bool, int]]]],
+    class_names: list[str],
+    replicates: int,
+    confidence: float,
+    rng: np.random.Generator,
+) -> list[dict[str, Any]]:
+    rows = []
+    k = len(class_names)
+    for (model, variant, method, alpha), by_image in sorted(observations.items()):
+        paths = sorted(by_image)
+        occurrence_counts = np.zeros(len(paths), dtype=np.int64)
+        covered_counts = np.zeros(len(paths), dtype=np.int64)
+        set_size_totals = np.zeros(len(paths), dtype=np.int64)
+        class_counts = np.zeros((len(paths), k), dtype=np.int64)
+        class_covered = np.zeros((len(paths), k), dtype=np.int64)
+        for path_index, path in enumerate(paths):
+            image_observations = by_image[path]
+            occurrence_counts[path_index] = len(image_observations)
+            covered_counts[path_index] = sum(item[1] for item in image_observations)
+            set_size_totals[path_index] = sum(item[2] for item in image_observations)
+            for class_id in range(k):
+                class_observations = [
+                    item for item in image_observations if item[0] == class_id
+                ]
+                class_counts[path_index, class_id] = len(class_observations)
+                class_covered[path_index, class_id] = sum(
+                    item[1] for item in class_observations
+                )
+
+        def summarize(sampled_indices: np.ndarray) -> dict[str, float]:
+            total_count = int(occurrence_counts[sampled_indices].sum())
+            values = {
+                "coverage": float(covered_counts[sampled_indices].sum()/total_count),
+                "mean_set_size": float(set_size_totals[sampled_indices].sum()/total_count),
+            }
+            for class_id in range(k):
+                class_total = int(class_counts[sampled_indices, class_id].sum())
+                values[f"coverage_class_{class_id}"] = (
+                    float(class_covered[sampled_indices, class_id].sum()/class_total)
+                    if class_total
+                    else np.nan
+                )
+            return values
+
+        point = summarize(np.arange(len(paths)))
+        samples: dict[str, list[float]] = defaultdict(list)
+        for _ in range(replicates):
+            sampled_indices = rng.integers(0, len(paths), size=len(paths))
+            for metric, value in summarize(sampled_indices).items():
+                samples[metric].append(value)
+
+        nominal = 1-alpha
+        tail = (1-confidence)/2
+        coverage_lower, coverage_upper = np.quantile(
+            samples["coverage"], [tail, 1-tail]
+        )
+        row: dict[str, Any] = {
+            "model": model,
+            "variant": variant,
+            "method": method,
+            "alpha": alpha,
+            "nominal_coverage": nominal,
+            "coverage": point["coverage"],
+            "coverage_ci_lower": float(coverage_lower),
+            "coverage_ci_upper": float(coverage_upper),
+            "coverage_gap": point["coverage"]-nominal,
+            "coverage_gap_ci_lower": float(coverage_lower)-nominal,
+            "coverage_gap_ci_upper": float(coverage_upper)-nominal,
+            "mean_set_size": point["mean_set_size"],
+            "mean_set_size_ci_lower": float(np.quantile(samples["mean_set_size"], tail)),
+            "mean_set_size_ci_upper": float(np.quantile(samples["mean_set_size"], 1-tail)),
+            "n_images": len(paths),
+            "n_occurrences": sum(len(by_image[path]) for path in paths),
+            "aps_randomized": "Randomized" in method,
+            "ci_method": "percentile bootstrap over unique test images",
+            "calibration_note": "Calibration set is the same validation set used for early stopping.",
+        }
+        for class_id, class_name in enumerate(class_names):
+            metric = f"coverage_class_{class_id}"
+            lower, upper = np.quantile(samples[metric], [tail, 1-tail])
+            row[f"coverage_class_{class_id}_{class_name}"] = point[metric]
+            row[f"coverage_class_{class_id}_ci_lower"] = float(lower)
+            row[f"coverage_class_{class_id}_ci_upper"] = float(upper)
+            row[f"coverage_class_{class_id}_gap"] = point[metric]-nominal
+            row[f"coverage_class_{class_id}_gap_ci_lower"] = float(lower)-nominal
+            row[f"coverage_class_{class_id}_gap_ci_upper"] = float(upper)-nominal
+        rows.append(row)
+    return rows
 
 
 def write_csv(path: Path, rows: list[dict[str, Any]], fields: list[str]) -> None:
@@ -462,6 +702,144 @@ def save_model_figures(
         plt.close(fig)
 
 
+def save_selective_conformal_figures(
+    records: dict[tuple[str, str], list[dict[str, Any]]],
+    risk_curve_rows: list[dict[str, Any]],
+    conformal_rows: list[dict[str, Any]],
+    class_names: list[str],
+    figures_dir: Path,
+) -> None:
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    model_names = sorted(
+        model for model, variant in records
+        if variant == "group_aware" and records[(model, variant)]
+    )
+    figures_dir.mkdir(parents=True, exist_ok=True)
+
+    fig, axis = plt.subplots(figsize=(8, 6))
+    for model in model_names:
+        rows = sorted(
+            (
+                row for row in risk_curve_rows
+                if row["model"] == model and row["variant"] == "group_aware"
+            ),
+            key=lambda row: row["coverage"],
+        )
+        coverage = np.asarray([row["coverage"] for row in rows], dtype=np.float64)
+        risk = np.asarray([row["risk_mean"] for row in rows], dtype=np.float64)
+        lower = np.asarray([row["risk_ci_lower"] for row in rows], dtype=np.float64)
+        upper = np.asarray([row["risk_ci_upper"] for row in rows], dtype=np.float64)
+        axis.plot(coverage, risk, label=model)
+        axis.fill_between(coverage, lower, upper, alpha=0.15)
+    axis.set(
+        xlabel="Test coverage",
+        ylabel="Selective risk",
+        title="Risk-coverage curves (mean and 95% run-bootstrap CI)",
+        xlim=(0, 1),
+        ylim=(0, 1),
+    )
+    axis.grid(alpha=0.25)
+    axis.legend()
+    fig.tight_layout()
+    fig.savefig(figures_dir/"risk_coverage_all_models.png", dpi=250, bbox_inches="tight")
+    plt.close(fig)
+
+    methods = ("LAC", "APS", "LAC_Mondrian", "APS_Mondrian")
+    fig, axes = plt.subplots(
+        1, len(model_names), figsize=(5*len(model_names), 5), sharey=True
+    )
+    if len(model_names) == 1:
+        axes = [axes]
+    width = 0.18
+    x = np.arange(len(class_names))
+    for axis, model in zip(axes, model_names):
+        for method_index, method in enumerate(methods):
+            row = next(
+                (
+                    candidate for candidate in conformal_rows
+                    if candidate["model"] == model
+                    and candidate["variant"] == "group_aware"
+                    and candidate["method"] == method
+                    and candidate["alpha"] == 0.10
+                ),
+                None,
+            )
+            if row is None:
+                continue
+            offset = (method_index-(len(methods)-1)/2)*width
+            for class_id, class_name in enumerate(class_names):
+                value = row[f"coverage_class_{class_id}_{class_name}"]
+                lower = row[f"coverage_class_{class_id}_ci_lower"]
+                upper = row[f"coverage_class_{class_id}_ci_upper"]
+                axis.bar(
+                    x[class_id]+offset,
+                    value,
+                    width,
+                    label=method if class_id == 0 else None,
+                    yerr=[[
+                        max(0.0, value-lower)
+                    ], [
+                        max(0.0, upper-value)
+                    ]],
+                    capsize=2,
+                )
+        axis.axhline(0.90, color="black", linestyle="--", linewidth=1)
+        axis.set(
+            xticks=x,
+            xticklabels=class_names,
+            title=model,
+            ylim=(0, 1.02),
+        )
+        axis.tick_params(axis="x", rotation=35)
+        axis.grid(axis="y", alpha=0.2)
+    axes[0].set_ylabel("Per-class coverage (95% image-bootstrap CI)")
+    axes[0].legend(fontsize=8)
+    fig.suptitle("Conformal per-class coverage at alpha = 0.10")
+    fig.tight_layout()
+    fig.savefig(
+        figures_dir/"conformal_class_coverage_alpha_0_10.png",
+        dpi=250,
+        bbox_inches="tight",
+    )
+    plt.close(fig)
+
+    fig, axes = plt.subplots(
+        1, len(model_names), figsize=(4*len(model_names), 4), sharey=True
+    )
+    if len(model_names) == 1:
+        axes = [axes]
+    bins = np.linspace(0, 1, 21)
+    for axis, model in zip(axes, model_names):
+        runs = records[(model, "group_aware")]
+        probabilities = np.concatenate([run["softmax"] for run in runs])
+        labels = np.concatenate([run["y_true"] for run in runs])
+        confidence = probabilities.max(axis=1)
+        correct = probabilities.argmax(axis=1) == labels
+        axis.hist(confidence[correct], bins=bins, density=True, alpha=0.55,
+                  label=f"Correct (n={int(correct.sum())})")
+        axis.hist(confidence[~correct], bins=bins, density=True, alpha=0.55,
+                  label=f"Wrong (n={int((~correct).sum())})")
+        axis.set(
+            xlabel="Confidence",
+            title=model,
+            xlim=(0, 1),
+        )
+        axis.grid(axis="y", alpha=0.2)
+    axes[0].set_ylabel("Density")
+    axes[0].legend(fontsize=8)
+    fig.suptitle("Confidence distributions for correct vs wrong predictions")
+    fig.tight_layout()
+    fig.savefig(
+        figures_dir/"confidence_correct_vs_wrong.png",
+        dpi=250,
+        bbox_inches="tight",
+    )
+    plt.close(fig)
+
+
 def paired_comparisons(records: dict[tuple[str, str], list[dict[str, Any]]],
                        k: int, replicates: int, rng: np.random.Generator,
                        confidence: float) -> list[dict[str, Any]]:
@@ -559,7 +937,14 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
     confidence = float(config["metrics"]["confidence_level"])
     rng = np.random.default_rng(int(config["metrics"]["seed"]))
     records = load_records(preds_root, k)
-    run_rows, pooled_rows, calibration_rows, selective_rows, conformal_rows = [], [], [], [], []
+    run_rows, pooled_rows, calibration_rows = [], [], []
+    coverage_target_run_rows: list[dict[str, Any]] = []
+    risk_curve_runs: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+    conformal_observations: dict[
+        tuple[str, str, str, float], dict[str, list[tuple[int, bool, int]]]
+    ] = defaultdict(lambda: defaultdict(list))
+    coverage_grid = np.linspace(0.05, 1.0, 20)
+    print_selective_diagnostic(records)
     print("Prediction runs found:")
     for (model, variant), runs in sorted(records.items()):
         print(f"  {model}/{variant}: {len(runs)} run(s)")
@@ -606,53 +991,69 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                                                   1e-12, 1
                                               )).mean())})
                 val_prob = r["val_softmax"]
-                val_conf = val_prob.max(axis=1)
-                val_correct = val_prob.argmax(axis=1) == r["val_true"]
-                for target_risk in (0.01, 0.02, 0.05):
-                    threshold = None
-                    for candidate in sorted(np.unique(val_conf), reverse=True):
-                        selected = val_conf >= candidate
-                        if selected.sum() and (~val_correct[selected]).mean() <= target_risk:
-                            threshold = float(candidate)
-                            break
-                    if threshold is None:
-                        threshold = float(np.nan)
-                    test_selected = r["softmax"].max(axis=1) >= threshold
-                    test_correct = r["y_pred"] == r["y_true"]
-                    coverage = test_selected.mean()
-                    risk = (1-test_correct[test_selected].mean()) if test_selected.any() else np.nan
-                    diseased_mask = r["y_true"] != 0
-                    diseased_to_healthy = int(np.sum(diseased_mask & (r["y_true"] != r["y_pred"]) &
-                                                   (r["y_pred"] == 0)))
-                    caught = int(np.sum(test_selected & diseased_mask & (r["y_true"] != r["y_pred"]) &
-                                        (r["y_pred"] == 0)))
-                    y = r["y_true"]; p = r["softmax"]
-                    conf = p.max(axis=1); order = np.argsort(-conf)
-                    corr = p.argmax(axis=1) == y
-                    risk_curve = np.cumsum(~corr[order])/np.arange(1, len(order)+1)
-                    coverage_curve = np.arange(1, len(order)+1)/len(order)
-                    auc = float(np.trapezoid(risk_curve, coverage_curve))
-                    selective_rows.append({"model": model, "variant": variant, "seed": r["seed"],
-                                           "fold": r["fold"], "target_risk": target_risk,
-                                           "threshold": threshold, "coverage": coverage,
-                                           "n_selected": int(test_selected.sum()),
-                                           "selective_risk": risk, "aurc": auc,
-                                           "diseased_as_healthy": diseased_to_healthy,
-                                           "diseased_as_healthy_caught": caught})
+                val_confidence = val_prob.max(axis=1)
+                test_prob = r["softmax"]
+                test_confidence = test_prob.max(axis=1)
+                test_predictions = test_prob.argmax(axis=1)
+                test_correct = test_predictions == r["y_true"]
+                for target_coverage in (0.98, 0.95, 0.90):
+                    tau = float(np.quantile(val_confidence, 1-target_coverage))
+                    selected = test_confidence >= tau
+                    coverage_target_run_rows.append({
+                        "model": model,
+                        "variant": variant,
+                        "seed": r["seed"],
+                        "fold": r["fold"],
+                        "target_coverage": target_coverage,
+                        "tau": tau,
+                        "test_coverage": float(selected.mean()),
+                        "selective_risk": (
+                            float(np.mean(~test_correct[selected]))
+                            if selected.any()
+                            else np.nan
+                        ),
+                        "errors_withheld": int(np.sum(~test_correct & ~selected)),
+                    })
+
+                curve, aurc = risk_curve_for_run(
+                    test_prob, r["y_true"], coverage_grid
+                )
+                risk_curve_runs[(model, variant)].append({
+                    "curve": curve,
+                    "aurc": aurc,
+                })
+
+                conformal_methods = (
+                    "LAC",
+                    "APS",
+                    "LAC_Mondrian",
+                    "APS_Mondrian",
+                    "APS_Randomized",
+                    "APS_Mondrian_Randomized",
+                )
                 for alpha in (0.05, 0.10):
-                    lac_sets_out, q = lac_sets(r["val_softmax"], r["val_true"], r["softmax"], alpha)
-                    aps = aps_sets(r["val_softmax"], r["val_true"], r["softmax"], alpha)
-                    for method, sets in (("LAC", lac_sets_out), ("APS", aps)):
-                        contains = sets[np.arange(len(r["y_true"])), r["y_true"]]
-                        sizes = sets.sum(axis=1)
-                        row = {"model": model, "variant": variant, "seed": r["seed"],
-                               "fold": r["fold"], "method": method, "alpha": alpha,
-                               "coverage": contains.mean(), "mean_set_size": sizes.mean(),
-                               "lac_quantile": q if method == "LAC" else np.nan}
-                        for c, name in enumerate(class_names):
-                            mask = r["y_true"] == c
-                            row[f"coverage_class_{c}_{name}"] = contains[mask].mean() if mask.any() else np.nan
-                        conformal_rows.append(row)
+                    for method in conformal_methods:
+                        prediction_sets = conformal_prediction_sets(
+                            val_prob,
+                            r["val_true"],
+                            test_prob,
+                            alpha,
+                            method,
+                            rng,
+                        )
+                        contains = prediction_sets[
+                            np.arange(len(r["y_true"])), r["y_true"]
+                        ]
+                        sizes = prediction_sets.sum(axis=1)
+                        key = (model, variant, method, alpha)
+                        for index, image_path in enumerate(r["image_paths"]):
+                            conformal_observations[key][str(image_path)].append(
+                                (
+                                    int(r["y_true"][index]),
+                                    bool(contains[index]),
+                                    int(sizes[index]),
+                                )
+                            )
 
         pooled_val_logits = [
             r["val_logits"] for r in runs
@@ -712,9 +1113,90 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
         save_reliability(p, y, f"{model} - {variant}", out_dir/"figures"/f"reliability_{variant}_{model}")
         save_risk_curve(runs, f"{model} - {variant}", out_dir/"figures"/f"risk_coverage_{variant}_{model}")
 
+    selective_rows: list[dict[str, Any]] = []
+    risk_curve_rows: list[dict[str, Any]] = []
+    risk_auc_rows: list[dict[str, Any]] = []
+    for (model, variant), run_curves in sorted(risk_curve_runs.items()):
+        curve_values = np.stack([item["curve"] for item in run_curves])
+        auc_values = np.asarray([item["aurc"] for item in run_curves], dtype=np.float64)
+        run_count = len(run_curves)
+        bootstrap_indices = rng.integers(
+            0, run_count, size=(replicates, run_count)
+        )
+        bootstrap_curves = curve_values[bootstrap_indices].mean(axis=1)
+        bootstrap_aucs = auc_values[bootstrap_indices].mean(axis=1)
+        tail = (1-confidence)/2
+        curve_lowers, curve_uppers = np.quantile(
+            bootstrap_curves, [tail, 1-tail], axis=0
+        )
+        for index, coverage_value in enumerate(coverage_grid):
+            risk_curve_rows.append({
+                "model": model,
+                "variant": variant,
+                "coverage": float(coverage_value),
+                "risk_mean": float(curve_values[:, index].mean()),
+                "risk_ci_lower": float(curve_lowers[index]),
+                "risk_ci_upper": float(curve_uppers[index]),
+                "n_runs": run_count,
+                "ci_method": "percentile bootstrap over runs",
+            })
+        auc_lower, auc_upper = np.quantile(bootstrap_aucs, [tail, 1-tail])
+        risk_auc_rows.append({
+            "model": model,
+            "variant": variant,
+            "aurc_mean": float(auc_values.mean()),
+            "aurc_ci_lower": float(auc_lower),
+            "aurc_ci_upper": float(auc_upper),
+            "n_runs": run_count,
+            "ci_method": "percentile bootstrap over runs",
+        })
+
+    for model, variant, target_coverage in sorted({
+        (row["model"], row["variant"], row["target_coverage"])
+        for row in coverage_target_run_rows
+    }):
+        run_rows_for_target = [
+            row for row in coverage_target_run_rows
+            if row["model"] == model
+            and row["variant"] == variant
+            and row["target_coverage"] == target_coverage
+        ]
+        summary: dict[str, Any] = {
+            "model": model,
+            "variant": variant,
+            "target_coverage": target_coverage,
+            "n_runs": len(run_rows_for_target),
+            "bootstrap_method": "percentile bootstrap over runs",
+        }
+        for metric, source in (
+            ("tau", "tau"),
+            ("test_coverage", "test_coverage"),
+            ("selective_risk", "selective_risk"),
+            ("errors_withheld", "errors_withheld"),
+        ):
+            mean, lower, upper = bootstrap_mean_interval(
+                [row[source] for row in run_rows_for_target],
+                replicates,
+                confidence,
+                rng,
+            )
+            summary[f"{metric}_mean"] = mean
+            summary[f"{metric}_ci_lower"] = lower
+            summary[f"{metric}_ci_upper"] = upper
+        selective_rows.append(summary)
+
+    conformal_rows = conformal_summary_rows(
+        conformal_observations,
+        class_names,
+        replicates,
+        confidence,
+        rng,
+    )
+
     per_model_mean: dict[tuple[str,str], dict[str,Any]] = {}
     per_class_rows: list[dict[str, Any]] = []
     diseased_called_healthy_rows: list[dict[str, Any]] = []
+    selective_fixed_rows: list[dict[str, Any]] = []
     for (model, variant), runs in sorted(records.items()):
         vals_by_metric: dict[str,list[float]] = defaultdict(list)
         for row in run_rows:
@@ -815,37 +1297,29 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                 "aggregation": "pooled across seeds by averaging probabilities per image",
             })
 
-        val_by_path: dict[str, dict[str, Any]] = {}
-        for run in runs:
-            if run["val_softmax"] is None or run["val_true"] is None:
-                continue
-            # Prediction archives do not carry validation image paths; fold occurrence is sufficient
-            # because pooled validation threshold calibration is aggregate-only here.
-            for index, (true_label, probabilities) in enumerate(zip(run["val_true"], run["val_softmax"])):
-                key = f"{run['seed']}:{run['fold']}:{index}"
-                val_by_path[key] = {
-                    "y": int(true_label),
-                    "probabilities": probabilities.copy(),
-                    "count": 1,
-                }
-        val_y = np.asarray([entry["y"] for entry in val_by_path.values()], dtype=np.int64)
-        val_p = np.asarray([entry["probabilities"] for entry in val_by_path.values()], dtype=np.float64)
-
-        thresholds: dict[float, float] = {}
-        if len(val_y):
-            val_conf = val_p.max(axis=1)
-            val_correct = val_p.argmax(axis=1) == val_y
-            for target_risk in (0.01, 0.02, 0.05):
-                threshold = float(np.nan)
-                for candidate in sorted(np.unique(val_conf), reverse=True):
-                    selected = val_conf >= candidate
-                    if selected.sum() and (~val_correct[selected]).mean() <= target_risk:
-                        threshold = float(candidate)
-                        break
-                thresholds[target_risk] = threshold
-
         test_confidence = p_pooled.max(axis=1)
         test_predictions = predictions_pooled
+        fixed_thresholds = (0.60, 0.70, 0.80, 0.90, 0.95)
+        healthy_thresholds = (0.80, 0.90, 0.95)
+        for tau in fixed_thresholds:
+            selected = test_confidence >= tau
+            selective_fixed_rows.append({
+                "model": model,
+                "variant": variant,
+                **threshold_rule_metrics(
+                    y_pooled, p_pooled, selected, "fixed_confidence", tau
+                ),
+            })
+        for tau in healthy_thresholds:
+            selected = (test_predictions != 0) | (test_confidence >= tau)
+            selective_fixed_rows.append({
+                "model": model,
+                "variant": variant,
+                **threshold_rule_metrics(
+                    y_pooled, p_pooled, selected, "healthy_only", tau
+                ),
+            })
+
         for true_class_id, error_name in ((1, "rust_to_healthy"), (2, "spot_to_healthy")):
             error_mask = (y_pooled == true_class_id) & (test_predictions == 0)
             error_count = int(np.sum(error_mask))
@@ -860,12 +1334,20 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                 "mean_error_softmax_confidence": float(np.mean(test_confidence[error_mask])) if error_count else 0.0,
                 "mean_healthy_probability": float(np.mean(p_pooled[error_mask, 0])) if error_count else 0.0,
             }
-            for target_risk in (0.01, 0.02, 0.05):
-                threshold = thresholds.get(target_risk, np.nan)
-                flagged = int(np.sum(error_mask & (test_confidence < threshold))) if np.isfinite(threshold) else 0
-                row[f"risk_{int(target_risk*100):02d}_threshold"] = threshold
-                row[f"risk_{int(target_risk*100):02d}_flagged_count"] = flagged
-                row[f"risk_{int(target_risk*100):02d}_flagged_rate"] = float(flagged/error_count) if error_count else 0.0
+            for tau in fixed_thresholds:
+                prefix = f"fixed_tau_{int(round(tau*100)):02d}"
+                flagged = int(np.sum(error_mask & (test_confidence < tau)))
+                row[f"{prefix}_flagged_count"] = flagged
+                row[f"{prefix}_flagged_rate"] = (
+                    float(flagged/error_count) if error_count else 0.0
+                )
+            for tau in healthy_thresholds:
+                prefix = f"healthy_tau_{int(round(tau*100)):02d}"
+                flagged = int(np.sum(error_mask & (test_confidence < tau)))
+                row[f"{prefix}_flagged_count"] = flagged
+                row[f"{prefix}_flagged_rate"] = (
+                    float(flagged/error_count) if error_count else 0.0
+                )
             diseased_called_healthy_rows.append(row)
 
     flat_mean=[row for rows in per_model_mean.values() for row in rows]
@@ -878,12 +1360,23 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
               ["model","variant","class_id","class_name","precision","precision_ci_lower","precision_ci_upper",
                "recall","recall_ci_lower","recall_ci_upper","f1","f1_ci_lower","f1_ci_upper",
                "support","support_ci_lower","support_ci_upper","aggregation"])
-    write_csv(out_dir/"diseased_called_healthy.csv", diseased_called_healthy_rows,
-              ["model","variant","error_type","true_class_support","error_count","error_rate",
-               "mean_error_softmax_confidence","mean_healthy_probability",
-               "risk_01_threshold","risk_01_flagged_count","risk_01_flagged_rate",
-               "risk_02_threshold","risk_02_flagged_count","risk_02_flagged_rate",
-               "risk_05_threshold","risk_05_flagged_count","risk_05_flagged_rate"])
+    diseased_fields = [
+        "model",
+        "variant",
+        "error_type",
+        "true_class_support",
+        "error_count",
+        "error_rate",
+        "mean_error_softmax_confidence",
+        "mean_healthy_probability",
+    ]
+    for tau in (0.60, 0.70, 0.80, 0.90, 0.95):
+        prefix = f"fixed_tau_{int(round(tau*100)):02d}"
+        diseased_fields.extend([f"{prefix}_flagged_count", f"{prefix}_flagged_rate"])
+    for tau in (0.80, 0.90, 0.95):
+        prefix = f"healthy_tau_{int(round(tau*100)):02d}"
+        diseased_fields.extend([f"{prefix}_flagged_count", f"{prefix}_flagged_rate"])
+    write_csv(out_dir/"diseased_called_healthy.csv", diseased_called_healthy_rows, diseased_fields)
     calibration_mean_rows: list[dict[str, Any]] = []
     for (model, variant), runs in sorted(records.items()):
         run_calibration = [
@@ -929,11 +1422,49 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
               sorted({key for row in calibration_rows for key in row}) if calibration_rows else
               ["model","variant","scope","seed","fold","ece_equal_width","ece_adaptive","classwise_ece","nll","brier","temperature","temperature_bound_hit"])
     write_csv(out_dir/"selective_prediction.csv", selective_rows,
-              ["model","variant","seed","fold","target_risk","threshold","coverage","n_selected","selective_risk","aurc","diseased_as_healthy","diseased_as_healthy_caught"])
-    conformal_fields = ["model","variant","seed","fold","method","alpha","coverage","mean_set_size","lac_quantile"]
-    if conformal_rows:
-        conformal_fields += sorted({key for row in conformal_rows for key in row if key.startswith("coverage_class_")})
+              ["model","variant","target_coverage","n_runs","bootstrap_method",
+               "tau_mean","tau_ci_lower","tau_ci_upper",
+               "test_coverage_mean","test_coverage_ci_lower","test_coverage_ci_upper",
+               "selective_risk_mean","selective_risk_ci_lower","selective_risk_ci_upper",
+               "errors_withheld_mean","errors_withheld_ci_lower","errors_withheld_ci_upper"])
+    write_csv(out_dir/"risk_coverage.csv", risk_curve_rows,
+              ["model","variant","coverage","risk_mean","risk_ci_lower","risk_ci_upper",
+               "n_runs","ci_method"])
+    write_csv(out_dir/"risk_coverage_auc.csv", risk_auc_rows,
+              ["model","variant","aurc_mean","aurc_ci_lower","aurc_ci_upper",
+               "n_runs","ci_method"])
+    write_csv(out_dir/"selective_fixed_tau.csv", selective_fixed_rows,
+              ["model","variant","rule","tau","n_images","coverage","selective_risk",
+               "correct_predictions_withheld_pct","errors_withheld_count",
+               "rust_to_healthy_error_count","spot_to_healthy_error_count",
+               "rust_to_healthy_caught","spot_to_healthy_caught",
+               "diseased_called_healthy_error_count","diseased_called_healthy_caught",
+               "aggregation"])
+    conformal_fields = [
+        "model", "variant", "method", "alpha", "nominal_coverage",
+        "coverage", "coverage_ci_lower", "coverage_ci_upper",
+        "coverage_gap", "coverage_gap_ci_lower", "coverage_gap_ci_upper",
+        "mean_set_size", "mean_set_size_ci_lower", "mean_set_size_ci_upper",
+        "n_images", "n_occurrences", "aps_randomized", "calibration_note",
+        "ci_method",
+    ]
+    for class_id, class_name in enumerate(class_names):
+        conformal_fields.extend([
+            f"coverage_class_{class_id}_{class_name}",
+            f"coverage_class_{class_id}_ci_lower",
+            f"coverage_class_{class_id}_ci_upper",
+            f"coverage_class_{class_id}_gap",
+            f"coverage_class_{class_id}_gap_ci_lower",
+            f"coverage_class_{class_id}_gap_ci_upper",
+        ])
     write_csv(out_dir/"conformal.csv", conformal_rows, conformal_fields)
+    save_selective_conformal_figures(
+        records,
+        risk_curve_rows,
+        conformal_rows,
+        class_names,
+        out_dir/"figures",
+    )
     paired_rows = paired_comparisons(records, k, replicates, rng, confidence)
     write_csv(out_dir/"paired_comparisons.csv", paired_rows,
               ["model","baseline","variant","metric","difference_ci_lower","difference_ci_upper",
