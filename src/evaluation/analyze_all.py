@@ -178,6 +178,8 @@ def bootstrap_pooled_distributions(
         sampled_pred = sampled_probabilities.argmax(axis=1)
         for name, value in metrics(confusion(sampled_y, sampled_pred, k)).items():
             distributions[name].append(value)
+        for c in range(k):
+            distributions[f"support_class_{c}"].append(float(np.sum(sampled_y == c)))
         equal_ece, classwise_ece = ece(sampled_probabilities, sampled_y, 15, False)
         adaptive_ece, _ = ece(sampled_probabilities, sampled_y, 15, True)
         nll = float(-np.log(np.clip(
@@ -519,6 +521,8 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
         save_risk_curve(runs, f"{model} - {variant}", out_dir/"figures"/f"risk_coverage_{variant}_{model}")
 
     per_model_mean: dict[tuple[str,str], dict[str,Any]] = {}
+    per_class_rows: list[dict[str, Any]] = []
+    diseased_called_healthy_rows: list[dict[str, Any]] = []
     for (model, variant), runs in sorted(records.items()):
         vals_by_metric: dict[str,list[float]] = defaultdict(list)
         for row in run_rows:
@@ -535,15 +539,110 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                               "mean":float(np.mean(vals)),"sd":float(np.std(vals,ddof=1)) if len(vals)>1 else 0.0,
                               "ci_lower":None if ci_lower is None else float(ci_lower),
                               "ci_upper":None if ci_upper is None else float(ci_upper),
+                              "aggregation":"per-run mean +/- SD",
                               "n_runs":len(vals)})
         per_model_mean[(model,variant)] = mean_rows
+
+        y_pooled, p_pooled, _ = pool_predictions_by_image(runs)
+        predictions_pooled = p_pooled.argmax(axis=1)
+        cm_pooled = confusion(y_pooled, predictions_pooled, k)
+        pooled_metrics = metrics(cm_pooled)
+        for class_id, class_name in enumerate(class_names):
+            precision_key = f"precision_class_{class_id}"
+            recall_key = f"recall_class_{class_id}"
+            f1_key = f"f1_class_{class_id}"
+            support_key = f"support_class_{class_id}"
+            def ci_for(key: str) -> tuple[float, float]:
+                return tuple(np.quantile(pooled_distributions[key], [alpha, 1-alpha]))
+            per_class_rows.append({
+                "model": model,
+                "variant": variant,
+                "class_id": class_id,
+                "class_name": class_name,
+                "precision": pooled_metrics[precision_key],
+                "precision_ci_lower": ci_for(precision_key)[0],
+                "precision_ci_upper": ci_for(precision_key)[1],
+                "recall": pooled_metrics[recall_key],
+                "recall_ci_lower": ci_for(recall_key)[0],
+                "recall_ci_upper": ci_for(recall_key)[1],
+                "f1": pooled_metrics[f1_key],
+                "f1_ci_lower": ci_for(f1_key)[0],
+                "f1_ci_upper": ci_for(f1_key)[1],
+                "support": int(np.sum(y_pooled == class_id)),
+                "support_ci_lower": ci_for(support_key)[0],
+                "support_ci_upper": ci_for(support_key)[1],
+                "aggregation": "pooled across seeds by averaging probabilities per image",
+            })
+
+        val_by_path: dict[str, dict[str, Any]] = {}
+        for run in runs:
+            if run["val_softmax"] is None or run["val_true"] is None:
+                continue
+            # Prediction archives do not carry validation image paths; fold occurrence is sufficient
+            # because pooled validation threshold calibration is aggregate-only here.
+            for index, (true_label, probabilities) in enumerate(zip(run["val_true"], run["val_softmax"])):
+                key = f"{run['seed']}:{run['fold']}:{index}"
+                val_by_path[key] = {
+                    "y": int(true_label),
+                    "probabilities": probabilities.copy(),
+                    "count": 1,
+                }
+        val_y = np.asarray([entry["y"] for entry in val_by_path.values()], dtype=np.int64)
+        val_p = np.asarray([entry["probabilities"] for entry in val_by_path.values()], dtype=np.float64)
+
+        thresholds: dict[float, float] = {}
+        if len(val_y):
+            val_conf = val_p.max(axis=1)
+            val_correct = val_p.argmax(axis=1) == val_y
+            for target_risk in (0.01, 0.02, 0.05):
+                threshold = float(np.nan)
+                for candidate in sorted(np.unique(val_conf), reverse=True):
+                    selected = val_conf >= candidate
+                    if selected.sum() and (~val_correct[selected]).mean() <= target_risk:
+                        threshold = float(candidate)
+                        break
+                thresholds[target_risk] = threshold
+
+        test_confidence = p_pooled.max(axis=1)
+        test_predictions = predictions_pooled
+        for true_class_id, error_name in ((1, "rust_to_healthy"), (2, "spot_to_healthy")):
+            error_mask = (y_pooled == true_class_id) & (test_predictions == 0)
+            error_count = int(np.sum(error_mask))
+            support = int(np.sum(y_pooled == true_class_id))
+            row: dict[str, Any] = {
+                "model": model,
+                "variant": variant,
+                "error_type": error_name,
+                "true_class_support": support,
+                "error_count": error_count,
+                "error_rate": float(error_count / support) if support else 0.0,
+                "mean_error_softmax_confidence": float(np.mean(test_confidence[error_mask])) if error_count else 0.0,
+                "mean_healthy_probability": float(np.mean(p_pooled[error_mask, 0])) if error_count else 0.0,
+            }
+            for target_risk in (0.01, 0.02, 0.05):
+                threshold = thresholds.get(target_risk, np.nan)
+                flagged = int(np.sum(error_mask & (test_confidence < threshold))) if np.isfinite(threshold) else 0
+                row[f"risk_{int(target_risk*100):02d}_threshold"] = threshold
+                row[f"risk_{int(target_risk*100):02d}_flagged_count"] = flagged
+                row[f"risk_{int(target_risk*100):02d}_flagged_rate"] = float(flagged/error_count) if error_count else 0.0
+            diseased_called_healthy_rows.append(row)
 
     flat_mean=[row for rows in per_model_mean.values() for row in rows]
     out_dir.mkdir(parents=True, exist_ok=True)
     write_csv(out_dir/"per_model_metrics.csv", flat_mean,
-              ["model","variant","scope","metric","mean","sd","ci_lower","ci_upper","n_runs"])
+              ["model","variant","scope","metric","mean","sd","ci_lower","ci_upper","aggregation","n_runs"])
     write_csv(out_dir/"per_model_runs.csv", run_rows,
               ["model","variant","scope","seed","fold","metric","value","ci_lower","ci_upper","n_runs"])
+    write_csv(out_dir/"per_class_metrics.csv", per_class_rows,
+              ["model","variant","class_id","class_name","precision","precision_ci_lower","precision_ci_upper",
+               "recall","recall_ci_lower","recall_ci_upper","f1","f1_ci_lower","f1_ci_upper",
+               "support","support_ci_lower","support_ci_upper","aggregation"])
+    write_csv(out_dir/"diseased_called_healthy.csv", diseased_called_healthy_rows,
+              ["model","variant","error_type","true_class_support","error_count","error_rate",
+               "mean_error_softmax_confidence","mean_healthy_probability",
+               "risk_01_threshold","risk_01_flagged_count","risk_01_flagged_rate",
+               "risk_02_threshold","risk_02_flagged_count","risk_02_flagged_rate",
+               "risk_05_threshold","risk_05_flagged_count","risk_05_flagged_rate"])
     calibration_mean_rows: list[dict[str, Any]] = []
     numeric_calibration_metrics = [
         "ece_equal_width", "ece_adaptive", "classwise_ece", "nll", "brier",

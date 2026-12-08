@@ -1,0 +1,3 @@
+model,variant,error_type,true_class_support,error_count,error_rate,mean_error_softmax_confidence,mean_healthy_probability,risk_01_threshold,risk_01_flagged_count,risk_01_flagged_rate,risk_02_threshold,risk_02_flagged_count,risk_02_flagged_rate,risk_05_threshold,risk_05_flagged_count,risk_05_flagged_rate
+mobilenet_v2,plain_stratified,rust_to_healthy,489,2,0.00408997955010225,0.7922535836696625,0.7922535836696625,0.9999999264617639,2,1.0,0.9999999264617639,2,1.0,0.9999999264617639,2,1.0
+mobilenet_v2,plain_stratified,spot_to_healthy,162,6,0.037037037037037035,0.6681081876158714,0.6681081876158714,0.9999999264617639,6,1.0,0.9999999264617639,6,1.0,0.9999999264617639,6,1.0
