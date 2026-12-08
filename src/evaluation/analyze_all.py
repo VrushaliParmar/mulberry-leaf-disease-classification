@@ -245,14 +245,14 @@ def ece(probabilities: np.ndarray, y_true: np.ndarray, bins: int = 15,
     return float(result), float(np.mean(classwise))
 
 
-def temperature_scale(val_logits: np.ndarray, val_y: np.ndarray) -> tuple[float, float]:
+def temperature_scale(val_logits: np.ndarray, val_y: np.ndarray) -> tuple[float, bool]:
     def objective(log_temperature: float) -> float:
         temperature = float(np.exp(log_temperature))
         probabilities = softmax_from_logits(val_logits / temperature)
         return float(-np.mean(np.log(np.clip(probabilities[np.arange(len(val_y)), val_y], 1e-12, 1))))
     fitted = minimize_scalar(objective, bounds=(np.log(0.5), np.log(5.0)), method="bounded")
     temperature = float(np.exp(fitted.x))
-    bounded = temperature <= 0.500001 or temperature >= 4.999999
+    bounded = temperature <= 0.501 or temperature >= 4.99
     return temperature, bounded
 
 
@@ -339,6 +339,129 @@ def save_risk_curve(records: list[dict[str, Any]], title: str, stem: Path) -> No
     plt.close(fig)
 
 
+def save_model_figures(
+    records: dict[tuple[str, str], list[dict[str, Any]]],
+    model_specs: dict[str, dict[str, str]],
+    class_names: list[str],
+    figures_dir: Path,
+    replicates: int,
+    confidence: float,
+    rng: np.random.Generator,
+) -> None:
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    model_names = sorted(
+        model for model, variant in records
+        if variant == "group_aware" and records[(model, variant)]
+    )
+    figures_dir.mkdir(parents=True, exist_ok=True)
+    alpha = (1-confidence)/2
+    metric_data: dict[str, dict[str, tuple[float, float, float]]] = {
+        "macro_f1": {},
+        "leaf_spot_recall": {},
+    }
+    pooled_macro: dict[str, float] = {}
+    for model in model_names:
+        runs = records[(model, "group_aware")]
+        y_true, probabilities, _ = pool_predictions_by_image(runs)
+        values = metrics(confusion(y_true, probabilities.argmax(axis=1), len(class_names)))
+        distributions = bootstrap_pooled_distributions(runs, len(class_names), replicates, rng)
+        for metric, source_metric in (
+            ("macro_f1", "macro_f1"),
+            ("leaf_spot_recall", "recall_class_2"),
+        ):
+            lower, upper = np.quantile(distributions[source_metric], [alpha, 1-alpha])
+            point = values[source_metric]
+            metric_data[metric][model] = (point, float(lower), float(upper))
+        pooled_macro[model] = values["macro_f1"]
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5), sharey=True)
+    positions = np.arange(len(model_names))
+    for axis, metric, title in (
+        (axes[0], "macro_f1", "Macro-F1"),
+        (axes[1], "leaf_spot_recall", f"{class_names[2]} recall"),
+    ):
+        for position, model in enumerate(model_names):
+            point, lower, upper = metric_data[metric][model]
+            axis.errorbar(
+                position,
+                point,
+                yerr=[[point-lower], [upper-point]],
+                fmt="o",
+                capsize=4,
+            )
+        axis.set(
+            xticks=positions,
+            xticklabels=model_names,
+            title=title,
+            ylim=(0, 1),
+        )
+        axis.tick_params(axis="x", rotation=40)
+        axis.grid(axis="y", alpha=0.25)
+    axes[0].set_ylabel("Score")
+    fig.suptitle("Group-aware pooled metrics with image-bootstrap 95% CIs")
+    fig.tight_layout()
+    fig.savefig(figures_dir/"model_metrics_bootstrap_ci.png", dpi=250, bbox_inches="tight")
+    plt.close(fig)
+
+    fig, axis = plt.subplots(figsize=(7, 5))
+    for model in model_names:
+        size = float(model_specs[model]["fp32_weight_size_mb"])
+        axis.scatter(size, pooled_macro[model])
+        axis.annotate(model, (size, pooled_macro[model]), xytext=(5, 5),
+                      textcoords="offset points")
+    axis.set(
+        xlabel="FP32 model size (MB)",
+        ylabel="Pooled macro-F1",
+        title="Model size vs pooled macro-F1",
+    )
+    axis.grid(alpha=0.25)
+    fig.tight_layout()
+    fig.savefig(figures_dir/"model_size_vs_macro_f1.png", dpi=250, bbox_inches="tight")
+    plt.close(fig)
+
+    for model in model_names:
+        runs = records[(model, "group_aware")]
+        y_true, probabilities, _ = pool_predictions_by_image(runs)
+        cm = confusion(y_true, probabilities.argmax(axis=1), len(class_names))
+        row_totals = cm.sum(axis=1, keepdims=True)
+        normalized = np.divide(
+            cm,
+            row_totals,
+            out=np.zeros_like(cm, dtype=np.float64),
+            where=row_totals > 0,
+        )
+        fig, axis = plt.subplots(figsize=(6, 5))
+        image = axis.imshow(normalized, cmap="Blues", vmin=0, vmax=1)
+        fig.colorbar(image, ax=axis, label="Fraction of true class")
+        axis.set(
+            xticks=np.arange(len(class_names)),
+            yticks=np.arange(len(class_names)),
+            xticklabels=class_names,
+            yticklabels=class_names,
+            xlabel="Predicted class",
+            ylabel="True class",
+            title=f"{model}: pooled normalized confusion matrix",
+        )
+        plt.setp(axis.get_xticklabels(), rotation=35, ha="right")
+        for row in range(len(class_names)):
+            for column in range(len(class_names)):
+                axis.text(
+                    column,
+                    row,
+                    f"{normalized[row, column]:.1%}",
+                    ha="center",
+                    va="center",
+                    color="white" if normalized[row, column] > 0.55 else "black",
+                )
+        fig.tight_layout()
+        fig.savefig(figures_dir/f"confusion_matrix_pooled_{model}.png",
+                    dpi=250, bbox_inches="tight")
+        plt.close(fig)
+
+
 def paired_comparisons(records: dict[tuple[str, str], list[dict[str, Any]]],
                        k: int, replicates: int, rng: np.random.Generator,
                        confidence: float) -> list[dict[str, Any]]:
@@ -357,14 +480,32 @@ def paired_comparisons(records: dict[tuple[str, str], list[dict[str, Any]]],
                 continue
             base_by_path = {str(p): (int(y), int(pred)) for p, y, pred in zip(
                 base["image_paths"], base["y_true"], base["y_pred"])}
+            model_paths = {str(path) for path in r["image_paths"]}
+            if (
+                len(base_by_path) != len(base["image_paths"])
+                or len(model_paths) != len(r["image_paths"])
+                or set(base_by_path) != model_paths
+            ):
+                raise ValueError(
+                    f"Cannot pair {model}/{variant}/{r['seed']}/{r['fold']}: "
+                    "test image sets differ from the baseline."
+                )
             for p, y, pred in zip(r["image_paths"], r["y_true"], r["y_pred"]):
                 pair = base_by_path.get(str(p))
-                if pair is not None and pair[0] == int(y):
-                    aligned.append((pair[1], int(pred), int(y)))
+                if pair is None or pair[0] != int(y):
+                    raise ValueError(
+                        f"Cannot pair {model}/{variant}/{r['seed']}/{r['fold']}: "
+                        f"label mismatch for {p}."
+                    )
+                aligned.append((str(p), pair[1], int(pred), int(y)))
         if not aligned:
             continue
-        base_correct = np.asarray([base_pred == y_true for base_pred, model_pred, y_true in aligned])
-        model_correct = np.asarray([model_pred == y_true for base_pred, model_pred, y_true in aligned])
+        base_correct = np.asarray([
+            base_pred == y_true for _, base_pred, _, y_true in aligned
+        ])
+        model_correct = np.asarray([
+            model_pred == y_true for _, _, model_pred, y_true in aligned
+        ])
         model_only = int(np.sum(model_correct & ~base_correct))
         baseline_only = int(np.sum(base_correct & ~model_correct))
         p_value = 1.0
@@ -373,15 +514,29 @@ def paired_comparisons(records: dict[tuple[str, str], list[dict[str, Any]]],
                                       model_only+baseline_only, p=0.5,
                                       alternative="two-sided").pvalue)
         paired_rows = []
+        by_image: dict[str, list[tuple[str, int, int, int]]] = defaultdict(list)
+        for item in aligned:
+            by_image[item[0]].append(item)
+        image_paths = sorted(by_image)
         for metric in ("accuracy", "macro_f1"):
             difference = []
             for _ in range(replicates):
-                idx = rng.integers(0, len(aligned), size=len(aligned))
-                sample = [aligned[i] for i in idx]
-                base_cm = confusion(np.asarray([y_true for base_pred, model_pred, y_true in sample]),
-                                    np.asarray([base_pred for base_pred, model_pred, y_true in sample]), k)
-                model_cm = confusion(np.asarray([y_true for base_pred, model_pred, y_true in sample]),
-                                     np.asarray([model_pred for base_pred, model_pred, y_true in sample]), k)
+                sampled_paths = rng.choice(image_paths, size=len(image_paths), replace=True)
+                sample = [
+                    item
+                    for path in sampled_paths
+                    for item in by_image[str(path)]
+                ]
+                base_cm = confusion(
+                    np.asarray([y_true for _, _, _, y_true in sample]),
+                    np.asarray([base_pred for _, base_pred, _, _ in sample]),
+                    k,
+                )
+                model_cm = confusion(
+                    np.asarray([y_true for _, _, _, y_true in sample]),
+                    np.asarray([model_pred for _, _, model_pred, _ in sample]),
+                    k,
+                )
                 difference.append(metrics(model_cm)[metric]-metrics(base_cm)[metric])
             alpha=(1-confidence)/2
             paired_rows.append({"model":model,"baseline":"mobilenet_v2","variant":variant,
@@ -389,7 +544,9 @@ def paired_comparisons(records: dict[tuple[str, str], list[dict[str, Any]]],
                                 "difference_ci_upper":float(np.quantile(difference,1-alpha)),
                                 "mcnemar_model_only_correct":model_only,
                                 "mcnemar_baseline_only_correct":baseline_only,
-                                "mcnemar_exact_p":p_value,"n_paired_occurrences":len(aligned)})
+                                "mcnemar_exact_p":p_value,
+                                "n_paired_images":len(image_paths),
+                                "n_paired_occurrences":len(aligned)})
         rows.extend(paired_rows)
     return rows
 
@@ -443,7 +600,11 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                 te = ece(scaled, r["y_true"], 15, False)[0]
                 calibration_rows[-1].update({"temperature": temperature,
                                               "temperature_bound_hit": bound_hit,
-                                              "ece_after_temperature": te})
+                                              "ece_after_temperature": te,
+                                              "nll_after_temperature": float(-np.log(np.clip(
+                                                  scaled[np.arange(len(r["y_true"])), r["y_true"]],
+                                                  1e-12, 1
+                                              )).mean())})
                 val_prob = r["val_softmax"]
                 val_conf = val_prob.max(axis=1)
                 val_correct = val_prob.argmax(axis=1) == r["val_true"]
@@ -459,7 +620,7 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                     test_selected = r["softmax"].max(axis=1) >= threshold
                     test_correct = r["y_pred"] == r["y_true"]
                     coverage = test_selected.mean()
-                    risk = (1-test_correct[test_selected].mean()) if test_selected.any() else 1.0
+                    risk = (1-test_correct[test_selected].mean()) if test_selected.any() else np.nan
                     diseased_mask = r["y_true"] != 0
                     diseased_to_healthy = int(np.sum(diseased_mask & (r["y_true"] != r["y_pred"]) &
                                                    (r["y_pred"] == 0)))
@@ -470,10 +631,11 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                     corr = p.argmax(axis=1) == y
                     risk_curve = np.cumsum(~corr[order])/np.arange(1, len(order)+1)
                     coverage_curve = np.arange(1, len(order)+1)/len(order)
-                    auc = float(np.trapezoid(risk_curve[::-1], coverage_curve[::-1]))
+                    auc = float(np.trapezoid(risk_curve, coverage_curve))
                     selective_rows.append({"model": model, "variant": variant, "seed": r["seed"],
                                            "fold": r["fold"], "target_risk": target_risk,
                                            "threshold": threshold, "coverage": coverage,
+                                           "n_selected": int(test_selected.sum()),
                                            "selective_risk": risk, "aurc": auc,
                                            "diseased_as_healthy": diseased_to_healthy,
                                            "diseased_as_healthy_caught": caught})
@@ -506,26 +668,35 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
             pooled_temperature, pooled_bound_hit = temperature_scale(pooled_logits, pooled_y)
             pooled_test_logits = np.concatenate([r["logits"] for r in runs], axis=0)
             pooled_test_y = np.concatenate([r["y_true"] for r in runs], axis=0)
+            pooled_raw = np.concatenate([r["softmax"] for r in runs], axis=0)
             pooled_scaled = softmax_from_logits(pooled_test_logits / pooled_temperature)
-            pooled_nll = float(-np.log(np.clip(
+            pooled_raw_nll = float(-np.log(np.clip(
+                pooled_raw[np.arange(len(pooled_test_y)), pooled_test_y], 1e-12, 1
+            )).mean())
+            pooled_scaled_nll = float(-np.log(np.clip(
                 pooled_scaled[np.arange(len(pooled_test_y)), pooled_test_y], 1e-12, 1
             )).mean())
             pooled_brier = float(np.mean(np.sum(
-                (pooled_scaled - np.eye(k)[pooled_test_y])**2, axis=1
+                (pooled_raw - np.eye(k)[pooled_test_y])**2, axis=1
             )))
+            pooled_raw_ece, pooled_raw_classwise_ece = ece(pooled_raw, pooled_test_y, 15, False)
+            pooled_scaled_ece, pooled_scaled_classwise_ece = ece(pooled_scaled, pooled_test_y, 15, False)
             calibration_rows.append({
                 "model": model,
                 "variant": variant,
                 "scope": "pooled_validation",
                 "seed": None,
                 "fold": None,
-                "ece_equal_width": ece(pooled_scaled, pooled_test_y, 15, False)[0],
-                "ece_adaptive": ece(pooled_scaled, pooled_test_y, 15, True)[0],
-                "classwise_ece": ece(pooled_scaled, pooled_test_y, 15, False)[1],
-                "nll": pooled_nll,
+                "ece_equal_width": pooled_raw_ece,
+                "ece_adaptive": ece(pooled_raw, pooled_test_y, 15, True)[0],
+                "classwise_ece": pooled_raw_classwise_ece,
+                "nll": pooled_raw_nll,
                 "brier": pooled_brier,
                 "temperature": pooled_temperature,
                 "temperature_bound_hit": pooled_bound_hit,
+                "ece_after_temperature": pooled_scaled_ece,
+                "nll_after_temperature": pooled_scaled_nll,
+                "classwise_ece_after_temperature": pooled_scaled_classwise_ece,
             })
 
         y, p, pooled_paths = pool_predictions_by_image(runs)
@@ -549,25 +720,74 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
         for row in run_rows:
             if row["scope"] == "run" and row["model"] == model and row["variant"] == variant:
                 vals_by_metric[row["metric"]].append(float(row["value"]))
-        mean_rows=[]
-        pooled_distributions = bootstrap_pooled_distributions(runs, k, replicates, rng)
-        alpha=(1-confidence)/2
-        for metric, vals in sorted(vals_by_metric.items()):
-            ci_lower = ci_upper = None
-            if metric in pooled_distributions:
-                ci_lower, ci_upper = np.quantile(pooled_distributions[metric], [alpha, 1-alpha])
-            mean_rows.append({"model":model,"variant":variant,"scope":"mean_sd","metric":metric,
-                              "mean":float(np.mean(vals)),"sd":float(np.std(vals,ddof=1)) if len(vals)>1 else 0.0,
-                              "ci_lower":None if ci_lower is None else float(ci_lower),
-                              "ci_upper":None if ci_upper is None else float(ci_upper),
-                              "aggregation":"per-run mean +/- SD",
-                              "n_runs":len(vals)})
-        per_model_mean[(model,variant)] = mean_rows
+        run_calibration = [
+            row for row in calibration_rows
+            if row["scope"] == "run" and row["model"] == model and row["variant"] == variant
+        ]
+        for metric, field in (
+            ("ece", "ece_equal_width"),
+            ("nll", "nll"),
+            ("brier", "brier"),
+        ):
+            vals_by_metric[metric] = [
+                float(row[field]) for row in run_calibration if row.get(field) is not None
+            ]
+        vals_by_metric["leaf_spot_recall"] = vals_by_metric["recall_class_2"]
 
         y_pooled, p_pooled, _ = pool_predictions_by_image(runs)
         predictions_pooled = p_pooled.argmax(axis=1)
         cm_pooled = confusion(y_pooled, predictions_pooled, k)
         pooled_metrics = metrics(cm_pooled)
+        pooled_metrics["ece"] = ece(p_pooled, y_pooled, 15, False)[0]
+        pooled_metrics["nll"] = float(-np.log(np.clip(
+            p_pooled[np.arange(len(y_pooled)), y_pooled], 1e-12, 1
+        )).mean())
+        pooled_metrics["brier"] = float(np.mean(np.sum(
+            (p_pooled - np.eye(k)[y_pooled])**2, axis=1
+        )))
+        mean_rows=[]
+        pooled_distributions = bootstrap_pooled_distributions(runs, k, replicates, rng)
+        pooled_distributions["ece"] = []
+        pooled_distributions["nll"] = []
+        pooled_distributions["brier"] = []
+        for _ in range(replicates):
+            indices = rng.integers(0, len(y_pooled), size=len(y_pooled))
+            sampled_y = y_pooled[indices]
+            sampled_p = p_pooled[indices]
+            pooled_distributions["ece"].append(ece(sampled_p, sampled_y, 15, False)[0])
+            pooled_distributions["nll"].append(float(-np.log(np.clip(
+                sampled_p[np.arange(len(sampled_y)), sampled_y], 1e-12, 1
+            )).mean()))
+            pooled_distributions["brier"].append(float(np.mean(np.sum(
+                (sampled_p - np.eye(k)[sampled_y])**2, axis=1
+            ))))
+        alpha=(1-confidence)/2
+        for metric, vals in sorted(vals_by_metric.items()):
+            pooled_metric = "recall_class_2" if metric == "leaf_spot_recall" else metric
+            ci_lower = ci_upper = None
+            if pooled_metric in pooled_distributions:
+                ci_lower, ci_upper = np.quantile(
+                    pooled_distributions[pooled_metric], [alpha, 1-alpha]
+                )
+            mean_rows.append({
+                "model": model,
+                "variant": variant,
+                "scope": "per_run_mean_sd",
+                "metric": metric,
+                "mean": float(np.mean(vals)) if vals else np.nan,
+                "sd": float(np.std(vals, ddof=1)) if len(vals) > 1 else 0.0,
+                "pooled_value": (
+                    float(pooled_metrics[pooled_metric])
+                    if pooled_metric in pooled_metrics
+                    else np.nan
+                ),
+                "ci_lower": None if ci_lower is None else float(ci_lower),
+                "ci_upper": None if ci_upper is None else float(ci_upper),
+                "aggregation": "per-run mean +/- SD; pooled value averages probabilities per image",
+                "n_runs": len(vals),
+            })
+        per_model_mean[(model,variant)] = mean_rows
+
         for class_id, class_name in enumerate(class_names):
             precision_key = f"precision_class_{class_id}"
             recall_key = f"recall_class_{class_id}"
@@ -651,7 +871,7 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
     flat_mean=[row for rows in per_model_mean.values() for row in rows]
     out_dir.mkdir(parents=True, exist_ok=True)
     write_csv(out_dir/"per_model_metrics.csv", flat_mean,
-              ["model","variant","scope","metric","mean","sd","ci_lower","ci_upper","aggregation","n_runs"])
+              ["model","variant","scope","metric","mean","sd","pooled_value","ci_lower","ci_upper","aggregation","n_runs"])
     write_csv(out_dir/"per_model_runs.csv", run_rows,
               ["model","variant","scope","seed","fold","metric","value","ci_lower","ci_upper","n_runs"])
     write_csv(out_dir/"per_class_metrics.csv", per_class_rows,
@@ -665,50 +885,51 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                "risk_02_threshold","risk_02_flagged_count","risk_02_flagged_rate",
                "risk_05_threshold","risk_05_flagged_count","risk_05_flagged_rate"])
     calibration_mean_rows: list[dict[str, Any]] = []
-    numeric_calibration_metrics = [
-        "ece_equal_width", "ece_adaptive", "classwise_ece", "nll", "brier",
-        "temperature", "ece_after_temperature",
-    ]
     for (model, variant), runs in sorted(records.items()):
         run_calibration = [
             row for row in calibration_rows
             if row["scope"] == "run" and row["model"] == model and row["variant"] == variant
         ]
-        pooled_distributions = bootstrap_pooled_distributions(runs, k, replicates, rng)
-        alpha = (1-confidence)/2
-        for metric in numeric_calibration_metrics:
-            values = [float(row[metric]) for row in run_calibration if row.get(metric) is not None]
-            if not values:
-                continue
-            ci_lower = ci_upper = None
-            if metric in pooled_distributions:
-                ci_lower, ci_upper = np.quantile(pooled_distributions[metric], [alpha, 1-alpha])
-            calibration_mean_rows.append({
-                "model": model,
-                "variant": variant,
-                "scope": "mean_sd",
-                "seed": None,
-                "fold": None,
-                "ece_equal_width": float(np.mean(values)) if metric == "ece_equal_width" else None,
-                "ece_adaptive": float(np.mean(values)) if metric == "ece_adaptive" else None,
-                "classwise_ece": float(np.mean(values)) if metric == "classwise_ece" else None,
-                "nll": float(np.mean(values)) if metric == "nll" else None,
-                "brier": float(np.mean(values)) if metric == "brier" else None,
-                "temperature": float(np.mean(values)) if metric == "temperature" else None,
-                "ece_after_temperature": float(np.mean(values)) if metric == "ece_after_temperature" else None,
-                "mean": float(np.mean(values)),
-                "sd": float(np.std(values, ddof=1)) if len(values) > 1 else 0.0,
-                "ci_lower": None if ci_lower is None else float(ci_lower),
-                "ci_upper": None if ci_upper is None else float(ci_upper),
-                "metric": metric,
-                "n_runs": len(values),
-            })
+        summary: dict[str, Any] = {
+            "model": model,
+            "variant": variant,
+            "scope": "per_run_mean_sd",
+            "seed": None,
+            "fold": None,
+            "n_runs": len(run_calibration),
+            "temperature_bound_hits": sum(
+                bool(row.get("temperature_bound_hit")) for row in run_calibration
+            ),
+        }
+        for field in (
+            "ece_equal_width",
+            "nll",
+            "ece_after_temperature",
+            "nll_after_temperature",
+            "temperature",
+        ):
+            values = [
+                float(row[field]) for row in run_calibration
+                if row.get(field) is not None
+            ]
+            summary[f"{field}_mean"] = float(np.mean(values)) if values else np.nan
+            summary[f"{field}_sd"] = (
+                float(np.std(values, ddof=1)) if len(values) > 1 else 0.0
+            )
+        temperatures = [
+            float(row["temperature"]) for row in run_calibration
+            if row.get("temperature") is not None
+        ]
+        summary["temperature_min"] = min(temperatures) if temperatures else np.nan
+        summary["temperature_max"] = max(temperatures) if temperatures else np.nan
+        summary["aggregation"] = "per-run mean +/- SD"
+        calibration_mean_rows.append(summary)
     calibration_rows.extend(calibration_mean_rows)
     write_csv(out_dir/"calibration.csv", calibration_rows,
               sorted({key for row in calibration_rows for key in row}) if calibration_rows else
               ["model","variant","scope","seed","fold","ece_equal_width","ece_adaptive","classwise_ece","nll","brier","temperature","temperature_bound_hit"])
     write_csv(out_dir/"selective_prediction.csv", selective_rows,
-              ["model","variant","seed","fold","target_risk","threshold","coverage","selective_risk","aurc","diseased_as_healthy","diseased_as_healthy_caught"])
+              ["model","variant","seed","fold","target_risk","threshold","coverage","n_selected","selective_risk","aurc","diseased_as_healthy","diseased_as_healthy_caught"])
     conformal_fields = ["model","variant","seed","fold","method","alpha","coverage","mean_set_size","lac_quantile"]
     if conformal_rows:
         conformal_fields += sorted({key for row in conformal_rows for key in row if key.startswith("coverage_class_")})
@@ -717,78 +938,92 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
     write_csv(out_dir/"paired_comparisons.csv", paired_rows,
               ["model","baseline","variant","metric","difference_ci_lower","difference_ci_upper",
                "mcnemar_model_only_correct","mcnemar_baseline_only_correct","mcnemar_exact_p",
-               "n_paired_occurrences"])
+               "n_paired_images","n_paired_occurrences"])
 
-    # Leakage table and comparison are written only when both variants exist.
+    # These variants use different test partitions, so compare run distributions as unpaired.
     cluster_members = PROJECT_ROOT/"outputs"/"audit"/"cluster_members.csv"
     clustered_images = 0
     if cluster_members.is_file():
         with cluster_members.open(newline="",encoding="utf-8") as stream:
             clustered_images = sum(int(row["cluster_size"])>1 for row in csv.DictReader(stream))
     leakage_rows=[]
-    pooled_for_variant: dict[str, dict[str, Any]] = {}
     mob = records.get(("mobilenet_v2","plain_stratified"), [])
     mob_group = records.get(("mobilenet_v2","group_aware"), [])
-    paired_differences: dict[str, list[float]] = {"accuracy": [], "macro_f1": []}
-    plain_by_key = {(r["seed"], r["fold"]): r for r in mob}
-    group_by_key = {(r["seed"], r["fold"]): r for r in mob_group}
-    if mob and mob_group:
-        for key in sorted(set(plain_by_key) & set(group_by_key)):
-            plain_run = plain_by_key[key]
-            group_run = group_by_key[key]
-            plain_cm = confusion(plain_run["y_true"], plain_run["y_pred"], k)
-            group_cm = confusion(group_run["y_true"], group_run["y_pred"], k)
-            plain_vals = metrics(plain_cm)
-            group_vals = metrics(group_cm)
-            paired_differences["accuracy"].append(plain_vals["accuracy"] - group_vals["accuracy"])
-            paired_differences["macro_f1"].append(plain_vals["macro_f1"] - group_vals["macro_f1"])
     alpha = (1-confidence)/2
-    paired_ci: dict[str, tuple[float,float]] = {}
-    for metric, differences in paired_differences.items():
-        if differences:
+    variant_run_metrics: dict[str, dict[str, list[float]]] = {}
+    for variant, var_runs in (
+        ("plain_stratified", mob),
+        ("group_aware", mob_group),
+    ):
+        if not var_runs:
+            continue
+        run_values: dict[str, list[float]] = {"accuracy": [], "macro_f1": []}
+        for run in var_runs:
+            values = metrics(confusion(run["y_true"], run["y_pred"], k))
+            for metric in run_values:
+                run_values[metric].append(values[metric])
+        variant_run_metrics[variant] = run_values
+        y, probabilities, _ = pool_predictions_by_image(var_runs)
+        pooled_values = metrics(confusion(y, probabilities.argmax(axis=1), k))
+        pooled_distributions = bootstrap_pooled_distributions(var_runs, k, replicates, rng)
+        acc_ci = tuple(np.quantile(pooled_distributions["accuracy"], [alpha, 1-alpha]))
+        macro_ci = tuple(np.quantile(pooled_distributions["macro_f1"], [alpha, 1-alpha]))
+        leakage_rows.append({
+            "scope": "variant_summary",
+            "model": "mobilenet_v2",
+            "variant": variant,
+            "duplicate_cluster_images": clustered_images,
+            "n_runs": len(var_runs),
+            "accuracy_run_mean": float(np.mean(run_values["accuracy"])),
+            "accuracy_run_sd": float(np.std(run_values["accuracy"], ddof=1)),
+            "macro_f1_run_mean": float(np.mean(run_values["macro_f1"])),
+            "macro_f1_run_sd": float(np.std(run_values["macro_f1"], ddof=1)),
+            "accuracy_pooled": pooled_values["accuracy"],
+            "accuracy_pooled_ci_lower": float(acc_ci[0]),
+            "accuracy_pooled_ci_upper": float(acc_ci[1]),
+            "macro_f1_pooled": pooled_values["macro_f1"],
+            "macro_f1_pooled_ci_lower": float(macro_ci[0]),
+            "macro_f1_pooled_ci_upper": float(macro_ci[1]),
+            "partition_note": "Plain and group-aware folds have different test partitions; runs are not paired by test set.",
+        })
+
+    if mob and mob_group:
+        difference_row: dict[str, Any] = {
+            "scope": "unpaired_per_run_difference",
+            "model": "mobilenet_v2",
+            "variant": "plain_minus_group_aware",
+            "n_plain_runs": len(mob),
+            "n_group_aware_runs": len(mob_group),
+            "duplicate_cluster_images": clustered_images,
+            "partition_note": "Plain and group-aware folds have different test partitions; runs are not paired by test set.",
+        }
+        for metric in ("accuracy", "macro_f1"):
+            plain_values = np.asarray(variant_run_metrics["plain_stratified"][metric])
+            group_values = np.asarray(variant_run_metrics["group_aware"][metric])
             samples = []
             for _ in range(replicates):
-                indices = rng.integers(0, len(differences), size=len(differences))
-                samples.append(float(np.mean(np.asarray(differences)[indices])))
-            paired_ci[metric] = tuple(np.quantile(samples, [alpha, 1-alpha]))
-        else:
-            paired_ci[metric] = (np.nan, np.nan)
-    def paired_effect(metric: str) -> str:
-        differences = paired_differences[metric]
-        if not differences:
-            return "not detectable: no matched seeds/folds"
-        lower, upper = paired_ci[metric]
-        mean_difference = float(np.mean(differences))
-        if lower <= 0.0 <= upper:
-            return f"no detectable leakage effect (mean difference={mean_difference:+.4f}; CI contains 0)"
-        return f"detectable difference={mean_difference:+.4f}; CI [{lower:+.4f}, {upper:+.4f}]"
-
-    for variant, var_runs in (("plain_stratified",mob),("group_aware",mob_group)):
-        if var_runs:
-            y, p, _ = pool_predictions_by_image(var_runs)
-            cm=confusion(y,p.argmax(axis=1),k)
-            vals=metrics(cm)
-            acc_ci=wilson(int(np.trace(cm)),int(cm.sum()),confidence)
-            pooled_distributions=bootstrap_pooled_distributions(var_runs,k,replicates,rng)
-            macro_ci=tuple(np.quantile(pooled_distributions["macro_f1"],[alpha,1-alpha]))
-            pooled_for_variant[variant]={"accuracy":vals["accuracy"],"macro_f1":vals["macro_f1"]}
-            leakage_rows.append({"model":"mobilenet_v2","variant":variant,"duplicate_cluster_images":clustered_images,
-                                 "n_runs":len(var_runs),"accuracy":vals["accuracy"],
-                                 "accuracy_ci_lower":acc_ci[0],"accuracy_ci_upper":acc_ci[1],
-                                 "macro_f1":vals["macro_f1"],"macro_f1_ci_lower":macro_ci[0],
-                                 "macro_f1_ci_upper":macro_ci[1],
-                                 "mean_paired_accuracy_difference":float(np.mean(paired_differences["accuracy"])) if paired_differences["accuracy"] else np.nan,
-                                 "paired_accuracy_ci_lower":paired_ci["accuracy"][0],
-                                 "paired_accuracy_ci_upper":paired_ci["accuracy"][1],
-                                 "mean_paired_macro_f1_difference":float(np.mean(paired_differences["macro_f1"])) if paired_differences["macro_f1"] else np.nan,
-                                 "paired_macro_f1_ci_lower":paired_ci["macro_f1"][0],
-                                 "paired_macro_f1_ci_upper":paired_ci["macro_f1"][1],
-                                 "within_ci":paired_effect("accuracy")+"; "+paired_effect("macro_f1")})
+                plain_sample = plain_values[rng.integers(0, len(plain_values), size=len(plain_values))]
+                group_sample = group_values[rng.integers(0, len(group_values), size=len(group_values))]
+                samples.append(float(np.mean(plain_sample)-np.mean(group_sample)))
+            lower, upper = np.quantile(samples, [alpha, 1-alpha])
+            difference = float(np.mean(plain_values)-np.mean(group_values))
+            difference_row[f"{metric}_difference"] = difference
+            difference_row[f"{metric}_difference_ci_lower"] = float(lower)
+            difference_row[f"{metric}_difference_ci_upper"] = float(upper)
+            difference_row[f"{metric}_interpretation"] = (
+                "no detectable leakage effect"
+                if lower <= 0 <= upper
+                else "difference detectable in the unpaired run bootstrap"
+            )
+        leakage_rows.append(difference_row)
     write_csv(out_dir/"leakage.csv", leakage_rows,
-              ["model","variant","duplicate_cluster_images","n_runs","accuracy","accuracy_ci_lower","accuracy_ci_upper",
-               "macro_f1","macro_f1_ci_lower","macro_f1_ci_upper",
-               "mean_paired_accuracy_difference","paired_accuracy_ci_lower","paired_accuracy_ci_upper",
-               "mean_paired_macro_f1_difference","paired_macro_f1_ci_lower","paired_macro_f1_ci_upper","within_ci"])
+              ["scope","model","variant","duplicate_cluster_images","n_runs","n_plain_runs","n_group_aware_runs",
+               "accuracy_run_mean","accuracy_run_sd","macro_f1_run_mean","macro_f1_run_sd",
+               "accuracy_pooled","accuracy_pooled_ci_lower","accuracy_pooled_ci_upper",
+               "macro_f1_pooled","macro_f1_pooled_ci_lower","macro_f1_pooled_ci_upper",
+               "accuracy_difference","accuracy_difference_ci_lower","accuracy_difference_ci_upper","accuracy_interpretation",
+               "macro_f1_difference","macro_f1_difference_ci_lower","macro_f1_difference_ci_upper","macro_f1_interpretation",
+               "partition_note"])
 
     model_specs: dict[str, dict[str, str]] = {}
     for model_spec_path in (
@@ -800,40 +1035,77 @@ def analyze(preds_root: Path, out_dir: Path, config: dict[str, Any],
                 for spec in csv.DictReader(stream):
                     model_specs[str(spec["model"])] = spec
     model_comparison_rows: list[dict[str, Any]] = []
+    comparison_metrics = (
+        "accuracy",
+        "macro_f1",
+        "leaf_spot_recall",
+        "ece",
+        "nll",
+        "brier",
+    )
     for model_config in config.get("models", []):
         if model_config.get("status", "enabled") == "skipped":
             continue
         model_name = str(model_config["id"])
         runs = records.get((model_name, "group_aware"), [])
-        if not runs:
-            model_comparison_rows.append({
-                "model": model_name, "accuracy": "pending", "macro_f1": "pending",
-                "leaf_spot_recall": "pending", "ece": "pending", "nll": "pending",
-                "params": "pending", "model_size_mb": "pending",
-            })
-            continue
-        y, probabilities, _ = pool_predictions_by_image(runs)
-        predictions = probabilities.argmax(axis=1)
-        cm = confusion(y, predictions, k)
-        vals = metrics(cm)
-        leaf_spot_recall = vals["recall_class_2"] if "recall_class_2" in vals else np.nan
-        ece_value = ece(probabilities, y, 15, False)[0]
-        nll_value = float(-np.log(np.clip(
-            probabilities[np.arange(len(y)), y], 1e-12, 1
-        )).mean())
-        spec = model_specs.get(model_name, {})
-        model_comparison_rows.append({
+        row: dict[str, Any] = {
             "model": model_name,
-            "accuracy": vals["accuracy"],
-            "macro_f1": vals["macro_f1"],
-            "leaf_spot_recall": leaf_spot_recall,
-            "ece": ece_value,
-            "nll": nll_value,
-            "params": spec.get("parameters", "pending"),
-            "model_size_mb": spec.get("fp32_weight_size_mb", "pending"),
-        })
+            "n_runs": len(runs) if runs else "pending",
+        }
+        if not runs:
+            for metric in comparison_metrics:
+                row[f"{metric}_mean"] = "pending"
+                row[f"{metric}_sd"] = "pending"
+                row[f"{metric}_pooled"] = "pending"
+                row[f"{metric}_ci_lower"] = "pending"
+                row[f"{metric}_ci_upper"] = "pending"
+        else:
+            summaries = {
+                item["metric"]: item
+                for item in per_model_mean.get((model_name, "group_aware"), [])
+            }
+            for metric in comparison_metrics:
+                summary = summaries.get(metric)
+                if summary is None:
+                    row[f"{metric}_mean"] = "pending"
+                    row[f"{metric}_sd"] = "pending"
+                    row[f"{metric}_pooled"] = "pending"
+                    row[f"{metric}_ci_lower"] = "pending"
+                    row[f"{metric}_ci_upper"] = "pending"
+                else:
+                    row[f"{metric}_mean"] = summary["mean"]
+                    row[f"{metric}_sd"] = summary["sd"]
+                    row[f"{metric}_pooled"] = summary["pooled_value"]
+                    row[f"{metric}_ci_lower"] = summary["ci_lower"]
+                    row[f"{metric}_ci_upper"] = summary["ci_upper"]
+        spec = model_specs.get(model_name, {})
+        row["params"] = spec.get("parameters", "pending")
+        row["model_size_mb"] = spec.get("fp32_weight_size_mb", "pending")
+        row["aggregation"] = (
+            "per-run mean +/- SD is primary; pooled metrics average probabilities per image"
+        )
+        model_comparison_rows.append(row)
+    comparison_fields = ["model", "n_runs"]
+    for metric in comparison_metrics:
+        comparison_fields.extend([
+            f"{metric}_mean",
+            f"{metric}_sd",
+            f"{metric}_pooled",
+            f"{metric}_ci_lower",
+            f"{metric}_ci_upper",
+        ])
+    comparison_fields.extend(["params", "model_size_mb", "aggregation"])
     write_csv(out_dir/"model_comparison.csv", model_comparison_rows,
-              ["model","accuracy","macro_f1","leaf_spot_recall","ece","nll","params","model_size_mb"])
+              comparison_fields)
+    save_model_figures(
+        records,
+        model_specs,
+        class_names,
+        out_dir/"figures",
+        replicates,
+        confidence,
+        rng,
+    )
 
     found={f"{model}/{variant}":len(runs) for (model,variant),runs in sorted(records.items())}
     print(json.dumps(found, indent=2))
