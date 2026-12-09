@@ -1,0 +1,1092 @@
+partition,path,label
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1460.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1452.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1505.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2053.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132156.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1635.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (41).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1705.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1362.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1833.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1288.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145344.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1817.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1706.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160008.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1690.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2071.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1346.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1403.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1367.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (54).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1372.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132614.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1474.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160040.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1998.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1440.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132014.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1415.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1765.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1697.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152210.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1425.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2038.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1306.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1786.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0791.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1388.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (6).JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\s (7).JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1948.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1528.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1467.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1358.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155905.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1744.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153639.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1350.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1823.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1826.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_3.jpg,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1753.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2065.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145323.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1610.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1356.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1493.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1777.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\s.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1604.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221216_152128.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1285.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160617.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140723.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1619.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1599.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153109.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1851.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160648.jpg,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (5).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1812.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140910.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1820.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1634.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1684.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1529.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1737.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1759.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1499.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2063.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153924.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1711.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1830.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155615.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2091.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150114.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1559.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1682.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1727.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1789.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1536.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_120654.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1543.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1701.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1683.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1935.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1796.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1473.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1580.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1709.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140630.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1478.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1430.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1787.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2119.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1668.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1507.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (34).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2061.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (39).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1795.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145629.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1357.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155535.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1647.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1389.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2131.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152425.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2022.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140649.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1957.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (7).JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (31).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1330.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1926.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2035.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_5.jpg,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2064.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2097.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145905.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1232.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (5).JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0753.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_14.jpg,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2021.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1523.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1470.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1322.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1572.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140759.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1655.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1633.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1922.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1691.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1822.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1240.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141236.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141444.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (2).JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0749.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140500.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1412.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1570.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1992.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153311.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140200.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1665.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_15.jpg,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (16).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_122755.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2000.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1618.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1774.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1649.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141557.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0778.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1818.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1320.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1471.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0768.JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0771.JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (36).JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0780.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132629.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1577.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1656.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1984.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1985.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (43).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1962.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1696.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1743.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2059.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1281.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1414.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2015.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141420.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2046.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1973.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2034.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (52).JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (27).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141730.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2117.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (38).JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (1).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131802.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (57).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1785.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1704.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2051.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1496.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153822.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1627.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150054.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1999.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1459.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1666.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1301.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1783.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140621.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1837.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1954.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1963.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1932.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1967.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221216_152201.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150419.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1384.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1829.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1402.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160316.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1775.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2083.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1303.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2093.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1858.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2099.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1920.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1800.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (3).JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (15).JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1369.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1956.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1383.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1726.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1538.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_2.jpg,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1573.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131547.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1681.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1934.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131647.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1522.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1480.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1379.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221216_141840.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140225.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1548.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1488.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1397.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1506.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1498.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1927.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1503.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2118.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1959.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2007.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2125.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1453.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1807.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1229.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1343.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_135717.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145437.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1364.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_0776.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1811.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1700.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2043.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (8).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2020.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153829.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1990.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1249.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153142.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140301.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153320.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131453.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145459.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160338.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1443.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_151902.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1834.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1802.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_144916.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1975.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145945.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140233.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150933.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1850.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1940.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1375.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0754.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1676.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1714.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140740.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (13).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1699.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152340.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1387.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1842.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1995.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1317.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1408.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153512.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1360.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155622.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132217.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1828.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2013.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1564.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0762.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1663.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1824.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1735.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1798.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1600.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2011.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (55).JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0752.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1539.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1750.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_151936.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1558.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1630.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150246.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1373.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153118.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1988.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (2).JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (21).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1490.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (56).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1718.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1409.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_7.jpg,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1945.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1629.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155632.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1479.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150158.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160523.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1857.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1719.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1432.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1791.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1313.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1449.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1617.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160346.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1495.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1597.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1739.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1679.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150326.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145806.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1730.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1740.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1233.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1234.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1534.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1311.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160111.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1707.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1733.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1651.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160355.jpg,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (14).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153735.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1949.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2018.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152553.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1853.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1292.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1976.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1980.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1451.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132101.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1827.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1422.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0790.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141359.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0763.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1454.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1836.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141905.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1650.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1997.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153348.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1296.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_13.jpg,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1781.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1667.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1546.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1819.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1930.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2129.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1611.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2001.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0803.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1475.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1993.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1327.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1923.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1517.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155510.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_4.jpg,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (1).JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160657.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1924.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_8.jpg,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1584.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2113.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1694.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1938.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1385.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1231.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2074.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1524.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1431.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1728.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1401.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160152.jpg,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160232.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2123.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2027.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1982.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1929.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1756.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_1241.JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160435.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150623.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1793.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1754.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1855.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1445.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153207.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2116.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1520.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1832.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1300.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (7).JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (20).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1764.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2040.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140403.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1771.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1689.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1298.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1732.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1671.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1521.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160533.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145428.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1586.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221216_144816.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_0804.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1390.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1703.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150528.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1319.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1847.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1766.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1353.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1333.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1489.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2122.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1554.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1352.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152444.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1693.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1315.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141738.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152146.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1464.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1840.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (11).JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141216.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1239.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150104.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1377.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1290.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1463.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1556.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_9.jpg,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (32).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1996.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1748.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1854.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152138.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2008.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153100.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150351.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (45).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1921.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (13).JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1636.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1991.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1339.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0787.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1978.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1768.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145559.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (16).JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1396.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0786.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1562.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0761.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1746.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1481.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152024.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2028.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2089.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1966.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2073.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1484.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1588.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160000.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1602.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1794.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1760.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153438.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1366.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160120.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1341.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (25).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153836.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1368.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1284.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1710.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1686.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2048.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153857.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_142250.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150404.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1294.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1778.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153457.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153706.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1497.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (61).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145610.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1540.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1513.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1653.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1374.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1758.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155542.jpg,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (19).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1370.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2092.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1242.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1953.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1939.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1965.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1266.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1393.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2081.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1395.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155517.jpg,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0799.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1809.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1325.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1338.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0764.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2087.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221216_141831.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132510.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1456.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132126.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153547.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1660.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (4).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145302.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\s (5).JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140704.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1677.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1400.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1712.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1502.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0792.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131911.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1944.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2088.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1831.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1492.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (10).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2069.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150208.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1790.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1404.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152003.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1846.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (14).JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1462.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1942.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131500.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1687.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\h (12).JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160254.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1741.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (46).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145532.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1501.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1380.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1331.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_142007.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (26).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1596.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1560.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1776.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1448.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1843.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140810.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1544.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (6).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1755.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152028.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2033.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141346.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1838.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1964.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1986.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1363.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0766.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1545.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0783.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1508.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1715.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2024.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0751.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1483.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2014.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1747.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150841.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1289.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1461.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140437.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1941.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (17).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2130.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2082.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1757.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1692.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1230.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221216_145205.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1669.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1616.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2062.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1555.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1960.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150514.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1605.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (59).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1442.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150217.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0784.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145919.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1598.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131420.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2068.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (49).JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155428.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1399.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1685.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160034.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1657.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153358.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2039.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1813.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2049.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1494.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1515.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1673.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (37).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150537.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_142121.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2127.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150450.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_120608.jpg,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153411.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1844.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2044.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (22).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2060.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2128.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0788.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1468.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1441.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1672.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1664.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1574.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1762.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2023.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1410.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155823.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1606.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1386.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140847.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2126.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1349.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141246.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160716.jpg,2
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160425.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1698.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131555.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2052.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131515.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (35).JPG,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (42).JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1931.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1244.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155834.jpg,2
+train,dataset/Mulberry_Leaf\Leaf spot\s (9).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1407.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140335.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2120.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2029.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1974.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153716.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1708.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145422.jpg,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (30).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1413.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153424.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1955.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1293.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_142043.jpg,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2096.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1594.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160100.jpg,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1237.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0798.JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1613.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1937.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2037.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1981.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1972.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2025.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_20.jpg,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2121.JPG,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1334.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2077.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2042.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160053.jpg,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2004.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (33).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1561.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (53).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1238.JPG,1
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1305.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_12.jpg,0
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1571.JPG,1
+train,dataset/Mulberry_Leaf\Leaf spot\s (50).JPG,2
+train,dataset/Mulberry_Leaf\Leaf Rust\IMG_1632.JPG,1
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2054.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1769.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1772.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\IMG_0781.JPG,2
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2094.JPG,0
+train,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1734.JPG,0
+train,dataset/Mulberry_Leaf\Leaf spot\s (28).JPG,2
+val,dataset/Mulberry_Leaf\Leaf spot\s (24).JPG,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1583.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1337.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153517.jpg,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_2072.JPG,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1767.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150827.jpg,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1458.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1447.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_10.jpg,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1371.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2076.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1316.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1436.JPG,1
+val,dataset/Mulberry_Leaf\Leaf spot\s (15).JPG,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1450.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1659.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145340.jpg,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160021.jpg,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1797.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_122744.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2031.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1947.JPG,0
+val,dataset/Mulberry_Leaf\Leaf spot\s (11).JPG,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1773.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1951.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2066.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145521.jpg,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160552.jpg,2
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_0785.JPG,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131936.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1688.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1477.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1429.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1674.JPG,0
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_0758.JPG,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150549.jpg,1
+val,dataset/Mulberry_Leaf\Leaf spot\s (18).JPG,2
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_1256.JPG,2
+val,dataset/Mulberry_Leaf\Leaf spot\s (51).JPG,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_122742.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1943.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1328.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145413.jpg,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_122720.jpg,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153646.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2047.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150127.jpg,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155454.jpg,2
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_0777.JPG,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1394.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1675.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1287.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131529.jpg,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1323.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1742.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1535.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1365.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153215.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1815.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1814.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1928.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1235.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1987.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1516.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150316.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1968.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2003.JPG,0
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155446.jpg,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131743.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1731.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1799.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153158.jpg,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_1307.JPG,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132641.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2026.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1485.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1958.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1648.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1751.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1615.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1435.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1434.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2132.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1612.JPG,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_155605.jpg,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2098.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1792.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_11.jpg,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1810.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1455.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1340.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1416.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1736.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2006.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1723.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1841.JPG,0
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_0779.JPG,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1845.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1608.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1805.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1421.JPG,1
+val,dataset/Mulberry_Leaf\Leaf spot\s (47).JPG,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1472.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2070.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1228.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1566.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1614.JPG,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_0750.JPG,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1969.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_120618.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2095.JPG,0
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160138.jpg,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1662.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1304.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1603.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_18.jpg,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1763.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145512.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2010.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2078.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2057.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1661.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1670.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1236.JPG,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_0828.JPG,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\h.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150928.jpg,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1626.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1782.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150717.jpg,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1291.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2114.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1761.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1537.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1476.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1500.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2041.JPG,0
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160331.jpg,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145034.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_1.jpg,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1702.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132048.jpg,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132542.jpg,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_142059.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2030.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1482.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1970.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140445.jpg,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160405.jpg,2
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145828.jpg,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1654.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1250.JPG,1
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1504.JPG,1
+val,dataset/Mulberry_Leaf\Leaf spot\s (48).JPG,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1979.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2085.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141919.jpg,1
+val,dataset/Mulberry_Leaf\Leaf spot\IMG_0770.JPG,2
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1749.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1680.JPG,0
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1780.JPG,0
+val,dataset/Mulberry_Leaf\Leaf Rust\IMG_1437.JPG,1
+val,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1724.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_142300.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1825.JPG,0
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160416.jpg,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_151841.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1989.JPG,0
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_0760.JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153121.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_20221216_144845.jpg,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1590.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1950.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1446.JPG,1
+test,dataset/Mulberry_Leaf\Leaf spot\s (29).JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150136.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1260.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1312.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132116.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1801.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1628.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1444.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141408.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1816.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\h (4).JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1936.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1318.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140538.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\s (58).JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_144902.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_141722.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153848.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2079.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1994.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1852.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2084.JPG,0
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_0765.JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153815.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1321.JPG,1
+test,dataset/Mulberry_Leaf\Leaf spot\s (63).JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1607.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2036.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1549.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1678.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2086.JPG,0
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160303.jpg,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2016.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2058.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1332.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1745.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131806.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152115.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1946.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1420.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\s (6).JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153324.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2090.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1424.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2080.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1803.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1469.JPG,1
+test,dataset/Mulberry_Leaf\Leaf spot\s (60).JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1355.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\s (2).JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1326.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2133.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2002.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2050.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1804.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1267.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1695.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153914.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145753.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_0782.JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1620.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1581.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1721.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1808.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150852.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_1255.JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150632.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160609.jpg,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\h (10).JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1248.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1514.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1848.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140510.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_0759.JPG,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1738.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132001.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2019.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2005.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1977.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\h (9).JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150241.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1286.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2012.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1646.JPG,0
+test,dataset/Mulberry_Leaf\Leaf spot\s (40).JPG,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2032.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131616.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1784.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1652.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1324.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131734.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2067.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1329.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\s (3).JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152459.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1729.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1595.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1466.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1302.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153809.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1835.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1457.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1576.JPG,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_1411.JPG,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1856.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2045.JPG,0
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_20221228_160603.jpg,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_153047.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1336.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2055.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_131536.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_0774.JPG,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1770.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1658.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132231.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1806.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1788.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1961.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150301.jpg,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1342.JPG,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1983.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2056.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2115.JPG,0
+test,dataset/Mulberry_Leaf\Leaf spot\s (44).JPG,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2009.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1631.JPG,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_20221216_145050.jpg,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_19.jpg,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1525.JPG,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_0833.JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1398.JPG,1
+test,dataset/Mulberry_Leaf\Leaf spot\s (23).JPG,2
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1849.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1859.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1839.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_2124.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140902.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1925.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\Healthy_17.jpg,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1491.JPG,1
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_152010.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\s (62).JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_150602.jpg,1
+test,dataset/Mulberry_Leaf\Leaf spot\IMG_0748.JPG,2
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_132502.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1971.JPG,0
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1752.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_145853.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1952.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_20221216_140316.jpg,1
+test,dataset/Mulberry_Leaf\Disease Free leaves\IMG_1779.JPG,0
+test,dataset/Mulberry_Leaf\Leaf Rust\IMG_1295.JPG,1
+test,dataset/Mulberry_Leaf\Leaf spot\s (3).JPG,2

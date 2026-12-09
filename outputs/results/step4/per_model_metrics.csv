@@ -1,91 +1,115 @@
-model,variant,scope,metric,mean,sd,ci_lower,ci_upper,aggregation,n_runs
-efficientnet_b0,group_aware,mean_sd,accuracy,0.9757318860766018,0.011963048067091392,0.9660861594867094,0.9835013748854262,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,cohen_kappa,0.9603290930870291,0.01971798133193738,0.944803605861582,0.9732647503273337,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,diseased_sensitivity,0.9907927187316501,0.007924494926137024,0.9830756172839507,0.9969788519637462,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,f1_class_0,0.9909976520654487,0.008864132733148244,0.9843365097641159,0.9965637702503682,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,f1_class_1,0.9801994037901434,0.009991761622858527,0.9711217792902286,0.9879281714382682,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,f1_class_2,0.9187623487623489,0.038492451431224185,0.8859012464046021,0.9444613821138212,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,healthy_as_diseased,0.004532686414708886,0.00793344104764705,0.0,0.011548012359934993,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,macro_f1,0.9633198015393136,0.017970761119146497,0.9490409140466121,0.9754834120865151,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,mcc,0.960531701065169,0.019468535023564344,0.9451346850774441,0.9733363188805225,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,precision_class_0,0.9866020215739317,0.011440385224835361,0.975277758392072,0.9954763784708515,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,precision_class_1,0.9769269884665936,0.017614413213914108,0.9580712788259959,0.9871028991425072,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,precision_class_2,0.9419819554517013,0.024307866099901213,0.9138991088218461,0.9803921568627451,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,recall_class_0,0.9954673135852911,0.007933441047647047,0.988451987640065,1.0,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,recall_class_1,0.9836517924883168,0.007115716197240946,0.9749914717348928,0.9942862564380591,per-run mean +/- SD,10
-efficientnet_b0,group_aware,mean_sd,recall_class_2,0.8986559139784946,0.06368295777266027,0.8397127329192547,0.9325357873210633,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,accuracy,0.9711237648906653,0.010599156717838804,0.9578368469294225,0.9780018331805683,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,cohen_kappa,0.9529851051950461,0.017148419493106144,0.9317288782904217,0.9642062639714779,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,diseased_sensitivity,0.9930886670581328,0.006733901493178063,0.982917256131239,0.9970105749280502,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,f1_class_0,0.9932189801156497,0.005133860462197953,0.984125297302768,0.9966420158253227,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,f1_class_1,0.9723573311057624,0.010386189985699425,0.9599133784136671,0.9809736774853055,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,f1_class_2,0.9070791751576219,0.035369502909305385,0.862450164323043,0.9310422027792074,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,healthy_as_diseased,0.0034221525600835944,0.005510303787617306,0.0,0.011522070745861068,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,macro_f1,0.9575518287930114,0.0156564993104999,0.9379396789425163,0.9681272812529269,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,mcc,0.9532251813491012,0.0170442571802322,0.9319659472899974,0.964271259870906,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,precision_class_0,0.9899461913578451,0.009554863334159716,0.9749971461187215,0.9956521739130435,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,precision_class_1,0.9725420941045737,0.014105310910551585,0.9559087648982174,0.9852971813725491,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,precision_class_2,0.9188496782658188,0.05923967008287386,0.8638923917612442,0.9523889961389961,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,recall_class_0,0.9965778474399164,0.005510303787617301,0.9884779292541389,1.0,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,recall_class_1,0.9724161454647463,0.016607126789848704,0.9541417199930423,0.9839726978709895,per-run mean +/- SD,10
-mobilenet_v2,group_aware,mean_sd,recall_class_2,0.8986681329423265,0.04514946588754417,0.8409008563899869,0.9321091797318791,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,accuracy,0.965166938963596,0.009965659760834668,0.956897341888176,0.9789184234647113,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,cohen_kappa,0.9430240585053753,0.016448759937022873,0.9290167737295134,0.9651057321314739,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,diseased_sensitivity,0.9884850264239577,0.01039629630470356,0.9782270606531882,0.9953991247818991,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,f1_class_0,0.9893088989987373,0.006679686481175826,0.9823745434022606,0.9956429383347543,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,f1_class_1,0.967939328709497,0.009610532722862416,0.9589344602278554,0.9805958315197301,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,f1_class_2,0.8873681260383982,0.0378118933135749,0.8562080311576686,0.9315090803623222,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,healthy_as_diseased,0.004545454545454545,0.007945521577046602,0.0,0.007142857142857143,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,macro_f1,0.9482054512488775,0.016080777341534375,0.9348653872408318,0.9678227069186827,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,mcc,0.9435880246480597,0.016027840645665887,0.9292083388378923,0.9651977702813899,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,precision_class_0,0.9834157831566992,0.014782376761470541,0.9686765703943896,0.9934504936396431,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,precision_class_1,0.9640269617893757,0.01966128448205373,0.9474682572189228,0.9791324274311164,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,precision_class_2,0.9220857707370989,0.04997749261205008,0.8958333333333334,0.9743589743589743,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,recall_class_0,0.9954545454545455,0.007945521577046597,0.9928571428571429,1.0,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,recall_class_1,0.9724069009046918,0.018656206137705047,0.9630293919027559,0.9896081913535713,per-run mean +/- SD,10
-mobilenet_v2,plain_stratified,mean_sd,recall_class_2,0.8613636363636363,0.07820667728201157,0.8,0.912751677852349,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,accuracy,0.9738865507324604,0.006458380332363008,0.9651695692025665,0.9835013748854262,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,cohen_kappa,0.9572359912676642,0.010641173962775835,0.9432884097420832,0.973134894397848,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,diseased_sensitivity,0.993082795067528,0.0067346268442057666,0.9849827168558286,0.9984277346642575,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,f1_class_0,0.9943623633690208,0.005305724781895763,0.9871005132954794,0.9977877327160133,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,f1_class_1,0.9762259469564347,0.0070552667178707855,0.9686552072800808,0.9867771838134022,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,f1_class_2,0.9078436843530231,0.024131043688410767,0.8788876283396676,0.9425981873111782,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,healthy_as_diseased,0.0011494252873563218,0.0036348019082395166,0.0,0.007075889870199384,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,macro_f1,0.959477331559493,0.010434867682332158,0.9467841344970308,0.9744292759160226,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,mcc,0.9576432038818457,0.01044333534661171,0.943562374503696,0.9733013241908086,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,precision_class_0,0.9899608626768643,0.009642233306100515,0.9781181619256017,0.9976691331923889,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,precision_class_1,0.9671760872947482,0.01573123851486152,0.9562351776596854,0.9847335514358415,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,precision_class_2,0.9516035249871457,0.03300376659048469,0.9085670665212651,0.98,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,recall_class_0,0.9988505747126437,0.0036348019082395122,0.9929241101298006,1.0,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,recall_class_1,0.9856823016616831,0.009868789037700772,0.9736294917462359,0.995807565551923,per-run mean +/- SD,10
-mobilenet_v3_large,group_aware,mean_sd,recall_class_2,0.8706195014662755,0.0531130515899949,0.8295385254988914,0.9312544642857143,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,accuracy,0.9592264257557954,0.012245302771739519,0.9486709440879927,0.9725022914757103,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,cohen_kappa,0.9332634306620987,0.020113563137440657,0.916553978857661,0.9547381327393186,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,diseased_sensitivity,0.9831004110393424,0.008737755282905598,0.9724747306379348,0.9922726201051195,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,f1_class_0,0.9831452162070139,0.00948469639542349,0.9744156814343251,0.9907834101382489,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,f1_class_1,0.9623814987853863,0.012059105486454681,0.9509518656179611,0.9756625538204485,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,f1_class_2,0.8808299954130785,0.03572531692933349,0.8522296101994754,0.925477340694732,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,healthy_as_diseased,0.009052604698672116,0.008917289895060703,0.0021688467723838733,0.018309799744803804,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,macro_f1,0.9421189034684927,0.017153114526911168,0.9288495428735634,0.960644329724336,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,mcc,0.9335530921468731,0.019981688219535363,0.9167090091986421,0.9547785326379511,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,precision_class_0,0.97551643737037,0.0125008240614537,0.9596389882601905,0.9886376491155903,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,precision_class_1,0.9566879063559195,0.016168765980152745,0.9396364646210598,0.9762926750340938,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,precision_class_2,0.9200758568924587,0.03037707747151483,0.8775447602353825,0.9600066225165562,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,recall_class_0,0.9909473953013279,0.00891728989506071,0.9816902002551962,0.9978311532276162,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,recall_class_1,0.9682613001464253,0.012325542875968593,0.9501013513513513,0.9820008982035928,per-run mean +/- SD,10
-mobilenet_v3_small,group_aware,mean_sd,recall_class_2,0.8462823802541545,0.054216333816751776,0.8023934688762011,0.9080560951918407,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,accuracy,0.9830441445349398,0.003764503441972781,0.9752520623281393,0.9899175068744271,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,cohen_kappa,0.9724187366527458,0.00607515898409097,0.960266691588066,0.9836633531483766,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,diseased_sensitivity,0.9969289489136818,0.003964746140705785,0.9922357229794345,1.0,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,f1_class_0,0.9966163732022515,0.003936426359237174,0.9922612692856297,1.0,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,f1_class_1,0.9830913873365817,0.005978654533345631,0.9766010455003147,0.9918041150886584,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,f1_class_2,0.9461133193479568,0.01284843911257957,0.9164081510090394,0.9671690508879933,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,healthy_as_diseased,0.0022599591419816137,0.004764507252069292,0.0,0.007076310024143789,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,macro_f1,0.9752736932955968,0.005382302593906185,0.9630651787197045,0.9852990624210558,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,mcc,0.9724998969008791,0.0060379628967265515,0.9602827762541309,0.9836752439930007,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,precision_class_0,0.995518102372035,0.005786217193770287,0.9882346004439512,1.0,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,precision_class_1,0.9846797376245094,0.008480096088462896,0.9743081945984376,0.9956154591023012,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,precision_class_2,0.945536227687556,0.025846872853714228,0.9057591623036649,0.9791807432432432,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,recall_class_0,0.9977400408580184,0.0047645072520692945,0.9929236899758562,1.0,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,recall_class_1,0.9816107636431642,0.010545246794616523,0.971600991111331,0.9941297307194927,per-run mean +/- SD,10
-resnet50,group_aware,mean_sd,recall_class_2,0.9476203567937439,0.02494564240341834,0.9069689922480619,0.9766182698124621,per-run mean +/- SD,10
+model,variant,scope,metric,mean,sd,pooled_value,ci_lower,ci_upper,aggregation,n_runs
+efficientnet_b0,group_aware,per_run_mean_sd,accuracy,0.9757318860766018,0.011963048067091392,0.9752520623281393,0.9660861594867094,0.9835013748854262,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,brier,0.03853221543108458,0.01416277339559731,0.03805361737465509,0.026267110419344805,0.05160568793148787,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,cohen_kappa,0.9603290930870291,0.01971798133193738,0.9595505340257772,0.944145445258143,0.9731107025767413,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,diseased_sensitivity,0.9907927187316501,0.007924494926137024,0.9907834101382489,0.9827586206896551,0.9969837484543367,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,ece,0.016704367228017946,0.004471121371853981,0.01129424386743464,0.007010154038443465,0.01968883016589988,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,f1_class_0,0.9909976520654487,0.008864132733148244,0.9909502262443439,0.9841610962566845,0.9964672557322569,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,f1_class_1,0.9801994037901434,0.009991761622858527,0.9796747967479675,0.9696355745384402,0.9876320218809173,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,f1_class_2,0.9187623487623489,0.038492451431224185,0.9171974522292994,0.884890996293874,0.9453576751117735,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,healthy_as_diseased,0.004532686414708886,0.00793344104764705,0.004545454545454545,0.0,0.01149491498490386,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,leaf_spot_recall,0.8986559139784946,0.06368295777266027,0.8888888888888888,0.8376623376623377,0.9329369918699187,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,macro_f1,0.9633198015393136,0.017970761119146497,0.962607491740537,0.9484915687415951,0.9749597528479643,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,mcc,0.960531701065169,0.019468535023564344,0.9596596634943142,0.9442105816076893,0.9731608774236228,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,nll,0.08047548783686229,0.0252335409878229,0.079382405320972,0.056916127446106156,0.11001964697363263,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,precision_class_0,0.9866020215739317,0.011440385224835361,0.9864864864864865,0.9743589743589743,0.9955159458673167,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,precision_class_1,0.9769269884665936,0.017614413213914108,0.9737373737373738,0.9595059076262084,0.9864405561941816,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,precision_class_2,0.9419819554517013,0.024307866099901213,0.9473684210526315,0.9078924038820456,0.98,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,recall_class_0,0.9954673135852911,0.007933441047647047,0.9954545454545455,0.9885050850150962,1.0,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,recall_class_1,0.9836517924883168,0.007115716197240946,0.9856850715746421,0.9742548668385725,0.9957989772109261,per-run mean +/- SD; pooled value averages probabilities per image,10
+efficientnet_b0,group_aware,per_run_mean_sd,recall_class_2,0.8986559139784946,0.06368295777266027,0.8888888888888888,0.8376623376623377,0.9329369918699187,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,accuracy,0.9711237648906653,0.010599156717838804,0.9688359303391384,0.9587534372135655,0.9789184234647113,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,brier,0.04615730264474722,0.01437608026886205,0.04355485043595213,0.030392920657729448,0.05660672757632011,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,cohen_kappa,0.9529851051950461,0.017148419493106144,0.9492004973952485,0.9323351207621148,0.9657950587650953,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,diseased_sensitivity,0.9930886670581328,0.006733901493178063,0.9907834101382489,0.9830240354341978,0.9969184544269291,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,ece,0.022150547579332654,0.004044406229191857,0.008680452669657699,0.007378044660229394,0.01988441114773873,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,f1_class_0,0.9932189801156497,0.005133860462197953,0.9909502262443439,0.9842306511056511,0.9965716240430037,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,f1_class_1,0.9723573311057624,0.010386189985699425,0.9713701431492842,0.9607428883404505,0.9816427349382867,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,f1_class_2,0.9070791751576219,0.035369502909305385,0.8999999999999999,0.8639378478664193,0.9316086580608839,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,healthy_as_diseased,0.0034221525600835944,0.005510303787617306,0.004545454545454545,0.0,0.01165637641047477,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,leaf_spot_recall,0.8986681329423265,0.04514946588754417,0.8888888888888888,0.8397376543209877,0.9367106794703913,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,macro_f1,0.9575518287930114,0.0156564993104999,0.954106789797876,0.9384257089222356,0.9682461773632388,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,mcc,0.9532251813491012,0.0170442571802322,0.9492224290606676,0.9325284127228046,0.9658948815811113,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,nll,0.09286134704783447,0.033536282577037675,0.08734772547617208,0.06020719990545844,0.1164496345116184,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,precision_class_0,0.9899461913578451,0.009554863334159716,0.9864864864864865,0.9747111870332115,0.9955362103174603,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,precision_class_1,0.9725420941045737,0.014105310910551585,0.9713701431492843,0.9562598314082105,0.9854174246361747,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,precision_class_2,0.9188496782658188,0.05923967008287386,0.9113924050632911,0.8611023206751055,0.9527184684684685,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,recall_class_0,0.9965778474399164,0.005510303787617301,0.9954545454545455,0.9883436235895252,1.0,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,recall_class_1,0.9724161454647463,0.016607126789848704,0.9713701431492843,0.9548133595284872,0.9857433808553971,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,group_aware,per_run_mean_sd,recall_class_2,0.8986681329423265,0.04514946588754417,0.8888888888888888,0.8397376543209877,0.9367106794703913,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,accuracy,0.965166938963596,0.009965659760834668,0.9679193400549955,0.9560036663611365,0.9770852428964253,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,brier,0.05473990528760107,0.0136082795884444,0.049343564299551765,0.036422706038708175,0.0629032125175485,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,cohen_kappa,0.9430240585053753,0.016448759937022873,0.9474817798842221,0.9285124047497906,0.9625471839910877,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,diseased_sensitivity,0.9884850264239577,0.01039629630470356,0.9877112135176651,0.978524293721124,0.9954203693821202,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,ece,0.024556298760414142,0.0069345647629510095,0.005406520282206124,0.005783328389995503,0.018196162900099063,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,f1_class_0,0.9893088989987373,0.006679686481175826,0.9898534385569333,0.982925087108014,0.9956147517486527,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,f1_class_1,0.967939328709497,0.009610532722862416,0.9705583756345177,0.958592132505176,0.9807892144075232,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,f1_class_2,0.8873681260383982,0.0378118933135749,0.896774193548387,0.8580441640378549,0.929095210986978,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,healthy_as_diseased,0.004545454545454545,0.007945521577046602,0.0022727272727272726,0.0,0.007092618735504689,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,leaf_spot_recall,0.8613636363636363,0.07820667728201157,0.8580246913580247,0.80404472724258,0.9096774193548387,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,macro_f1,0.9482054512488775,0.016080777341534375,0.9523953359132794,0.9358555266529918,0.9666854366606928,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,mcc,0.9435880246480597,0.016027840645665887,0.947690597375768,0.929088477743726,0.9626765059667041,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,nll,0.1116005598055888,0.036750088879313345,0.0979212167422875,0.0681334173455526,0.13193924129243398,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,precision_class_0,0.9834157831566992,0.014782376761470541,0.9821029082774049,0.9690231071779744,0.993349214178966,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,precision_class_1,0.9640269617893757,0.01966128448205373,0.9637096774193549,0.9471572362831076,0.979719091474187,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,precision_class_2,0.9220857707370989,0.04997749261205008,0.9391891891891891,0.8972313645258851,0.9751552795031055,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,recall_class_0,0.9954545454545455,0.007945521577046597,0.9977272727272727,0.9929073812644953,1.0,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,recall_class_1,0.9724069009046918,0.018656206137705047,0.9775051124744376,0.961610310421286,0.9897766098059754,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v2,plain_stratified,per_run_mean_sd,recall_class_2,0.8613636363636363,0.07820667728201157,0.8580246913580247,0.80404472724258,0.9096774193548387,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,accuracy,0.9738865507324604,0.006458380332363008,0.9752520623281393,0.9660861594867094,0.9835013748854262,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,brier,0.04154086927777283,0.01110054625222287,0.04013623404096483,0.026517584272067105,0.053987933135343794,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,cohen_kappa,0.9572359912676642,0.010641173962775835,0.9595323629819416,0.9445107242284253,0.9732420871883121,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,diseased_sensitivity,0.993082795067528,0.0067346268442057666,0.9923195084485407,0.9848902239339499,0.9984497918461097,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,ece,0.018919886486544843,0.005325428102534091,0.00962781009703068,0.0073869275713497155,0.020092501825614274,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,f1_class_0,0.9943623633690208,0.005305724781895763,0.9932126696832579,0.9868072866730585,0.9978219376831192,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,f1_class_1,0.9762259469564347,0.0070552667178707855,0.9786802030456853,0.968878050568922,0.9872179330189526,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,f1_class_2,0.9078436843530231,0.024131043688410767,0.9137380191693291,0.8796947187245223,0.9431838330109608,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,healthy_as_diseased,0.0011494252873563218,0.0036348019082395166,0.0022727272727272726,0.0,0.007407865786578658,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,leaf_spot_recall,0.8706195014662755,0.0531130515899949,0.8827160493827161,0.8296275252525253,0.9298347613219095,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,macro_f1,0.959477331559493,0.010434867682332158,0.9618769639660908,0.9472172401005622,0.9747514883574563,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,mcc,0.9576432038818457,0.01044333534661171,0.959666028875924,0.944830202585488,0.9733088398226366,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,nll,0.08561484144613127,0.019806811637203364,0.08332184659251692,0.05447950379043336,0.11337788182165626,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,precision_class_0,0.9899608626768643,0.009642233306100515,0.9887387387387387,0.9771140745416765,0.9976958525345622,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,precision_class_1,0.9671760872947482,0.01573123851486152,0.9717741935483871,0.9564273075241497,0.9854484919702311,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,precision_class_2,0.9516035249871457,0.03300376659048469,0.9470198675496688,0.9078014184397163,0.9800098039215686,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,recall_class_0,0.9988505747126437,0.0036348019082395122,0.9977272727272727,0.9925921342134213,1.0,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,recall_class_1,0.9856823016616831,0.009868789037700772,0.9856850715746421,0.9745762711864406,0.9957894736842106,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_large,group_aware,per_run_mean_sd,recall_class_2,0.8706195014662755,0.0531130515899949,0.8827160493827161,0.8296275252525253,0.9298347613219095,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,accuracy,0.9592264257557954,0.012245302771739519,0.9605866177818515,0.9495875343721356,0.9715857011915674,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,brier,0.06352063680085115,0.01668204378530516,0.062219448935070726,0.047498150552587104,0.07909460960439345,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,cohen_kappa,0.9332634306620987,0.020113563137440657,0.9355645535682399,0.916937804994184,0.9542330171392068,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,diseased_sensitivity,0.9831004110393424,0.008737755282905598,0.9831029185867896,0.9717832077855237,0.9921392875070126,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,ece,0.028367347431010208,0.007968141740833963,0.019613467418110965,0.01400763745201345,0.03107293225254583,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,f1_class_0,0.9831452162070139,0.00948469639542349,0.9830890642615558,0.9743589743589743,0.9905037839032206,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,f1_class_1,0.9623814987853863,0.012059105486454681,0.9633401221995926,0.9515962924819774,0.9750284972173305,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,f1_class_2,0.8808299954130785,0.03572531692933349,0.8881789137380192,0.8494958093242535,0.9222306397306398,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,healthy_as_diseased,0.009052604698672116,0.008917289895060703,0.00909090909090909,0.0021597108438221498,0.01923283261802575,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,leaf_spot_recall,0.8462823802541545,0.054216333816751776,0.8580246913580247,0.8055508948545862,0.9069767441860465,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,macro_f1,0.9421189034684927,0.017153114526911168,0.9448693667330558,0.9284058479516976,0.9606372270081065,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,mcc,0.9335530921468731,0.019981688219535363,0.9356939643564992,0.9171397845100623,0.954311744908501,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,nll,0.1282944157741018,0.024505558350104904,0.12631886883899865,0.09933682625288182,0.15744894605788712,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,precision_class_0,0.97551643737037,0.0125008240614537,0.9753914988814317,0.9594795607217369,0.9882910820985358,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,precision_class_1,0.9566879063559195,0.016168765980152745,0.9594320486815415,0.9415180209939074,0.9755625601599583,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,precision_class_2,0.9200758568924587,0.03037707747151483,0.9205298013245033,0.8767062852538275,0.9583333333333334,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,recall_class_0,0.9909473953013279,0.00891728989506071,0.990909090909091,0.9807671673819742,0.9978402891561778,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,recall_class_1,0.9682613001464253,0.012325542875968593,0.967280163599182,0.9511187546041513,0.9821446216826651,per-run mean +/- SD; pooled value averages probabilities per image,10
+mobilenet_v3_small,group_aware,per_run_mean_sd,recall_class_2,0.8462823802541545,0.054216333816751776,0.8580246913580247,0.8055508948545862,0.9069767441860465,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,accuracy,0.9830441445349398,0.003764503441972781,0.9835013748854262,0.9761686526122824,0.9908340971585701,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,brier,0.027517078971875865,0.007234620563732119,0.025117563506652462,0.014978073910166274,0.037294481768831565,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,cohen_kappa,0.9724187366527458,0.00607515898409097,0.9731488381314392,0.9610295334626605,0.9849668888210619,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,diseased_sensitivity,0.9969289489136818,0.003964746140705785,0.9969278033794163,0.9921993832878314,1.0,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,ece,0.014082916608228593,0.0035985893548156926,0.00972485354673482,0.006206857843700507,0.017776588705678855,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,f1_class_0,0.9966163732022515,0.003936426359237174,0.996594778660613,0.9921774512822769,1.0,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,f1_class_1,0.9830913873365817,0.005978654533345631,0.984646878198567,0.9764957264957266,0.9920159680638723,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,f1_class_2,0.9461133193479568,0.01284843911257957,0.9444444444444444,0.9169366002214838,0.968129567694785,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,healthy_as_diseased,0.0022599591419816137,0.004764507252069292,0.0022727272727272726,0.0,0.007144574175824174,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,leaf_spot_recall,0.9476203567937439,0.02494564240341834,0.9444444444444444,0.9054034063649448,0.9748466981132076,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,macro_f1,0.9752736932955968,0.005382302593906185,0.9752287004345415,0.9632900298709607,0.985881606362333,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,mcc,0.9724998969008791,0.0060379628967265515,0.9731501708217069,0.9610673027710112,0.9849795736765296,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,nll,0.0622013795934427,0.02696929190822709,0.05430005843011089,0.03133436616863174,0.08480418918311665,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,precision_class_0,0.995518102372035,0.005786217193770287,0.9954648526077098,0.9884745410591523,1.0,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,precision_class_1,0.9846797376245094,0.008480096088462896,0.985655737704918,0.974308300395257,0.9955371892699811,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,precision_class_2,0.945536227687556,0.025846872853714228,0.9444444444444444,0.9071350931677019,0.9756134515890613,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,recall_class_0,0.9977400408580184,0.0047645072520692945,0.9977272727272727,0.9928554258241759,1.0,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,recall_class_1,0.9816107636431642,0.010545246794616523,0.983640081799591,0.9729191820483518,0.9937503248440749,per-run mean +/- SD; pooled value averages probabilities per image,10
+resnet50,group_aware,per_run_mean_sd,recall_class_2,0.9476203567937439,0.02494564240341834,0.9444444444444444,0.9054034063649448,0.9748466981132076,per-run mean +/- SD; pooled value averages probabilities per image,10

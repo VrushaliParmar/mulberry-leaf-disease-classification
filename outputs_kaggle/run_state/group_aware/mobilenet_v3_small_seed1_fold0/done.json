@@ -1,0 +1,24 @@
+{
+  "fold": 0,
+  "git_commit": "378dd2dae878774c9685d82ef978fcde1b14e406",
+  "model": "mobilenet_v3_small",
+  "model_spec": {
+    "flops_per_image": 116013643,
+    "fp32_weight_size_mb": 3.763404,
+    "keras_model_size_mb": 9.03481,
+    "model": "mobilenet_v3_small",
+    "parameters": 940851
+  },
+  "result": {
+    "flops_per_image": 116013643,
+    "fp32_weight_size_mb": 3.763404,
+    "keras_model_path": "/kaggle/working/outputs/models/group_aware/mobilenet_v3_small_seed1_fold0.keras",
+    "keras_model_size_mb": 9.03481,
+    "model": "mobilenet_v3_small",
+    "parameters": 940851,
+    "prediction_file": "/kaggle/working/outputs/preds/group_aware/mobilenet_v3_small_seed1_fold0.npz",
+    "run_seed": 1042
+  },
+  "seed": 1,
+  "variant": "group_aware"
+}

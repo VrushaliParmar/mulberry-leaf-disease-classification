@@ -1,0 +1,2 @@
+model,parameters,fp32_weight_size_mb,keras_model_size_mb,flops_per_image
+mobilenet_v2,2261827,9.047308,21.776001,613034947

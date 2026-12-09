@@ -23,7 +23,7 @@ audit:
 
 splits:
   folds: 5
-  seeds: [0, 1, 2]
+  seeds: [0, 1]
   validation_fraction: 0.15
 
 training:
@@ -32,6 +32,7 @@ training:
   head_epochs: 10
   fine_tune_epochs: 10
   early_stopping_patience: 4
+  early_stopping_fraction: 0.7
   early_stopping_monitor: val_loss
   head_learning_rate: 0.001
   fine_tune_learning_rate: 0.00001
@@ -42,11 +43,7 @@ training:
     vertical_flip: true
     rotation_factor: 0.1
     zoom_factor: 0.1
-  ablations:
-    - plain_cross_entropy
-    - class_weights
-    - label_smoothing
-    - focal_loss
+  ablations: []
   label_smoothing: 0.1
   focal_gamma: 2.0
   focal_alpha: 0.25
@@ -55,21 +52,31 @@ models:
   - id: mobilenet_v2
     family: MobileNetV2
     ablation: plain_cross_entropy
+    variants: [group_aware, plain_stratified]
   - id: mobilenet_v3_small
     family: MobileNetV3Small
     ablation: plain_cross_entropy
+    variants: [group_aware]
   - id: mobilenet_v3_large
     family: MobileNetV3Large
     ablation: plain_cross_entropy
+    variants: [group_aware]
   - id: efficientnet_b0
     family: EfficientNetB0
     ablation: plain_cross_entropy
+    variants: [group_aware]
   - id: resnet50
     family: ResNet50
     ablation: plain_cross_entropy
+    variants: [group_aware]
   - id: convnext_tiny
     family: ConvNeXtTiny
     ablation: plain_cross_entropy
+    variants: [group_aware]
+    status: skipped
+    gpu_only: true
+    optional: true
+    skip_reason: "Optional transformer; CPU timing smoke crashed. Not in today's run plan."
 
 metrics:
   bootstrap_replicates: 1000

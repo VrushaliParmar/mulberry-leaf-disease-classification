@@ -1,0 +1,7 @@
+model,variant,aurc_mean,aurc_ci_lower,aurc_ci_upper,n_runs,ci_method
+efficientnet_b0,group_aware,0.0032319279762840617,0.0013236691890561808,0.005732872145346333,10,percentile bootstrap over runs
+mobilenet_v2,group_aware,0.0032291621711968547,0.0017417514995110887,0.005061657117960274,10,percentile bootstrap over runs
+mobilenet_v2,plain_stratified,0.004217411109112909,0.002545498849940166,0.006103731666257979,10,percentile bootstrap over runs
+mobilenet_v3_large,group_aware,0.00320961115830837,0.002336797033726351,0.004062673620887531,10,percentile bootstrap over runs
+mobilenet_v3_small,group_aware,0.004817739588262255,0.003309274289314639,0.006409513607295886,10,percentile bootstrap over runs
+resnet50,group_aware,0.001382274831561446,0.0007467846007078014,0.0020404492097525237,10,percentile bootstrap over runs

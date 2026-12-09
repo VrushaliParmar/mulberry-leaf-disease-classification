@@ -17,6 +17,7 @@ __pycache__/
 # Dataset - do not upload
 dataset/Mulberry_Leaf/
 dataset/Mulberry_Leaf/**
+/kaggle_dataset*/
 
 # Processed dataset - do not upload
 outputs/processed_dataset/
@@ -49,3 +50,17 @@ outputs/**/checkpoints/
 outputs/**/models/
 outputs/**/preds/
 outputs/**/run_state/
+
+# Temporary experiment outputs and large generated artifacts
+/outputs/cache/
+/outputs/smoke/
+/outputs/smoke_resume/
+/outputs/smoke_resume_final/
+/outputs/smoke_v2/
+/outputs/timing_smoke*/
+/outputs/timing_smoke_full_fold/
+/outputs/**/checkpoints/
+/outputs/**/models/
+/kaggle_dataset_upload/
+/results_bundle.zip
+/results_for_review.zip

@@ -1,271 +1,271 @@
-variant,seed,fold,partition,class_name,class_id,count,total
-plain_stratified,0,0,train,Disease Free leaves,0,299,741
-plain_stratified,0,0,train,Leaf Rust,1,332,741
-plain_stratified,0,0,train,Leaf spot,2,110,741
-plain_stratified,0,0,validation,Disease Free leaves,0,53,131
-plain_stratified,0,0,validation,Leaf Rust,1,59,131
-plain_stratified,0,0,validation,Leaf spot,2,19,131
-plain_stratified,0,0,test,Disease Free leaves,0,88,219
-plain_stratified,0,0,test,Leaf Rust,1,98,219
-plain_stratified,0,0,test,Leaf spot,2,33,219
-plain_stratified,0,1,train,Disease Free leaves,0,299,742
-plain_stratified,0,1,train,Leaf Rust,1,332,742
-plain_stratified,0,1,train,Leaf spot,2,111,742
-plain_stratified,0,1,validation,Disease Free leaves,0,53,131
-plain_stratified,0,1,validation,Leaf Rust,1,59,131
-plain_stratified,0,1,validation,Leaf spot,2,19,131
-plain_stratified,0,1,test,Disease Free leaves,0,88,218
-plain_stratified,0,1,test,Leaf Rust,1,98,218
-plain_stratified,0,1,test,Leaf spot,2,32,218
-plain_stratified,0,2,train,Disease Free leaves,0,299,742
-plain_stratified,0,2,train,Leaf Rust,1,332,742
-plain_stratified,0,2,train,Leaf spot,2,111,742
-plain_stratified,0,2,validation,Disease Free leaves,0,53,131
-plain_stratified,0,2,validation,Leaf Rust,1,59,131
-plain_stratified,0,2,validation,Leaf spot,2,19,131
-plain_stratified,0,2,test,Disease Free leaves,0,88,218
-plain_stratified,0,2,test,Leaf Rust,1,98,218
-plain_stratified,0,2,test,Leaf spot,2,32,218
-plain_stratified,0,3,train,Disease Free leaves,0,299,742
-plain_stratified,0,3,train,Leaf Rust,1,332,742
-plain_stratified,0,3,train,Leaf spot,2,111,742
-plain_stratified,0,3,validation,Disease Free leaves,0,53,131
-plain_stratified,0,3,validation,Leaf Rust,1,59,131
-plain_stratified,0,3,validation,Leaf spot,2,19,131
-plain_stratified,0,3,test,Disease Free leaves,0,88,218
-plain_stratified,0,3,test,Leaf Rust,1,98,218
-plain_stratified,0,3,test,Leaf spot,2,32,218
-plain_stratified,0,4,train,Disease Free leaves,0,299,742
-plain_stratified,0,4,train,Leaf Rust,1,333,742
-plain_stratified,0,4,train,Leaf spot,2,110,742
-plain_stratified,0,4,validation,Disease Free leaves,0,53,131
-plain_stratified,0,4,validation,Leaf Rust,1,59,131
-plain_stratified,0,4,validation,Leaf spot,2,19,131
-plain_stratified,0,4,test,Disease Free leaves,0,88,218
-plain_stratified,0,4,test,Leaf Rust,1,97,218
-plain_stratified,0,4,test,Leaf spot,2,33,218
-plain_stratified,1,0,train,Disease Free leaves,0,299,741
-plain_stratified,1,0,train,Leaf Rust,1,332,741
-plain_stratified,1,0,train,Leaf spot,2,110,741
-plain_stratified,1,0,validation,Disease Free leaves,0,53,131
-plain_stratified,1,0,validation,Leaf Rust,1,59,131
-plain_stratified,1,0,validation,Leaf spot,2,19,131
-plain_stratified,1,0,test,Disease Free leaves,0,88,219
-plain_stratified,1,0,test,Leaf Rust,1,98,219
-plain_stratified,1,0,test,Leaf spot,2,33,219
-plain_stratified,1,1,train,Disease Free leaves,0,299,742
-plain_stratified,1,1,train,Leaf Rust,1,332,742
-plain_stratified,1,1,train,Leaf spot,2,111,742
-plain_stratified,1,1,validation,Disease Free leaves,0,53,131
-plain_stratified,1,1,validation,Leaf Rust,1,59,131
-plain_stratified,1,1,validation,Leaf spot,2,19,131
-plain_stratified,1,1,test,Disease Free leaves,0,88,218
-plain_stratified,1,1,test,Leaf Rust,1,98,218
-plain_stratified,1,1,test,Leaf spot,2,32,218
-plain_stratified,1,2,train,Disease Free leaves,0,299,742
-plain_stratified,1,2,train,Leaf Rust,1,332,742
-plain_stratified,1,2,train,Leaf spot,2,111,742
-plain_stratified,1,2,validation,Disease Free leaves,0,53,131
-plain_stratified,1,2,validation,Leaf Rust,1,59,131
-plain_stratified,1,2,validation,Leaf spot,2,19,131
-plain_stratified,1,2,test,Disease Free leaves,0,88,218
-plain_stratified,1,2,test,Leaf Rust,1,98,218
-plain_stratified,1,2,test,Leaf spot,2,32,218
-plain_stratified,1,3,train,Disease Free leaves,0,299,742
-plain_stratified,1,3,train,Leaf Rust,1,332,742
-plain_stratified,1,3,train,Leaf spot,2,111,742
-plain_stratified,1,3,validation,Disease Free leaves,0,53,131
-plain_stratified,1,3,validation,Leaf Rust,1,59,131
-plain_stratified,1,3,validation,Leaf spot,2,19,131
-plain_stratified,1,3,test,Disease Free leaves,0,88,218
-plain_stratified,1,3,test,Leaf Rust,1,98,218
-plain_stratified,1,3,test,Leaf spot,2,32,218
-plain_stratified,1,4,train,Disease Free leaves,0,299,742
-plain_stratified,1,4,train,Leaf Rust,1,333,742
-plain_stratified,1,4,train,Leaf spot,2,110,742
-plain_stratified,1,4,validation,Disease Free leaves,0,53,131
-plain_stratified,1,4,validation,Leaf Rust,1,59,131
-plain_stratified,1,4,validation,Leaf spot,2,19,131
-plain_stratified,1,4,test,Disease Free leaves,0,88,218
-plain_stratified,1,4,test,Leaf Rust,1,97,218
-plain_stratified,1,4,test,Leaf spot,2,33,218
-plain_stratified,2,0,train,Disease Free leaves,0,299,741
-plain_stratified,2,0,train,Leaf Rust,1,332,741
-plain_stratified,2,0,train,Leaf spot,2,110,741
-plain_stratified,2,0,validation,Disease Free leaves,0,53,131
-plain_stratified,2,0,validation,Leaf Rust,1,59,131
-plain_stratified,2,0,validation,Leaf spot,2,19,131
-plain_stratified,2,0,test,Disease Free leaves,0,88,219
-plain_stratified,2,0,test,Leaf Rust,1,98,219
-plain_stratified,2,0,test,Leaf spot,2,33,219
-plain_stratified,2,1,train,Disease Free leaves,0,299,742
-plain_stratified,2,1,train,Leaf Rust,1,332,742
-plain_stratified,2,1,train,Leaf spot,2,111,742
-plain_stratified,2,1,validation,Disease Free leaves,0,53,131
-plain_stratified,2,1,validation,Leaf Rust,1,59,131
-plain_stratified,2,1,validation,Leaf spot,2,19,131
-plain_stratified,2,1,test,Disease Free leaves,0,88,218
-plain_stratified,2,1,test,Leaf Rust,1,98,218
-plain_stratified,2,1,test,Leaf spot,2,32,218
-plain_stratified,2,2,train,Disease Free leaves,0,299,742
-plain_stratified,2,2,train,Leaf Rust,1,332,742
-plain_stratified,2,2,train,Leaf spot,2,111,742
-plain_stratified,2,2,validation,Disease Free leaves,0,53,131
-plain_stratified,2,2,validation,Leaf Rust,1,59,131
-plain_stratified,2,2,validation,Leaf spot,2,19,131
-plain_stratified,2,2,test,Disease Free leaves,0,88,218
-plain_stratified,2,2,test,Leaf Rust,1,98,218
-plain_stratified,2,2,test,Leaf spot,2,32,218
-plain_stratified,2,3,train,Disease Free leaves,0,299,742
-plain_stratified,2,3,train,Leaf Rust,1,332,742
-plain_stratified,2,3,train,Leaf spot,2,111,742
-plain_stratified,2,3,validation,Disease Free leaves,0,53,131
-plain_stratified,2,3,validation,Leaf Rust,1,59,131
-plain_stratified,2,3,validation,Leaf spot,2,19,131
-plain_stratified,2,3,test,Disease Free leaves,0,88,218
-plain_stratified,2,3,test,Leaf Rust,1,98,218
-plain_stratified,2,3,test,Leaf spot,2,32,218
-plain_stratified,2,4,train,Disease Free leaves,0,299,742
-plain_stratified,2,4,train,Leaf Rust,1,333,742
-plain_stratified,2,4,train,Leaf spot,2,110,742
-plain_stratified,2,4,validation,Disease Free leaves,0,53,131
-plain_stratified,2,4,validation,Leaf Rust,1,59,131
-plain_stratified,2,4,validation,Leaf spot,2,19,131
-plain_stratified,2,4,test,Disease Free leaves,0,88,218
-plain_stratified,2,4,test,Leaf Rust,1,97,218
-plain_stratified,2,4,test,Leaf spot,2,33,218
-group_aware,0,0,train,Disease Free leaves,0,302,747
-group_aware,0,0,train,Leaf Rust,1,335,747
-group_aware,0,0,train,Leaf spot,2,110,747
-group_aware,0,0,validation,Disease Free leaves,0,50,125
-group_aware,0,0,validation,Leaf Rust,1,56,125
-group_aware,0,0,validation,Leaf spot,2,19,125
-group_aware,0,0,test,Disease Free leaves,0,88,219
-group_aware,0,0,test,Leaf Rust,1,98,219
-group_aware,0,0,test,Leaf spot,2,33,219
-group_aware,0,1,train,Disease Free leaves,0,302,749
-group_aware,0,1,train,Leaf Rust,1,335,749
-group_aware,0,1,train,Leaf spot,2,112,749
-group_aware,0,1,validation,Disease Free leaves,0,50,124
-group_aware,0,1,validation,Leaf Rust,1,56,124
-group_aware,0,1,validation,Leaf spot,2,18,124
-group_aware,0,1,test,Disease Free leaves,0,88,218
-group_aware,0,1,test,Leaf Rust,1,98,218
-group_aware,0,1,test,Leaf spot,2,32,218
-group_aware,0,2,train,Disease Free leaves,0,302,748
-group_aware,0,2,train,Leaf Rust,1,335,748
-group_aware,0,2,train,Leaf spot,2,111,748
-group_aware,0,2,validation,Disease Free leaves,0,50,125
-group_aware,0,2,validation,Leaf Rust,1,56,125
-group_aware,0,2,validation,Leaf spot,2,19,125
-group_aware,0,2,test,Disease Free leaves,0,88,218
-group_aware,0,2,test,Leaf Rust,1,98,218
-group_aware,0,2,test,Leaf spot,2,32,218
-group_aware,0,3,train,Disease Free leaves,0,302,750
-group_aware,0,3,train,Leaf Rust,1,336,750
-group_aware,0,3,train,Leaf spot,2,112,750
-group_aware,0,3,validation,Disease Free leaves,0,51,124
-group_aware,0,3,validation,Leaf Rust,1,55,124
-group_aware,0,3,validation,Leaf spot,2,18,124
-group_aware,0,3,test,Disease Free leaves,0,87,217
-group_aware,0,3,test,Leaf Rust,1,98,217
-group_aware,0,3,test,Leaf spot,2,32,217
-group_aware,0,4,train,Disease Free leaves,0,301,748
-group_aware,0,4,train,Leaf Rust,1,336,748
-group_aware,0,4,train,Leaf spot,2,111,748
-group_aware,0,4,validation,Disease Free leaves,0,50,124
-group_aware,0,4,validation,Leaf Rust,1,56,124
-group_aware,0,4,validation,Leaf spot,2,18,124
-group_aware,0,4,test,Disease Free leaves,0,89,219
-group_aware,0,4,test,Leaf Rust,1,97,219
-group_aware,0,4,test,Leaf spot,2,33,219
-group_aware,1,0,train,Disease Free leaves,0,300,746
-group_aware,1,0,train,Leaf Rust,1,334,746
-group_aware,1,0,train,Leaf spot,2,112,746
-group_aware,1,0,validation,Disease Free leaves,0,51,126
-group_aware,1,0,validation,Leaf Rust,1,56,126
-group_aware,1,0,validation,Leaf spot,2,19,126
-group_aware,1,0,test,Disease Free leaves,0,89,219
-group_aware,1,0,test,Leaf Rust,1,99,219
-group_aware,1,0,test,Leaf spot,2,31,219
-group_aware,1,1,train,Disease Free leaves,0,300,744
-group_aware,1,1,train,Leaf Rust,1,332,744
-group_aware,1,1,train,Leaf spot,2,112,744
-group_aware,1,1,validation,Disease Free leaves,0,52,128
-group_aware,1,1,validation,Leaf Rust,1,58,128
-group_aware,1,1,validation,Leaf spot,2,18,128
-group_aware,1,1,test,Disease Free leaves,0,88,219
-group_aware,1,1,test,Leaf Rust,1,99,219
-group_aware,1,1,test,Leaf spot,2,32,219
-group_aware,1,2,train,Disease Free leaves,0,302,749
-group_aware,1,2,train,Leaf Rust,1,336,749
-group_aware,1,2,train,Leaf spot,2,111,749
-group_aware,1,2,validation,Disease Free leaves,0,51,125
-group_aware,1,2,validation,Leaf Rust,1,56,125
-group_aware,1,2,validation,Leaf spot,2,18,125
-group_aware,1,2,test,Disease Free leaves,0,87,217
-group_aware,1,2,test,Leaf Rust,1,97,217
-group_aware,1,2,test,Leaf spot,2,33,217
-group_aware,1,3,train,Disease Free leaves,0,302,748
-group_aware,1,3,train,Leaf Rust,1,336,748
-group_aware,1,3,train,Leaf spot,2,110,748
-group_aware,1,3,validation,Disease Free leaves,0,50,125
-group_aware,1,3,validation,Leaf Rust,1,56,125
-group_aware,1,3,validation,Leaf spot,2,19,125
-group_aware,1,3,test,Disease Free leaves,0,88,218
-group_aware,1,3,test,Leaf Rust,1,97,218
-group_aware,1,3,test,Leaf spot,2,33,218
-group_aware,1,4,train,Disease Free leaves,0,302,748
-group_aware,1,4,train,Leaf Rust,1,336,748
-group_aware,1,4,train,Leaf spot,2,110,748
-group_aware,1,4,validation,Disease Free leaves,0,50,125
-group_aware,1,4,validation,Leaf Rust,1,56,125
-group_aware,1,4,validation,Leaf spot,2,19,125
-group_aware,1,4,test,Disease Free leaves,0,88,218
-group_aware,1,4,test,Leaf Rust,1,97,218
-group_aware,1,4,test,Leaf spot,2,33,218
-group_aware,2,0,train,Disease Free leaves,0,301,748
-group_aware,2,0,train,Leaf Rust,1,334,748
-group_aware,2,0,train,Leaf spot,2,113,748
-group_aware,2,0,validation,Disease Free leaves,0,50,124
-group_aware,2,0,validation,Leaf Rust,1,56,124
-group_aware,2,0,validation,Leaf spot,2,18,124
-group_aware,2,0,test,Disease Free leaves,0,89,219
-group_aware,2,0,test,Leaf Rust,1,99,219
-group_aware,2,0,test,Leaf spot,2,31,219
-group_aware,2,1,train,Disease Free leaves,0,301,748
-group_aware,2,1,train,Leaf Rust,1,336,748
-group_aware,2,1,train,Leaf spot,2,111,748
-group_aware,2,1,validation,Disease Free leaves,0,51,125
-group_aware,2,1,validation,Leaf Rust,1,55,125
-group_aware,2,1,validation,Leaf spot,2,19,125
-group_aware,2,1,test,Disease Free leaves,0,88,218
-group_aware,2,1,test,Leaf Rust,1,98,218
-group_aware,2,1,test,Leaf spot,2,32,218
-group_aware,2,2,train,Disease Free leaves,0,301,747
-group_aware,2,2,train,Leaf Rust,1,336,747
-group_aware,2,2,train,Leaf spot,2,110,747
-group_aware,2,2,validation,Disease Free leaves,0,50,124
-group_aware,2,2,validation,Leaf Rust,1,56,124
-group_aware,2,2,validation,Leaf spot,2,18,124
-group_aware,2,2,test,Disease Free leaves,0,89,220
-group_aware,2,2,test,Leaf Rust,1,97,220
-group_aware,2,2,test,Leaf spot,2,34,220
-group_aware,2,3,train,Disease Free leaves,0,301,748
-group_aware,2,3,train,Leaf Rust,1,336,748
-group_aware,2,3,train,Leaf spot,2,111,748
-group_aware,2,3,validation,Disease Free leaves,0,51,126
-group_aware,2,3,validation,Leaf Rust,1,56,126
-group_aware,2,3,validation,Leaf spot,2,19,126
-group_aware,2,3,test,Disease Free leaves,0,88,217
-group_aware,2,3,test,Leaf Rust,1,97,217
-group_aware,2,3,test,Leaf spot,2,32,217
-group_aware,2,4,train,Disease Free leaves,0,303,748
-group_aware,2,4,train,Leaf Rust,1,335,748
-group_aware,2,4,train,Leaf spot,2,110,748
-group_aware,2,4,validation,Disease Free leaves,0,51,126
-group_aware,2,4,validation,Leaf Rust,1,56,126
-group_aware,2,4,validation,Leaf spot,2,19,126
-group_aware,2,4,test,Disease Free leaves,0,86,217
-group_aware,2,4,test,Leaf Rust,1,98,217
-group_aware,2,4,test,Leaf spot,2,33,217
+variant,seed,fold,partition,class_name,class_id,count,total,class_coverage_ok,cluster_overlap_checked,train_validation_cluster_overlap,train_test_cluster_overlap,validation_test_cluster_overlap,group_split_ok
+group_aware,0,0,train,Disease Free leaves,0,302,747,True,True,0,0,0,True
+group_aware,0,0,train,Leaf Rust,1,335,747,True,True,0,0,0,True
+group_aware,0,0,train,Leaf spot,2,110,747,True,True,0,0,0,True
+group_aware,0,0,validation,Disease Free leaves,0,50,125,True,True,0,0,0,True
+group_aware,0,0,validation,Leaf Rust,1,56,125,True,True,0,0,0,True
+group_aware,0,0,validation,Leaf spot,2,19,125,True,True,0,0,0,True
+group_aware,0,0,test,Disease Free leaves,0,88,219,True,True,0,0,0,True
+group_aware,0,0,test,Leaf Rust,1,98,219,True,True,0,0,0,True
+group_aware,0,0,test,Leaf spot,2,33,219,True,True,0,0,0,True
+group_aware,0,1,train,Disease Free leaves,0,302,749,True,True,0,0,0,True
+group_aware,0,1,train,Leaf Rust,1,335,749,True,True,0,0,0,True
+group_aware,0,1,train,Leaf spot,2,112,749,True,True,0,0,0,True
+group_aware,0,1,validation,Disease Free leaves,0,50,124,True,True,0,0,0,True
+group_aware,0,1,validation,Leaf Rust,1,56,124,True,True,0,0,0,True
+group_aware,0,1,validation,Leaf spot,2,18,124,True,True,0,0,0,True
+group_aware,0,1,test,Disease Free leaves,0,88,218,True,True,0,0,0,True
+group_aware,0,1,test,Leaf Rust,1,98,218,True,True,0,0,0,True
+group_aware,0,1,test,Leaf spot,2,32,218,True,True,0,0,0,True
+group_aware,0,2,train,Disease Free leaves,0,302,748,True,True,0,0,0,True
+group_aware,0,2,train,Leaf Rust,1,335,748,True,True,0,0,0,True
+group_aware,0,2,train,Leaf spot,2,111,748,True,True,0,0,0,True
+group_aware,0,2,validation,Disease Free leaves,0,50,125,True,True,0,0,0,True
+group_aware,0,2,validation,Leaf Rust,1,56,125,True,True,0,0,0,True
+group_aware,0,2,validation,Leaf spot,2,19,125,True,True,0,0,0,True
+group_aware,0,2,test,Disease Free leaves,0,88,218,True,True,0,0,0,True
+group_aware,0,2,test,Leaf Rust,1,98,218,True,True,0,0,0,True
+group_aware,0,2,test,Leaf spot,2,32,218,True,True,0,0,0,True
+group_aware,0,3,train,Disease Free leaves,0,302,750,True,True,0,0,0,True
+group_aware,0,3,train,Leaf Rust,1,336,750,True,True,0,0,0,True
+group_aware,0,3,train,Leaf spot,2,112,750,True,True,0,0,0,True
+group_aware,0,3,validation,Disease Free leaves,0,51,124,True,True,0,0,0,True
+group_aware,0,3,validation,Leaf Rust,1,55,124,True,True,0,0,0,True
+group_aware,0,3,validation,Leaf spot,2,18,124,True,True,0,0,0,True
+group_aware,0,3,test,Disease Free leaves,0,87,217,True,True,0,0,0,True
+group_aware,0,3,test,Leaf Rust,1,98,217,True,True,0,0,0,True
+group_aware,0,3,test,Leaf spot,2,32,217,True,True,0,0,0,True
+group_aware,0,4,train,Disease Free leaves,0,301,748,True,True,0,0,0,True
+group_aware,0,4,train,Leaf Rust,1,336,748,True,True,0,0,0,True
+group_aware,0,4,train,Leaf spot,2,111,748,True,True,0,0,0,True
+group_aware,0,4,validation,Disease Free leaves,0,50,124,True,True,0,0,0,True
+group_aware,0,4,validation,Leaf Rust,1,56,124,True,True,0,0,0,True
+group_aware,0,4,validation,Leaf spot,2,18,124,True,True,0,0,0,True
+group_aware,0,4,test,Disease Free leaves,0,89,219,True,True,0,0,0,True
+group_aware,0,4,test,Leaf Rust,1,97,219,True,True,0,0,0,True
+group_aware,0,4,test,Leaf spot,2,33,219,True,True,0,0,0,True
+group_aware,1,0,train,Disease Free leaves,0,300,746,True,True,0,0,0,True
+group_aware,1,0,train,Leaf Rust,1,334,746,True,True,0,0,0,True
+group_aware,1,0,train,Leaf spot,2,112,746,True,True,0,0,0,True
+group_aware,1,0,validation,Disease Free leaves,0,51,126,True,True,0,0,0,True
+group_aware,1,0,validation,Leaf Rust,1,56,126,True,True,0,0,0,True
+group_aware,1,0,validation,Leaf spot,2,19,126,True,True,0,0,0,True
+group_aware,1,0,test,Disease Free leaves,0,89,219,True,True,0,0,0,True
+group_aware,1,0,test,Leaf Rust,1,99,219,True,True,0,0,0,True
+group_aware,1,0,test,Leaf spot,2,31,219,True,True,0,0,0,True
+group_aware,1,1,train,Disease Free leaves,0,300,744,True,True,0,0,0,True
+group_aware,1,1,train,Leaf Rust,1,332,744,True,True,0,0,0,True
+group_aware,1,1,train,Leaf spot,2,112,744,True,True,0,0,0,True
+group_aware,1,1,validation,Disease Free leaves,0,52,128,True,True,0,0,0,True
+group_aware,1,1,validation,Leaf Rust,1,58,128,True,True,0,0,0,True
+group_aware,1,1,validation,Leaf spot,2,18,128,True,True,0,0,0,True
+group_aware,1,1,test,Disease Free leaves,0,88,219,True,True,0,0,0,True
+group_aware,1,1,test,Leaf Rust,1,99,219,True,True,0,0,0,True
+group_aware,1,1,test,Leaf spot,2,32,219,True,True,0,0,0,True
+group_aware,1,2,train,Disease Free leaves,0,302,749,True,True,0,0,0,True
+group_aware,1,2,train,Leaf Rust,1,336,749,True,True,0,0,0,True
+group_aware,1,2,train,Leaf spot,2,111,749,True,True,0,0,0,True
+group_aware,1,2,validation,Disease Free leaves,0,51,125,True,True,0,0,0,True
+group_aware,1,2,validation,Leaf Rust,1,56,125,True,True,0,0,0,True
+group_aware,1,2,validation,Leaf spot,2,18,125,True,True,0,0,0,True
+group_aware,1,2,test,Disease Free leaves,0,87,217,True,True,0,0,0,True
+group_aware,1,2,test,Leaf Rust,1,97,217,True,True,0,0,0,True
+group_aware,1,2,test,Leaf spot,2,33,217,True,True,0,0,0,True
+group_aware,1,3,train,Disease Free leaves,0,302,748,True,True,0,0,0,True
+group_aware,1,3,train,Leaf Rust,1,336,748,True,True,0,0,0,True
+group_aware,1,3,train,Leaf spot,2,110,748,True,True,0,0,0,True
+group_aware,1,3,validation,Disease Free leaves,0,50,125,True,True,0,0,0,True
+group_aware,1,3,validation,Leaf Rust,1,56,125,True,True,0,0,0,True
+group_aware,1,3,validation,Leaf spot,2,19,125,True,True,0,0,0,True
+group_aware,1,3,test,Disease Free leaves,0,88,218,True,True,0,0,0,True
+group_aware,1,3,test,Leaf Rust,1,97,218,True,True,0,0,0,True
+group_aware,1,3,test,Leaf spot,2,33,218,True,True,0,0,0,True
+group_aware,1,4,train,Disease Free leaves,0,302,748,True,True,0,0,0,True
+group_aware,1,4,train,Leaf Rust,1,336,748,True,True,0,0,0,True
+group_aware,1,4,train,Leaf spot,2,110,748,True,True,0,0,0,True
+group_aware,1,4,validation,Disease Free leaves,0,50,125,True,True,0,0,0,True
+group_aware,1,4,validation,Leaf Rust,1,56,125,True,True,0,0,0,True
+group_aware,1,4,validation,Leaf spot,2,19,125,True,True,0,0,0,True
+group_aware,1,4,test,Disease Free leaves,0,88,218,True,True,0,0,0,True
+group_aware,1,4,test,Leaf Rust,1,97,218,True,True,0,0,0,True
+group_aware,1,4,test,Leaf spot,2,33,218,True,True,0,0,0,True
+group_aware,2,0,train,Disease Free leaves,0,301,748,True,True,0,0,0,True
+group_aware,2,0,train,Leaf Rust,1,334,748,True,True,0,0,0,True
+group_aware,2,0,train,Leaf spot,2,113,748,True,True,0,0,0,True
+group_aware,2,0,validation,Disease Free leaves,0,50,124,True,True,0,0,0,True
+group_aware,2,0,validation,Leaf Rust,1,56,124,True,True,0,0,0,True
+group_aware,2,0,validation,Leaf spot,2,18,124,True,True,0,0,0,True
+group_aware,2,0,test,Disease Free leaves,0,89,219,True,True,0,0,0,True
+group_aware,2,0,test,Leaf Rust,1,99,219,True,True,0,0,0,True
+group_aware,2,0,test,Leaf spot,2,31,219,True,True,0,0,0,True
+group_aware,2,1,train,Disease Free leaves,0,301,748,True,True,0,0,0,True
+group_aware,2,1,train,Leaf Rust,1,336,748,True,True,0,0,0,True
+group_aware,2,1,train,Leaf spot,2,111,748,True,True,0,0,0,True
+group_aware,2,1,validation,Disease Free leaves,0,51,125,True,True,0,0,0,True
+group_aware,2,1,validation,Leaf Rust,1,55,125,True,True,0,0,0,True
+group_aware,2,1,validation,Leaf spot,2,19,125,True,True,0,0,0,True
+group_aware,2,1,test,Disease Free leaves,0,88,218,True,True,0,0,0,True
+group_aware,2,1,test,Leaf Rust,1,98,218,True,True,0,0,0,True
+group_aware,2,1,test,Leaf spot,2,32,218,True,True,0,0,0,True
+group_aware,2,2,train,Disease Free leaves,0,301,747,True,True,0,0,0,True
+group_aware,2,2,train,Leaf Rust,1,336,747,True,True,0,0,0,True
+group_aware,2,2,train,Leaf spot,2,110,747,True,True,0,0,0,True
+group_aware,2,2,validation,Disease Free leaves,0,50,124,True,True,0,0,0,True
+group_aware,2,2,validation,Leaf Rust,1,56,124,True,True,0,0,0,True
+group_aware,2,2,validation,Leaf spot,2,18,124,True,True,0,0,0,True
+group_aware,2,2,test,Disease Free leaves,0,89,220,True,True,0,0,0,True
+group_aware,2,2,test,Leaf Rust,1,97,220,True,True,0,0,0,True
+group_aware,2,2,test,Leaf spot,2,34,220,True,True,0,0,0,True
+group_aware,2,3,train,Disease Free leaves,0,301,748,True,True,0,0,0,True
+group_aware,2,3,train,Leaf Rust,1,336,748,True,True,0,0,0,True
+group_aware,2,3,train,Leaf spot,2,111,748,True,True,0,0,0,True
+group_aware,2,3,validation,Disease Free leaves,0,51,126,True,True,0,0,0,True
+group_aware,2,3,validation,Leaf Rust,1,56,126,True,True,0,0,0,True
+group_aware,2,3,validation,Leaf spot,2,19,126,True,True,0,0,0,True
+group_aware,2,3,test,Disease Free leaves,0,88,217,True,True,0,0,0,True
+group_aware,2,3,test,Leaf Rust,1,97,217,True,True,0,0,0,True
+group_aware,2,3,test,Leaf spot,2,32,217,True,True,0,0,0,True
+group_aware,2,4,train,Disease Free leaves,0,303,748,True,True,0,0,0,True
+group_aware,2,4,train,Leaf Rust,1,335,748,True,True,0,0,0,True
+group_aware,2,4,train,Leaf spot,2,110,748,True,True,0,0,0,True
+group_aware,2,4,validation,Disease Free leaves,0,51,126,True,True,0,0,0,True
+group_aware,2,4,validation,Leaf Rust,1,56,126,True,True,0,0,0,True
+group_aware,2,4,validation,Leaf spot,2,19,126,True,True,0,0,0,True
+group_aware,2,4,test,Disease Free leaves,0,86,217,True,True,0,0,0,True
+group_aware,2,4,test,Leaf Rust,1,98,217,True,True,0,0,0,True
+group_aware,2,4,test,Leaf spot,2,33,217,True,True,0,0,0,True
+plain_stratified,0,0,train,Disease Free leaves,0,299,741,True,False,3,6,0,not_applicable
+plain_stratified,0,0,train,Leaf Rust,1,332,741,True,False,3,6,0,not_applicable
+plain_stratified,0,0,train,Leaf spot,2,110,741,True,False,3,6,0,not_applicable
+plain_stratified,0,0,validation,Disease Free leaves,0,53,131,True,False,3,6,0,not_applicable
+plain_stratified,0,0,validation,Leaf Rust,1,59,131,True,False,3,6,0,not_applicable
+plain_stratified,0,0,validation,Leaf spot,2,19,131,True,False,3,6,0,not_applicable
+plain_stratified,0,0,test,Disease Free leaves,0,88,219,True,False,3,6,0,not_applicable
+plain_stratified,0,0,test,Leaf Rust,1,98,219,True,False,3,6,0,not_applicable
+plain_stratified,0,0,test,Leaf spot,2,33,219,True,False,3,6,0,not_applicable
+plain_stratified,0,1,train,Disease Free leaves,0,299,742,True,False,6,2,1,not_applicable
+plain_stratified,0,1,train,Leaf Rust,1,332,742,True,False,6,2,1,not_applicable
+plain_stratified,0,1,train,Leaf spot,2,111,742,True,False,6,2,1,not_applicable
+plain_stratified,0,1,validation,Disease Free leaves,0,53,131,True,False,6,2,1,not_applicable
+plain_stratified,0,1,validation,Leaf Rust,1,59,131,True,False,6,2,1,not_applicable
+plain_stratified,0,1,validation,Leaf spot,2,19,131,True,False,6,2,1,not_applicable
+plain_stratified,0,1,test,Disease Free leaves,0,88,218,True,False,6,2,1,not_applicable
+plain_stratified,0,1,test,Leaf Rust,1,98,218,True,False,6,2,1,not_applicable
+plain_stratified,0,1,test,Leaf spot,2,32,218,True,False,6,2,1,not_applicable
+plain_stratified,0,2,train,Disease Free leaves,0,299,742,True,False,2,4,2,not_applicable
+plain_stratified,0,2,train,Leaf Rust,1,332,742,True,False,2,4,2,not_applicable
+plain_stratified,0,2,train,Leaf spot,2,111,742,True,False,2,4,2,not_applicable
+plain_stratified,0,2,validation,Disease Free leaves,0,53,131,True,False,2,4,2,not_applicable
+plain_stratified,0,2,validation,Leaf Rust,1,59,131,True,False,2,4,2,not_applicable
+plain_stratified,0,2,validation,Leaf spot,2,19,131,True,False,2,4,2,not_applicable
+plain_stratified,0,2,test,Disease Free leaves,0,88,218,True,False,2,4,2,not_applicable
+plain_stratified,0,2,test,Leaf Rust,1,98,218,True,False,2,4,2,not_applicable
+plain_stratified,0,2,test,Leaf spot,2,32,218,True,False,2,4,2,not_applicable
+plain_stratified,0,3,train,Disease Free leaves,0,299,742,True,False,4,8,0,not_applicable
+plain_stratified,0,3,train,Leaf Rust,1,332,742,True,False,4,8,0,not_applicable
+plain_stratified,0,3,train,Leaf spot,2,111,742,True,False,4,8,0,not_applicable
+plain_stratified,0,3,validation,Disease Free leaves,0,53,131,True,False,4,8,0,not_applicable
+plain_stratified,0,3,validation,Leaf Rust,1,59,131,True,False,4,8,0,not_applicable
+plain_stratified,0,3,validation,Leaf spot,2,19,131,True,False,4,8,0,not_applicable
+plain_stratified,0,3,test,Disease Free leaves,0,88,218,True,False,4,8,0,not_applicable
+plain_stratified,0,3,test,Leaf Rust,1,98,218,True,False,4,8,0,not_applicable
+plain_stratified,0,3,test,Leaf spot,2,32,218,True,False,4,8,0,not_applicable
+plain_stratified,0,4,train,Disease Free leaves,0,299,742,True,False,4,7,0,not_applicable
+plain_stratified,0,4,train,Leaf Rust,1,333,742,True,False,4,7,0,not_applicable
+plain_stratified,0,4,train,Leaf spot,2,110,742,True,False,4,7,0,not_applicable
+plain_stratified,0,4,validation,Disease Free leaves,0,53,131,True,False,4,7,0,not_applicable
+plain_stratified,0,4,validation,Leaf Rust,1,59,131,True,False,4,7,0,not_applicable
+plain_stratified,0,4,validation,Leaf spot,2,19,131,True,False,4,7,0,not_applicable
+plain_stratified,0,4,test,Disease Free leaves,0,88,218,True,False,4,7,0,not_applicable
+plain_stratified,0,4,test,Leaf Rust,1,97,218,True,False,4,7,0,not_applicable
+plain_stratified,0,4,test,Leaf spot,2,33,218,True,False,4,7,0,not_applicable
+plain_stratified,1,0,train,Disease Free leaves,0,299,741,True,False,4,7,0,not_applicable
+plain_stratified,1,0,train,Leaf Rust,1,332,741,True,False,4,7,0,not_applicable
+plain_stratified,1,0,train,Leaf spot,2,110,741,True,False,4,7,0,not_applicable
+plain_stratified,1,0,validation,Disease Free leaves,0,53,131,True,False,4,7,0,not_applicable
+plain_stratified,1,0,validation,Leaf Rust,1,59,131,True,False,4,7,0,not_applicable
+plain_stratified,1,0,validation,Leaf spot,2,19,131,True,False,4,7,0,not_applicable
+plain_stratified,1,0,test,Disease Free leaves,0,88,219,True,False,4,7,0,not_applicable
+plain_stratified,1,0,test,Leaf Rust,1,98,219,True,False,4,7,0,not_applicable
+plain_stratified,1,0,test,Leaf spot,2,33,219,True,False,4,7,0,not_applicable
+plain_stratified,1,1,train,Disease Free leaves,0,299,742,True,False,2,4,2,not_applicable
+plain_stratified,1,1,train,Leaf Rust,1,332,742,True,False,2,4,2,not_applicable
+plain_stratified,1,1,train,Leaf spot,2,111,742,True,False,2,4,2,not_applicable
+plain_stratified,1,1,validation,Disease Free leaves,0,53,131,True,False,2,4,2,not_applicable
+plain_stratified,1,1,validation,Leaf Rust,1,59,131,True,False,2,4,2,not_applicable
+plain_stratified,1,1,validation,Leaf spot,2,19,131,True,False,2,4,2,not_applicable
+plain_stratified,1,1,test,Disease Free leaves,0,88,218,True,False,2,4,2,not_applicable
+plain_stratified,1,1,test,Leaf Rust,1,98,218,True,False,2,4,2,not_applicable
+plain_stratified,1,1,test,Leaf spot,2,32,218,True,False,2,4,2,not_applicable
+plain_stratified,1,2,train,Disease Free leaves,0,299,742,True,False,1,6,1,not_applicable
+plain_stratified,1,2,train,Leaf Rust,1,332,742,True,False,1,6,1,not_applicable
+plain_stratified,1,2,train,Leaf spot,2,111,742,True,False,1,6,1,not_applicable
+plain_stratified,1,2,validation,Disease Free leaves,0,53,131,True,False,1,6,1,not_applicable
+plain_stratified,1,2,validation,Leaf Rust,1,59,131,True,False,1,6,1,not_applicable
+plain_stratified,1,2,validation,Leaf spot,2,19,131,True,False,1,6,1,not_applicable
+plain_stratified,1,2,test,Disease Free leaves,0,88,218,True,False,1,6,1,not_applicable
+plain_stratified,1,2,test,Leaf Rust,1,98,218,True,False,1,6,1,not_applicable
+plain_stratified,1,2,test,Leaf spot,2,32,218,True,False,1,6,1,not_applicable
+plain_stratified,1,3,train,Disease Free leaves,0,299,742,True,False,3,6,3,not_applicable
+plain_stratified,1,3,train,Leaf Rust,1,332,742,True,False,3,6,3,not_applicable
+plain_stratified,1,3,train,Leaf spot,2,111,742,True,False,3,6,3,not_applicable
+plain_stratified,1,3,validation,Disease Free leaves,0,53,131,True,False,3,6,3,not_applicable
+plain_stratified,1,3,validation,Leaf Rust,1,59,131,True,False,3,6,3,not_applicable
+plain_stratified,1,3,validation,Leaf spot,2,19,131,True,False,3,6,3,not_applicable
+plain_stratified,1,3,test,Disease Free leaves,0,88,218,True,False,3,6,3,not_applicable
+plain_stratified,1,3,test,Leaf Rust,1,98,218,True,False,3,6,3,not_applicable
+plain_stratified,1,3,test,Leaf spot,2,32,218,True,False,3,6,3,not_applicable
+plain_stratified,1,4,train,Disease Free leaves,0,299,742,True,False,2,5,2,not_applicable
+plain_stratified,1,4,train,Leaf Rust,1,333,742,True,False,2,5,2,not_applicable
+plain_stratified,1,4,train,Leaf spot,2,110,742,True,False,2,5,2,not_applicable
+plain_stratified,1,4,validation,Disease Free leaves,0,53,131,True,False,2,5,2,not_applicable
+plain_stratified,1,4,validation,Leaf Rust,1,59,131,True,False,2,5,2,not_applicable
+plain_stratified,1,4,validation,Leaf spot,2,19,131,True,False,2,5,2,not_applicable
+plain_stratified,1,4,test,Disease Free leaves,0,88,218,True,False,2,5,2,not_applicable
+plain_stratified,1,4,test,Leaf Rust,1,97,218,True,False,2,5,2,not_applicable
+plain_stratified,1,4,test,Leaf spot,2,33,218,True,False,2,5,2,not_applicable
+plain_stratified,2,0,train,Disease Free leaves,0,299,741,True,False,6,6,0,not_applicable
+plain_stratified,2,0,train,Leaf Rust,1,332,741,True,False,6,6,0,not_applicable
+plain_stratified,2,0,train,Leaf spot,2,110,741,True,False,6,6,0,not_applicable
+plain_stratified,2,0,validation,Disease Free leaves,0,53,131,True,False,6,6,0,not_applicable
+plain_stratified,2,0,validation,Leaf Rust,1,59,131,True,False,6,6,0,not_applicable
+plain_stratified,2,0,validation,Leaf spot,2,19,131,True,False,6,6,0,not_applicable
+plain_stratified,2,0,test,Disease Free leaves,0,88,219,True,False,6,6,0,not_applicable
+plain_stratified,2,0,test,Leaf Rust,1,98,219,True,False,6,6,0,not_applicable
+plain_stratified,2,0,test,Leaf spot,2,33,219,True,False,6,6,0,not_applicable
+plain_stratified,2,1,train,Disease Free leaves,0,299,742,True,False,5,4,3,not_applicable
+plain_stratified,2,1,train,Leaf Rust,1,332,742,True,False,5,4,3,not_applicable
+plain_stratified,2,1,train,Leaf spot,2,111,742,True,False,5,4,3,not_applicable
+plain_stratified,2,1,validation,Disease Free leaves,0,53,131,True,False,5,4,3,not_applicable
+plain_stratified,2,1,validation,Leaf Rust,1,59,131,True,False,5,4,3,not_applicable
+plain_stratified,2,1,validation,Leaf spot,2,19,131,True,False,5,4,3,not_applicable
+plain_stratified,2,1,test,Disease Free leaves,0,88,218,True,False,5,4,3,not_applicable
+plain_stratified,2,1,test,Leaf Rust,1,98,218,True,False,5,4,3,not_applicable
+plain_stratified,2,1,test,Leaf spot,2,32,218,True,False,5,4,3,not_applicable
+plain_stratified,2,2,train,Disease Free leaves,0,299,742,True,False,2,9,2,not_applicable
+plain_stratified,2,2,train,Leaf Rust,1,332,742,True,False,2,9,2,not_applicable
+plain_stratified,2,2,train,Leaf spot,2,111,742,True,False,2,9,2,not_applicable
+plain_stratified,2,2,validation,Disease Free leaves,0,53,131,True,False,2,9,2,not_applicable
+plain_stratified,2,2,validation,Leaf Rust,1,59,131,True,False,2,9,2,not_applicable
+plain_stratified,2,2,validation,Leaf spot,2,19,131,True,False,2,9,2,not_applicable
+plain_stratified,2,2,test,Disease Free leaves,0,88,218,True,False,2,9,2,not_applicable
+plain_stratified,2,2,test,Leaf Rust,1,98,218,True,False,2,9,2,not_applicable
+plain_stratified,2,2,test,Leaf spot,2,32,218,True,False,2,9,2,not_applicable
+plain_stratified,2,3,train,Disease Free leaves,0,299,742,True,False,5,6,2,not_applicable
+plain_stratified,2,3,train,Leaf Rust,1,332,742,True,False,5,6,2,not_applicable
+plain_stratified,2,3,train,Leaf spot,2,111,742,True,False,5,6,2,not_applicable
+plain_stratified,2,3,validation,Disease Free leaves,0,53,131,True,False,5,6,2,not_applicable
+plain_stratified,2,3,validation,Leaf Rust,1,59,131,True,False,5,6,2,not_applicable
+plain_stratified,2,3,validation,Leaf spot,2,19,131,True,False,5,6,2,not_applicable
+plain_stratified,2,3,test,Disease Free leaves,0,88,218,True,False,5,6,2,not_applicable
+plain_stratified,2,3,test,Leaf Rust,1,98,218,True,False,5,6,2,not_applicable
+plain_stratified,2,3,test,Leaf spot,2,32,218,True,False,5,6,2,not_applicable
+plain_stratified,2,4,train,Disease Free leaves,0,299,742,True,False,4,4,0,not_applicable
+plain_stratified,2,4,train,Leaf Rust,1,333,742,True,False,4,4,0,not_applicable
+plain_stratified,2,4,train,Leaf spot,2,110,742,True,False,4,4,0,not_applicable
+plain_stratified,2,4,validation,Disease Free leaves,0,53,131,True,False,4,4,0,not_applicable
+plain_stratified,2,4,validation,Leaf Rust,1,59,131,True,False,4,4,0,not_applicable
+plain_stratified,2,4,validation,Leaf spot,2,19,131,True,False,4,4,0,not_applicable
+plain_stratified,2,4,test,Disease Free leaves,0,88,218,True,False,4,4,0,not_applicable
+plain_stratified,2,4,test,Leaf Rust,1,97,218,True,False,4,4,0,not_applicable
+plain_stratified,2,4,test,Leaf spot,2,33,218,True,False,4,4,0,not_applicable

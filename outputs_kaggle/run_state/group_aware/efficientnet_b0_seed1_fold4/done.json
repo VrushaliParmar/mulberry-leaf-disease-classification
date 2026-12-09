@@ -1,0 +1,24 @@
+{
+  "fold": 4,
+  "git_commit": "378dd2dae878774c9685d82ef978fcde1b14e406",
+  "model": "efficientnet_b0",
+  "model_spec": {
+    "flops_per_image": 800792858,
+    "fp32_weight_size_mb": 16.21366,
+    "keras_model_size_mb": 28.978514,
+    "model": "efficientnet_b0",
+    "parameters": 4053414
+  },
+  "result": {
+    "flops_per_image": 800792858,
+    "fp32_weight_size_mb": 16.21366,
+    "keras_model_path": "/kaggle/working/outputs/models/group_aware/efficientnet_b0_seed1_fold4.keras",
+    "keras_model_size_mb": 28.978514,
+    "model": "efficientnet_b0",
+    "parameters": 4053414,
+    "prediction_file": "/kaggle/working/outputs/preds/group_aware/efficientnet_b0_seed1_fold4.npz",
+    "run_seed": 1046
+  },
+  "seed": 1,
+  "variant": "group_aware"
+}

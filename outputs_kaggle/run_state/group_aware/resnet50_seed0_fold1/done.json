@@ -1,0 +1,24 @@
+{
+  "fold": 1,
+  "git_commit": "378dd2dae878774c9685d82ef978fcde1b14e406",
+  "model": "resnet50",
+  "model_spec": {
+    "flops_per_image": 7751360131,
+    "fp32_weight_size_mb": 94.375436,
+    "keras_model_size_mb": 210.539702,
+    "model": "resnet50",
+    "parameters": 23593859
+  },
+  "result": {
+    "flops_per_image": 7751360131,
+    "fp32_weight_size_mb": 94.375436,
+    "keras_model_path": "/kaggle/working/outputs/models/group_aware/resnet50_seed0_fold1.keras",
+    "keras_model_size_mb": 210.539702,
+    "model": "resnet50",
+    "parameters": 23593859,
+    "prediction_file": "/kaggle/working/outputs/preds/group_aware/resnet50_seed0_fold1.npz",
+    "run_seed": 43
+  },
+  "seed": 0,
+  "variant": "group_aware"
+}

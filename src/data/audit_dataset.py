@@ -37,6 +37,20 @@ def load_config(path: Path) -> dict[str, Any]:
     return config
 
 
+def git_commit_id() -> str:
+    try:
+        commit = subprocess.run(
+            ["git", "rev-parse", "HEAD"],
+            cwd=PROJECT_ROOT,
+            check=True,
+            capture_output=True,
+            text=True,
+        ).stdout.strip()
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        return "unknown (not a git repo)"
+    return commit or "unknown (not a git repo)"
+
+
 def discover_images(data_root: Path, class_names: list[str]) -> tuple[list[Path], np.ndarray]:
     paths: list[Path] = []
     labels: list[int] = []
@@ -540,13 +554,7 @@ def audit_dataset(
         {"metric": "embedding_threshold_diagnostics", "value": json.dumps(threshold_diagnostics)},
     ]
     _write_csv(output_root / "audit_summary.csv", ["metric", "value"], summary_rows)
-    commit = subprocess.run(
-        ["git", "rev-parse", "HEAD"],
-        cwd=PROJECT_ROOT,
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout.strip()
+    commit = git_commit_id()
     with (output_root / "run_metadata.json").open("w", encoding="utf-8") as stream:
         json.dump(
             {
